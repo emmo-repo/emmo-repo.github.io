@@ -130,6 +130,8 @@ emmo:EMMO_438cd1dd_15d6_4d49_acb6_c9f24fc5b4bf a owl:Class ;
     rdfs:subClassOf emmo:EMMO_a8a7d320_825f_479a_8a47_85d8694f95b9 ;
     skos:prefLabel "Bronze"@en .
 
+emmo:EMMO_43d0bb2c_bb0e_4312_a0de_084c29ff7f9e rdfs:label "MatterByType"@en .
+
 emmo:EMMO_54e56cc0_b595_4fa2_b5cf_84a8d72ab454 a owl:Class ;
     rdfs:label "LuminescentMaterial"@en ;
     rdfs:subClassOf emmo:EMMO_1ef0d75a_92c1_466e_9ad9_4bff50a54695 ;
@@ -547,6 +549,8 @@ emmo:EMMO_66281f4c_ce3b_46e0_bd24_b5cdcce93094 a owl:Class ;
     emmo:conceptualisation "While the strict definition of amorphous state includes gases and plasmas, in these states are usually not considered materials in matearial science. Restricting amorphous state only to condensed matter, is the way in which we define the class of amorphous materials."@en ;
     emmo:elucidation "An amorphous state which is also condensed matter."@en .
 
+emmo:EMMO_6e9cb807_fc68_4bcf_b3ba_5fccc887c644 rdfs:label "OrdinaryMatter"@en .
+
 emmo:EMMO_97537021_9bab_4c94_9b76_c21e24a673eb a owl:Class ;
     rdfs:label "AdaptiveMaterial"@en ;
     rdfs:subClassOf emmo:EMMO_1d0064d2_d77e_4ec7_b74a_00f98616156f ;
@@ -867,16 +871,11 @@ Here we embrace this definition in its wide and literal meaning, even if in prac
     dcterms:title "Materials Science and Engineering: An Introduction"^^xsd:string .
 
 [] a owl:Axiom ;
+    rdfs:seeAlso <https://en.wiktionary.org/wiki/powder> ;
     owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource emmo:EMMO_f1025834_0cd2_42a1_bfeb_13bec41c8655 ;
-    owl:annotatedTarget "CrystallineMaterial"@en ;
-    emmo:etymology "From Ancient Greek κρύσταλλος (krústallos, “clear ice”), from κρύος (krúos, “frost”) [Wiktionary]"@en .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource emmo:EMMO_4207e895_8b83_4318_996a_72cfb32acd94 ;
-    owl:annotatedTarget "Material"@en ;
-    emmo:etymology "From Latin māteria (“wood, material, substance”), from māter (“mother”) [Wikictionary]"@en .
+    owl:annotatedSource emmo:EMMO_29a15bcd_e219_4afc_9f82_9d3fceb666cd ;
+    owl:annotatedTarget "Powder"@en ;
+    emmo:etymology "From Latin pulverem, accusative singular of Latin pulvis (“dust, powder”) [Wiktionary]"@en .
 
 [] a owl:Axiom ;
     rdfs:seeAlso <https://en.wiktionary.org/wiki/ceramic> ;
@@ -886,11 +885,17 @@ Here we embrace this definition in its wide and literal meaning, even if in prac
     emmo:etymology "From Ancient Greek κεραμικός (keramikós, “potter's”) [Wiktionary]"@en .
 
 [] a owl:Axiom ;
-    rdfs:seeAlso <https://en.wiktionary.org/wiki/powder> ;
+    rdfs:seeAlso <https://en.wiktionary.org/wiki/compact> ;
     owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource emmo:EMMO_29a15bcd_e219_4afc_9f82_9d3fceb666cd ;
-    owl:annotatedTarget "Powder"@en ;
-    emmo:etymology "From Latin pulverem, accusative singular of Latin pulvis (“dust, powder”) [Wiktionary]"@en .
+    owl:annotatedSource emmo:EMMO_9ebb6e14_c656_4568_abfa_f7f193ea14ac ;
+    owl:annotatedTarget "CompactMaterial"@en ;
+    emmo:etymology "From Latin compāctus, perfect passive participle of compingō (“join together”), from com- (“together”) + pangō (“fasten”) [Wiktionary]"@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource emmo:EMMO_f1025834_0cd2_42a1_bfeb_13bec41c8655 ;
+    owl:annotatedTarget "CrystallineMaterial"@en ;
+    emmo:etymology "From Ancient Greek κρύσταλλος (krústallos, “clear ice”), from κρύος (krúos, “frost”) [Wiktionary]"@en .
 
 [] a owl:Axiom ;
     rdfs:seeAlso emmo:EMMO_ec613a57_0c55_42cf_ba62_2f6b6576eb2e ;
@@ -899,9 +904,8 @@ Here we embrace this definition in its wide and literal meaning, even if in prac
     owl:annotatedTarget "The distinction between amorphous and crystalline is about structural isotropy. Property isotropy is not necessarly related to structural isotropy (e.g., an amorphous material can express some anisotropic property under external conditions such a stress, flow, fields)."@en .
 
 [] a owl:Axiom ;
-    rdfs:seeAlso <https://en.wiktionary.org/wiki/compact> ;
     owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource emmo:EMMO_9ebb6e14_c656_4568_abfa_f7f193ea14ac ;
-    owl:annotatedTarget "CompactMaterial"@en ;
-    emmo:etymology "From Latin compāctus, perfect passive participle of compingō (“join together”), from com- (“together”) + pangō (“fasten”) [Wiktionary]"@en .
+    owl:annotatedSource emmo:EMMO_4207e895_8b83_4318_996a_72cfb32acd94 ;
+    owl:annotatedTarget "Material"@en ;
+    emmo:etymology "From Latin māteria (“wood, material, substance”), from māter (“mother”) [Wikictionary]"@en .
 

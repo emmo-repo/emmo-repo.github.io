@@ -185,11 +185,11 @@ ns1:TaskTile a owl:Class ;
 
 ns1:Procedure a owl:Class ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty [ owl:inverseOf ns1:providesInterpretation ] ;
-            owl:someValuesFrom ns1:ProceduralAgent ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isRepresentedBy ;
             owl:someValuesFrom ns1:ProceduralData ],
+        [ a owl:Restriction ;
+            owl:onProperty [ owl:inverseOf ns1:providesInterpretation ] ;
+            owl:someValuesFrom ns1:ProceduralAgent ],
         ns1:IntentionalAgency ;
     skos:altLabel "Elaboration"@en,
         "Work"@en ;
@@ -219,14 +219,14 @@ ns1:Workflow a owl:Class ;
     ns1:elucidation "A procedure that has at least two procedures (tasks) as proper parts."@en .
 
 [] a owl:Axiom ;
-    rdfs:seeAlso "https://en.wiktionary.org/wiki/procedure"^^xsd:anyURI ;
-    owl:annotatedProperty ns1:conceptualisation ;
-    owl:annotatedSource ns1:Procedure ;
-    owl:annotatedTarget "The set of established forms or methods of an organized body for accomplishing a certain task or tasks (Wiktionary)."@en .
-
-[] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
     owl:annotatedSource ns1:Procedure ;
     owl:annotatedTarget "Procedure"@en ;
     ns1:etymology "From Latin pro-cedere (“to go forward, to proceed”)."@en .
+
+[] a owl:Axiom ;
+    rdfs:seeAlso "https://en.wiktionary.org/wiki/procedure"^^xsd:anyURI ;
+    owl:annotatedProperty ns1:conceptualisation ;
+    owl:annotatedSource ns1:Procedure ;
+    owl:annotatedTarget "The set of established forms or methods of an organized body for accomplishing a certain task or tasks (Wiktionary)."@en .
 

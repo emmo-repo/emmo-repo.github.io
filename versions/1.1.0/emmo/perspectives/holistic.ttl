@@ -69,6 +69,7 @@ emmo:EMMO_8e52c42b_e879_4473_9fa1_4b23428b392b a owl:ObjectProperty ;
     emmo:elucidation "The relation between the whole and a proper part of the whole that scale down to the point which it lose the characteristics of the whole and become something else."@en .
 
 emmo:EMMO_946b5162_95b0_4801_81d4_efef43842a0d a owl:Class ;
+    rdfs:label "QualifiedRole"@en ;
     rdfs:subClassOf emmo:EMMO_0277f24a_ea7f_4917_81b7_fb0406c8fc62 ;
     skos:altLabel "QRole"@en ;
     skos:prefLabel "QualifiedRole"@en ;
@@ -117,6 +118,7 @@ This class allows the picking of parts without necessarily going trough a rigid 
 For example, a scattering event between an electron and a nucleus requires electron and nucleus types as parts to exist, but this is not enough to make this event an atom, since it requires a persistent bond. So defining something as an atom iff have parts some electons and a nucleus is not enough."""@en .
 
 emmo:EMMO_4f226cf3_6d02_4d35_8566_a9e641bc6ff3 a owl:Class ;
+    rdfs:label "Role"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty [ owl:inverseOf emmo:EMMO_8e52c42b_e879_4473_9fa1_4b23428b392b ] ;
             owl:someValuesFrom emmo:EMMO_1efe8b96_e006_4a33_bc9a_421406cbb9f0 ],
@@ -132,15 +134,9 @@ The role type requires that also the whole type depends on the existence of part
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource emmo:EMMO_0277f24a_ea7f_4917_81b7_fb0406c8fc62 ;
-    owl:annotatedTarget "Holistic"@en ;
-    emmo:etymology "Holism (from Greek ὅλος holos \"all, whole, entire\")."@en .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource emmo:EMMO_1efe8b96_e006_4a33_bc9a_421406cbb9f0 ;
-    owl:annotatedTarget "Whole"@en ;
-    emmo:etymology "From Middle English hole (“healthy, unhurt, whole”)."@en .
+    owl:annotatedSource emmo:EMMO_4f226cf3_6d02_4d35_8566_a9e641bc6ff3 ;
+    owl:annotatedTarget "Role"@en ;
+    emmo:etymology "From French rôle, from obsolete French roule ‘roll’, referring originally to the roll of paper on which the actor's part was written."@en .
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:altLabel ;
@@ -150,9 +146,15 @@ The role type requires that also the whole type depends on the existence of part
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource emmo:EMMO_4f226cf3_6d02_4d35_8566_a9e641bc6ff3 ;
-    owl:annotatedTarget "Role"@en ;
-    emmo:etymology "From French rôle, from obsolete French roule ‘roll’, referring originally to the roll of paper on which the actor's part was written."@en .
+    owl:annotatedSource emmo:EMMO_1efe8b96_e006_4a33_bc9a_421406cbb9f0 ;
+    owl:annotatedTarget "Whole"@en ;
+    emmo:etymology "From Middle English hole (“healthy, unhurt, whole”)."@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource emmo:EMMO_0277f24a_ea7f_4917_81b7_fb0406c8fc62 ;
+    owl:annotatedTarget "Holistic"@en ;
+    emmo:etymology "Holism (from Greek ὅλος holos \"all, whole, entire\")."@en .
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:altLabel ;

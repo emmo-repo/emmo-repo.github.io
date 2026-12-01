@@ -8,6 +8,8 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+ns1:Constant rdfs:label "Constant"@en .
+
 ns1:EMMO_7f1dec83_d85e_4e1b_b7bd_c9442d4f5a64 a owl:AnnotationProperty ;
     rdfs:label "unitSymbol"@en ;
     rdfs:domain ns1:MeasurementUnit ;
@@ -18,12 +20,16 @@ ns1:EMMO_7f1dec83_d85e_4e1b_b7bd_c9442d4f5a64 a owl:AnnotationProperty ;
     ns1:elucidation "The standard symbol for a unit."@en ;
     ns1:note "A unit symbol may be a symbolic construct (e.g. km) or a symbol (e.g. m)."@en .
 
+ns1:Mathematical rdfs:label "Mathematical"@en .
+
 ns1:NonSISpecialUnit a owl:Class ;
     rdfs:label "NonSISpecialUnit"@en ;
     rdfs:subClassOf ns1:NonSIUnit,
         ns1:SpecialUnit ;
     skos:prefLabel "NonSISpecialUnit"@en ;
     ns1:elucidation "A special unit that does not belong to the SI system."@en .
+
+ns1:NumericalVariable rdfs:label "NumericalVariable"@en .
 
 ns1:SIMetricPrefixedUnit a owl:Class ;
     rdfs:label "SIMetricPrefixedUnit"@en ;
@@ -32,6 +38,8 @@ ns1:SIMetricPrefixedUnit a owl:Class ;
     owl:disjointWith ns1:SINonCoherentDerivedUnit ;
     skos:prefLabel "SIMetricPrefixedUnit"@en ;
     ns1:elucidation "A SI base unit or SI derived unit with a metric prefix."@en .
+
+ns1:Variable rdfs:label "Variable"@en .
 
 ns1:hasPrefixSymbol a owl:DatatypeProperty ;
     rdfs:label "hasPrefixSymbol"@en ;
@@ -106,14 +114,16 @@ ns1:AttoPrefixedUnit a owl:Class ;
     skos:prefLabel "AttoPrefixedUnit"@en ;
     ns1:elucidation "Superclass for all units prefixed with \"atto\" (1e-18)."@en .
 
+ns1:BaseUnit rdfs:label "BaseUnit"@en .
+
 ns1:CentiPrefixedUnit a owl:Class ;
     rdfs:label "CentiPrefixedUnit"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 1e-02 ;
-            owl:onProperty ns1:hasPrefixMultiplier ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:hasMetricPrefix ;
             owl:someValuesFrom ns1:Centi ],
+        [ a owl:Restriction ;
+            owl:hasValue 1e-02 ;
+            owl:onProperty ns1:hasPrefixMultiplier ],
         ns1:MetricSubMultipleUnit ;
     skos:prefLabel "CentiPrefixedUnit"@en ;
     ns1:elucidation "Superclass for all units prefixed with \"centi\" (0.01)."@en .
@@ -134,11 +144,11 @@ ns1:DecaPrefixedUnit a owl:Class ;
 ns1:DeciPrefixedUnit a owl:Class ;
     rdfs:label "DeciPrefixedUnit"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:hasMetricPrefix ;
-            owl:someValuesFrom ns1:Deci ],
-        [ a owl:Restriction ;
             owl:hasValue 1e-01 ;
             owl:onProperty ns1:hasPrefixMultiplier ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:hasMetricPrefix ;
+            owl:someValuesFrom ns1:Deci ],
         ns1:MetricSubMultipleUnit ;
     skos:prefLabel "DeciPrefixedUnit"@en ;
     ns1:elucidation "Superclass for all units prefixed with \"deci\" (0.1)."@en .
@@ -215,14 +225,16 @@ ns1:MegaPrefixedUnit a owl:Class ;
     skos:prefLabel "MegaPrefixedUnit"@en ;
     ns1:elucidation "Superclass for all units prefixed with \"mega\" (1e6)."@en .
 
+ns1:MetricPrefix rdfs:label "MetricPrefix"@en .
+
 ns1:MicroPrefixedUnit a owl:Class ;
     rdfs:label "MicroPrefixedUnit"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:hasMetricPrefix ;
-            owl:someValuesFrom ns1:Micro ],
-        [ a owl:Restriction ;
             owl:hasValue 1e-06 ;
             owl:onProperty ns1:hasPrefixMultiplier ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:hasMetricPrefix ;
+            owl:someValuesFrom ns1:Micro ],
         ns1:MetricSubMultipleUnit ;
     skos:prefLabel "MicroPrefixedUnit"@en ;
     ns1:elucidation "Superclass for all units prefixed with \"micro\" (1e-6)."@en .
@@ -230,11 +242,11 @@ ns1:MicroPrefixedUnit a owl:Class ;
 ns1:MilliPrefixedUnit a owl:Class ;
     rdfs:label "MilliPrefixedUnit"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:hasMetricPrefix ;
-            owl:someValuesFrom ns1:Milli ],
-        [ a owl:Restriction ;
             owl:hasValue 1e-03 ;
             owl:onProperty ns1:hasPrefixMultiplier ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:hasMetricPrefix ;
+            owl:someValuesFrom ns1:Milli ],
         ns1:MetricSubMultipleUnit ;
     skos:prefLabel "MilliPrefixedUnit"@en ;
     ns1:elucidation "Superclass for all units prefixed with \"milli\" (1e-3)."@en .
@@ -242,11 +254,11 @@ ns1:MilliPrefixedUnit a owl:Class ;
 ns1:NanoPrefixedUnit a owl:Class ;
     rdfs:label "NanoPrefixedUnit"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 1e-09 ;
-            owl:onProperty ns1:hasPrefixMultiplier ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:hasMetricPrefix ;
             owl:someValuesFrom ns1:Nano ],
+        [ a owl:Restriction ;
+            owl:hasValue 1e-09 ;
+            owl:onProperty ns1:hasPrefixMultiplier ],
         ns1:MetricSubMultipleUnit ;
     skos:prefLabel "NanoPrefixedUnit"@en ;
     ns1:elucidation "Superclass for all units prefixed with \"nano\" (1e-9)."@en .
@@ -261,11 +273,11 @@ ns1:NonSIUnit a owl:Class ;
 ns1:PetaPrefixedUnit a owl:Class ;
     rdfs:label "PetaPrefixedUnit"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 1e+15 ;
-            owl:onProperty ns1:hasPrefixMultiplier ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:hasMetricPrefix ;
             owl:someValuesFrom ns1:Peta ],
+        [ a owl:Restriction ;
+            owl:hasValue 1e+15 ;
+            owl:onProperty ns1:hasPrefixMultiplier ],
         ns1:MetricMultipleUnit ;
     skos:prefLabel "PetaPrefixedUnit"@en ;
     ns1:elucidation "Superclass for all units prefixed with \"peta\" (1e15)."@en .
@@ -273,11 +285,11 @@ ns1:PetaPrefixedUnit a owl:Class ;
 ns1:PicoPrefixedUnit a owl:Class ;
     rdfs:label "PicoPrefixedUnit"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:hasMetricPrefix ;
-            owl:someValuesFrom ns1:Pico ],
-        [ a owl:Restriction ;
             owl:hasValue 1e-12 ;
             owl:onProperty ns1:hasPrefixMultiplier ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:hasMetricPrefix ;
+            owl:someValuesFrom ns1:Pico ],
         ns1:MetricSubMultipleUnit ;
     skos:prefLabel "PicoPrefixedUnit"@en ;
     ns1:elucidation "Superclass for all units prefixed with \"pico\" (1e-12)."@en .
@@ -285,11 +297,11 @@ ns1:PicoPrefixedUnit a owl:Class ;
 ns1:Quecto a owl:Class ;
     rdfs:label "Quecto"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "q"^^xsd:string ;
-            owl:onProperty ns1:unitSymbolValue ],
-        [ a owl:Restriction ;
             owl:hasValue 1e-30 ;
             owl:onProperty ns1:numberValue ],
+        [ a owl:Restriction ;
+            owl:hasValue "q"^^xsd:string ;
+            owl:onProperty ns1:unitSymbolValue ],
         ns1:SISubMultiplePrefix ;
     skos:prefLabel "Quecto"@en ;
     ns1:elucidation "SI prefix who's value is 1e-30."@en .
@@ -297,11 +309,11 @@ ns1:Quecto a owl:Class ;
 ns1:Quetta a owl:Class ;
     rdfs:label "Quetta"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 1e+30 ;
-            owl:onProperty ns1:numberValue ],
-        [ a owl:Restriction ;
             owl:hasValue "Q"^^xsd:string ;
             owl:onProperty ns1:unitSymbolValue ],
+        [ a owl:Restriction ;
+            owl:hasValue 1e+30 ;
+            owl:onProperty ns1:numberValue ],
         ns1:SIMultiplePrefix ;
     skos:prefLabel "Quetta"@en ;
     ns1:elucidation "SI prefix who's value is 1e30."@en .
@@ -309,11 +321,11 @@ ns1:Quetta a owl:Class ;
 ns1:Ronna a owl:Class ;
     rdfs:label "Ronna"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 1e+27 ;
-            owl:onProperty ns1:numberValue ],
-        [ a owl:Restriction ;
             owl:hasValue "R"^^xsd:string ;
             owl:onProperty ns1:unitSymbolValue ],
+        [ a owl:Restriction ;
+            owl:hasValue 1e+27 ;
+            owl:onProperty ns1:numberValue ],
         ns1:SIMultiplePrefix ;
     skos:prefLabel "Ronna"@en ;
     ns1:elucidation "SI prefix who's value is 1e27."@en .
@@ -321,11 +333,11 @@ ns1:Ronna a owl:Class ;
 ns1:Ronto a owl:Class ;
     rdfs:label "Ronto"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "r"^^xsd:string ;
-            owl:onProperty ns1:unitSymbolValue ],
-        [ a owl:Restriction ;
             owl:hasValue 1e-27 ;
             owl:onProperty ns1:numberValue ],
+        [ a owl:Restriction ;
+            owl:hasValue "r"^^xsd:string ;
+            owl:onProperty ns1:unitSymbolValue ],
         ns1:SISubMultiplePrefix ;
     skos:prefLabel "Ronto"@en ;
     ns1:elucidation "SI prefix who's value is 1e-27."@en .
@@ -362,14 +374,16 @@ ns1:SISpecialUnit a owl:Class ;
     ns1:note "These units are SI coherent by definition."@en ;
     ns1:wikipediaReference "https://en.wikipedia.org/wiki/International_System_of_Units#Derived_units"^^xsd:string .
 
+ns1:SystemUnit rdfs:label "SystemUnit"@en .
+
 ns1:TeraPrefixedUnit a owl:Class ;
     rdfs:label "TeraPrefixedUnit"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:hasMetricPrefix ;
-            owl:someValuesFrom ns1:Tera ],
-        [ a owl:Restriction ;
             owl:hasValue 1e+12 ;
             owl:onProperty ns1:hasPrefixMultiplier ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:hasMetricPrefix ;
+            owl:someValuesFrom ns1:Tera ],
         ns1:MetricMultipleUnit ;
     skos:prefLabel "TeraPrefixedUnit"@en ;
     ns1:elucidation "Superclass for all units prefixed with \"tera\" (1e12)."@en .
@@ -389,11 +403,11 @@ ns1:YoctoPrefixedUnit a owl:Class ;
 ns1:YottaPrefixedUnit a owl:Class ;
     rdfs:label "YottaPrefixedUnit"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:hasMetricPrefix ;
-            owl:someValuesFrom ns1:Yotta ],
-        [ a owl:Restriction ;
             owl:hasValue 1e+24 ;
             owl:onProperty ns1:hasPrefixMultiplier ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:hasMetricPrefix ;
+            owl:someValuesFrom ns1:Yotta ],
         ns1:MetricMultipleUnit ;
     skos:prefLabel "YottaPrefixedUnit"@en ;
     ns1:elucidation "Superclass for all units prefixed with \"yotta\" (1e24)."@en .
@@ -437,11 +451,11 @@ ns1:Atto a owl:Class ;
 ns1:Centi a owl:Class ;
     rdfs:label "Centi"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "c"^^xsd:string ;
-            owl:onProperty ns1:unitSymbolValue ],
-        [ a owl:Restriction ;
             owl:hasValue 1e-02 ;
             owl:onProperty ns1:numberValue ],
+        [ a owl:Restriction ;
+            owl:hasValue "c"^^xsd:string ;
+            owl:onProperty ns1:unitSymbolValue ],
         ns1:SISubMultiplePrefix ;
     skos:prefLabel "Centi"@en ;
     ns1:elucidation "SI prefix who's value is 1/100."@en .
@@ -474,11 +488,11 @@ ns1:Deci a owl:Class ;
 ns1:Exa a owl:Class ;
     rdfs:label "Exa"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "E"^^xsd:string ;
-            owl:onProperty ns1:unitSymbolValue ],
-        [ a owl:Restriction ;
             owl:hasValue 1e+18 ;
             owl:onProperty ns1:numberValue ],
+        [ a owl:Restriction ;
+            owl:hasValue "E"^^xsd:string ;
+            owl:onProperty ns1:unitSymbolValue ],
         ns1:SIMultiplePrefix ;
     skos:prefLabel "Exa"@en ;
     ns1:elucidation "SI prefix who's value is 1e18."@en .
@@ -498,11 +512,11 @@ ns1:Femto a owl:Class ;
 ns1:Giga a owl:Class ;
     rdfs:label "Giga"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "G"^^xsd:string ;
-            owl:onProperty ns1:unitSymbolValue ],
-        [ a owl:Restriction ;
             owl:hasValue 1e+09 ;
             owl:onProperty ns1:numberValue ],
+        [ a owl:Restriction ;
+            owl:hasValue "G"^^xsd:string ;
+            owl:onProperty ns1:unitSymbolValue ],
         ns1:SIMultiplePrefix ;
     skos:prefLabel "Giga"@en ;
     ns1:elucidation "SI prefix who's value is 1e9."@en .
@@ -594,11 +608,11 @@ ns1:Peta a owl:Class ;
 ns1:Pico a owl:Class ;
     rdfs:label "Pico"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "p"^^xsd:string ;
-            owl:onProperty ns1:unitSymbolValue ],
-        [ a owl:Restriction ;
             owl:hasValue 1e-12 ;
             owl:onProperty ns1:numberValue ],
+        [ a owl:Restriction ;
+            owl:hasValue "p"^^xsd:string ;
+            owl:onProperty ns1:unitSymbolValue ],
         ns1:SISubMultiplePrefix ;
     skos:prefLabel "Pico"@en ;
     ns1:elucidation "SI prefix who's value is 1e-12."@en .
@@ -648,11 +662,11 @@ ns1:SIUnitSymbol a owl:Class ;
 ns1:Tera a owl:Class ;
     rdfs:label "Tera"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 1e+12 ;
-            owl:onProperty ns1:numberValue ],
-        [ a owl:Restriction ;
             owl:hasValue "T"^^xsd:string ;
             owl:onProperty ns1:unitSymbolValue ],
+        [ a owl:Restriction ;
+            owl:hasValue 1e+12 ;
+            owl:onProperty ns1:numberValue ],
         ns1:SIMultiplePrefix ;
     skos:prefLabel "Tera"@en ;
     ns1:elucidation "SI prefix who's value is 1e12."@en .
@@ -672,11 +686,11 @@ ns1:Yocto a owl:Class ;
 ns1:Yotta a owl:Class ;
     rdfs:label "Yotta"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Y"^^xsd:string ;
-            owl:onProperty ns1:unitSymbolValue ],
-        [ a owl:Restriction ;
             owl:hasValue 1e+24 ;
             owl:onProperty ns1:numberValue ],
+        [ a owl:Restriction ;
+            owl:hasValue "Y"^^xsd:string ;
+            owl:onProperty ns1:unitSymbolValue ],
         ns1:SIMultiplePrefix ;
     skos:prefLabel "Yotta"@en ;
     ns1:elucidation "SI prefix who's value is 1e24."@en .
@@ -684,11 +698,11 @@ ns1:Yotta a owl:Class ;
 ns1:Zepto a owl:Class ;
     rdfs:label "Zepto"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 1e-21 ;
-            owl:onProperty ns1:numberValue ],
-        [ a owl:Restriction ;
             owl:hasValue "z"^^xsd:string ;
             owl:onProperty ns1:unitSymbolValue ],
+        [ a owl:Restriction ;
+            owl:hasValue 1e-21 ;
+            owl:onProperty ns1:numberValue ],
         ns1:SISubMultiplePrefix ;
     skos:prefLabel "Zepto"@en ;
     ns1:elucidation "SI prefix who's value is 1e-21."@en .
@@ -696,11 +710,11 @@ ns1:Zepto a owl:Class ;
 ns1:Zetta a owl:Class ;
     rdfs:label "Zetta"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Z"^^xsd:string ;
-            owl:onProperty ns1:unitSymbolValue ],
-        [ a owl:Restriction ;
             owl:hasValue 1e-21 ;
             owl:onProperty ns1:numberValue ],
+        [ a owl:Restriction ;
+            owl:hasValue "Z"^^xsd:string ;
+            owl:onProperty ns1:unitSymbolValue ],
         ns1:SIMultiplePrefix ;
     skos:prefLabel "Zetta"@en ;
     ns1:elucidation "SI prefix who's value is 1e21."@en .
@@ -771,17 +785,17 @@ ns1:hasPrefixMultiplier a owl:DatatypeProperty ;
     ns1:elucidation "Relates a SI prefixed unit to the multiplication factor corresponding to the prefix."@en .
 
 [] a owl:AllDisjointClasses ;
+    owl:members ( ns1:DecaPrefixedUnit ns1:HectoPrefixedUnit ns1:TeraPrefixedUnit ns1:PetaPrefixedUnit ns1:ExaPrefixedUnit ns1:MegaPrefixedUnit ns1:KiloPrefixedUnit ns1:GigaPrefixedUnit ns1:ZettaPrefixedUnit ns1:YottaPrefixedUnit ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( ns1:Centi ns1:Pico ns1:Milli ns1:Zepto ns1:Quecto ns1:Micro ns1:Yocto ns1:Femto ns1:Deci ns1:Nano ns1:Atto ns1:Ronto ) .
+
+[] a owl:AllDisjointClasses ;
     owl:members ( ns1:Giga ns1:Tera ns1:Exa ns1:Hecto ns1:Kilo ns1:Mega ns1:Ronna ns1:Yotta ns1:Peta ns1:Quetta ns1:Deca ns1:Zetta ) .
 
 [] a owl:AllDisjointClasses ;
     owl:members ( ns1:PicoPrefixedUnit ns1:DeciPrefixedUnit ns1:FemtoPrefixedUnit ns1:ZeptoPrefixedUnit ns1:AttoPrefixedUnit ns1:MicroPrefixedUnit ns1:MilliPrefixedUnit ns1:CentiPrefixedUnit ns1:NanoPrefixedUnit ns1:YoctoPrefixedUnit ) .
 
 [] a owl:AllDisjointClasses ;
-    owl:members ( ns1:DecaPrefixedUnit ns1:HectoPrefixedUnit ns1:TeraPrefixedUnit ns1:PetaPrefixedUnit ns1:ExaPrefixedUnit ns1:MegaPrefixedUnit ns1:KiloPrefixedUnit ns1:GigaPrefixedUnit ns1:ZettaPrefixedUnit ns1:YottaPrefixedUnit ) .
-
-[] a owl:AllDisjointClasses ;
     owl:members ( ns1:SICoherentDerivedUnit ns1:SIBaseUnit ns1:SISpecialUnit ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( ns1:Centi ns1:Pico ns1:Milli ns1:Zepto ns1:Quecto ns1:Micro ns1:Yocto ns1:Femto ns1:Deci ns1:Nano ns1:Atto ns1:Ronto ) .
 

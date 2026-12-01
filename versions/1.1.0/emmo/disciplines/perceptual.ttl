@@ -121,10 +121,9 @@ A 'Perceptual' becomes a semiotic object, when it is part of a 'Semiotic' proces
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource emmo:EMMO_c74da218_9147_4f03_92d1_8894abca55f3 ;
-    owl:annotatedTarget "Graphical"@en ;
-    emmo:etymology "From the Ancient Greek γραφή (graphḗ) which means drawing, painting, writing, a writing, description, and from γράφω (gráphō) which means scratch, carve."@en ;
-    emmo:note "The term graphical is used in etymological sense, comprising both writings and visual arts."@en .
+    owl:annotatedSource emmo:EMMO_649bf97b_4397_4005_90d9_219755d92e34 ;
+    owl:annotatedTarget "Perceptual"@en ;
+    emmo:etymology "From Latin percipiō, past participle perceptus (“take hold of, obtain, receive, observe”), from per (“by, through”) + capiō (“to take”)."@en .
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
@@ -134,7 +133,8 @@ A 'Perceptual' becomes a semiotic object, when it is part of a 'Semiotic' proces
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource emmo:EMMO_649bf97b_4397_4005_90d9_219755d92e34 ;
-    owl:annotatedTarget "Perceptual"@en ;
-    emmo:etymology "From Latin percipiō, past participle perceptus (“take hold of, obtain, receive, observe”), from per (“by, through”) + capiō (“to take”)."@en .
+    owl:annotatedSource emmo:EMMO_c74da218_9147_4f03_92d1_8894abca55f3 ;
+    owl:annotatedTarget "Graphical"@en ;
+    emmo:etymology "From the Ancient Greek γραφή (graphḗ) which means drawing, painting, writing, a writing, description, and from γράφω (gráphō) which means scratch, carve."@en ;
+    emmo:note "The term graphical is used in etymological sense, comprising both writings and visual arts."@en .
 

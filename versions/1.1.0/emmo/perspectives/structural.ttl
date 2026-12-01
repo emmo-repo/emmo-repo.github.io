@@ -108,16 +108,16 @@ Following the two examples, a marathon individual is a maximal that can be decom
     emmo:elucidation "The superclass for all classes of entities that have no proper parts of the same type of the whole."@en .
 
 [] a owl:Axiom ;
-    rdfs:seeAlso emmo:EMMO_6786b336_e982_4759_8dee_1905a4106591 ;
-    owl:annotatedProperty emmo:definition ;
-    owl:annotatedSource emmo:EMMO_bbca6dfa_7463_4e8d_8280_35862ff50ce0 ;
-    owl:annotatedTarget "Redundant(x) ≡ ∃φ[φ(x) ∧ ∃yRP⟨φ⟩(y, x)]"@en .
-
-[] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
     owl:annotatedSource emmo:EMMO_57c75ca1_bf8a_42bc_85d9_58cfe38c7df2 ;
     owl:annotatedTarget "Fundamental"@en ;
     emmo:etymology "From Latin fundamentum (“foundation”), from fundō (“to lay the foundation (of something), to found”), from fundus (“bottom”)."@en .
+
+[] a owl:Axiom ;
+    rdfs:seeAlso emmo:EMMO_6786b336_e982_4759_8dee_1905a4106591 ;
+    owl:annotatedProperty emmo:definition ;
+    owl:annotatedSource emmo:EMMO_bbca6dfa_7463_4e8d_8280_35862ff50ce0 ;
+    owl:annotatedTarget "Redundant(x) ≡ ∃φ[φ(x) ∧ ∃yRP⟨φ⟩(y, x)]"@en .
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:altLabel ;

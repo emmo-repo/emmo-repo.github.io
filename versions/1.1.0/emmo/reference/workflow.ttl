@@ -178,11 +178,11 @@ emmo:EMMO_9f6ec830_c59f_46aa_8a22_945ba20b6ea3 a owl:Class ;
 
 emmo:EMMO_472a0ca2_58bf_4618_b561_6fe68bd9fd49 a owl:Class ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty [ owl:inverseOf emmo:EMMO_f2fc1ce9_cc3b_4eb5_a112_3c85d1b1374a ] ;
-            owl:someValuesFrom emmo:EMMO_8cf62c94_ae5f_4f80_8669_d5f91178db6d ],
-        [ a owl:Restriction ;
             owl:onProperty emmo:EMMO_60577dea_9019_4537_ac41_80b0fb563d41 ;
             owl:someValuesFrom emmo:EMMO_eaf4640d_651d_4cbe_a315_3d2dc5df3b35 ],
+        [ a owl:Restriction ;
+            owl:onProperty [ owl:inverseOf emmo:EMMO_f2fc1ce9_cc3b_4eb5_a112_3c85d1b1374a ] ;
+            owl:someValuesFrom emmo:EMMO_8cf62c94_ae5f_4f80_8669_d5f91178db6d ],
         emmo:EMMO_bafc17b5_9be4_4823_8bbe_ab4e90b6738c ;
     skos:altLabel "Elaboration"@en,
         "Work"@en ;
@@ -203,7 +203,6 @@ emmo:EMMO_70da982d_1810_4b01_9630_a28e216ecd9a a owl:ObjectProperty ;
     emmo:conceptualisation "The holistic relation connecting a workflow with one of its tasks."@en .
 
 emmo:EMMO_64963ed6_39c9_4258_85e0_6466c4b5420c a owl:Class ;
-    rdfs:label "Workflow"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty emmo:EMMO_8e52c42b_e879_4473_9fa1_4b23428b392b ;
             owl:someValuesFrom emmo:EMMO_4299e344_a321_4ef2_a744_bacfcce80afc ],
@@ -212,14 +211,14 @@ emmo:EMMO_64963ed6_39c9_4258_85e0_6466c4b5420c a owl:Class ;
     emmo:elucidation "A procedure that has at least two procedures (tasks) as proper parts."@en .
 
 [] a owl:Axiom ;
-    rdfs:seeAlso "https://en.wiktionary.org/wiki/procedure"^^xsd:anyURI ;
-    owl:annotatedProperty emmo:conceptualisation ;
-    owl:annotatedSource emmo:EMMO_472a0ca2_58bf_4618_b561_6fe68bd9fd49 ;
-    owl:annotatedTarget "The set of established forms or methods of an organized body for accomplishing a certain task or tasks (Wiktionary)."@en .
-
-[] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
     owl:annotatedSource emmo:EMMO_472a0ca2_58bf_4618_b561_6fe68bd9fd49 ;
     owl:annotatedTarget "Procedure"@en ;
     emmo:etymology "From Latin pro-cedere (“to go forward, to proceed”)."@en .
+
+[] a owl:Axiom ;
+    rdfs:seeAlso "https://en.wiktionary.org/wiki/procedure"^^xsd:anyURI ;
+    owl:annotatedProperty emmo:conceptualisation ;
+    owl:annotatedSource emmo:EMMO_472a0ca2_58bf_4618_b561_6fe68bd9fd49 ;
+    owl:annotatedTarget "The set of established forms or methods of an organized body for accomplishing a certain task or tasks (Wiktionary)."@en .
 

@@ -17,6 +17,7 @@ The Mona Lisa."""@en ;
     ns1:elucidation "A 'Graphical' that stands for a real world object that shows a recognizable pictorial pattern without being necessarily associated to a symbolic language."@en .
 
 ns1:Representation a owl:Class ;
+    rdfs:label "Representation"@en ;
     rdfs:subClassOf ns1:Graphical ;
     skos:prefLabel "Representation"@en ;
     ns1:elucidation "A graphical object aimed to represent schematically the conceptual, temporal or spatial structure of another object, that may or may not exist."@en .
@@ -75,6 +76,7 @@ ns1:Somatosensory a owl:Class ;
     ns1:elucidation "A 'Perceptual' which stands for a real world object whose spatiotemporal pattern makes it identifiable by an observer as a sensation (such as a pressure, pain or temperature)."@en .
 
 ns1:Visual a owl:Class ;
+    rdfs:label "Visual"@en ;
     rdfs:subClassOf ns1:Perceptual ;
     skos:example """A cloud.
 A picture.
@@ -85,6 +87,7 @@ A mail."""@en ;
     ns1:elucidation "A 'Perceptual' which stands for a real world object whose spatiotemporal pattern makes it identifiable by an observer through an optical perception employing the visible part of the electromagnetic spectrum."@en .
 
 ns1:Graphical a owl:Class ;
+    rdfs:label "Graphical"@en ;
     rdfs:subClassOf ns1:Data,
         ns1:Visual ;
     skos:example "'Graphical' objects include writings, pictures, sketches ..."@en ;
@@ -93,6 +96,7 @@ ns1:Graphical a owl:Class ;
     ns1:note "This concept includes only things that are purposely created by an agent."@en .
 
 ns1:Perceptual a owl:Class ;
+    rdfs:label "Perceptual"@en ;
     rdfs:subClassOf ns1:Contrast ;
     owl:equivalentClass [ a owl:Class ;
             owl:unionOf ( ns1:Auditory ns1:Somatosensory ns1:Visual ns1:Gustatory ns1:Olfactory ) ] ;
@@ -122,16 +126,16 @@ A 'Perceptual' becomes a semiotic object, when it is part of a 'Semiotic' proces
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:Perceptual ;
-    owl:annotatedTarget "Perceptual"@en ;
-    ns1:etymology "From Latin percipiō, past participle perceptus (“take hold of, obtain, receive, observe”), from per (“by, through”) + capiō (“to take”)."@en .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
     owl:annotatedSource ns1:Graphical ;
     owl:annotatedTarget "Graphical"@en ;
     ns1:etymology "From the Ancient Greek γραφή (graphḗ) which means drawing, painting, writing, a writing, description, and from γράφω (gráphō) which means scratch, carve."@en ;
     ns1:note "The term graphical is used in etymological sense, comprising both writings and visual arts."@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:Perceptual ;
+    owl:annotatedTarget "Perceptual"@en ;
+    ns1:etymology "From Latin percipiō, past participle perceptus (“take hold of, obtain, receive, observe”), from per (“by, through”) + capiō (“to take”)."@en .
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;

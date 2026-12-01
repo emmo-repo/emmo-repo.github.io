@@ -121,14 +121,14 @@ Following the two examples, a marathon individual is a maximal that can be decom
     ns1:etymology "From Middle English liftime, equivalent to life +‎ time."@en .
 
 [] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:Fundamental ;
-    owl:annotatedTarget "Fundamental"@en ;
-    ns1:etymology "From Latin fundamentum (“foundation”), from fundō (“to lay the foundation (of something), to found”), from fundus (“bottom”)."@en .
-
-[] a owl:Axiom ;
     rdfs:seeAlso ns1:hasRedundantPart ;
     owl:annotatedProperty ns1:definition ;
     owl:annotatedSource ns1:Redundant ;
     owl:annotatedTarget "Redundant(x) ≡ ∃φ[φ(x) ∧ ∃yRP⟨φ⟩(y, x)]"@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:Fundamental ;
+    owl:annotatedTarget "Fundamental"@en ;
+    ns1:etymology "From Latin fundamentum (“foundation”), from fundō (“to lay the foundation (of something), to found”), from fundus (“bottom”)."@en .
 

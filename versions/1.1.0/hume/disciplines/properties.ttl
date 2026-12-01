@@ -1,7 +1,7 @@
 @prefix : <https://w3id.org/emmo/hume/disciplines/properties#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix ns1: <http://www.lesfleursdunormal.fr/static/_downloads/owlready_ontology.owl#> .
-@prefix ns2: <https://w3id.org/emmo#> .
+@prefix ns1: <https://w3id.org/emmo#> .
+@prefix ns2: <http://www.lesfleursdunormal.fr/static/_downloads/owlready_ontology.owl#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -9,30 +9,41 @@
 
 owl:qualifiedCardinality a owl:AnnotationProperty .
 
-ns2:Measurer a owl:Class ;
-    rdfs:subClassOf ns2:Observer ;
+ns1:Declarer rdfs:label "Declarer"@en .
+
+ns1:Interpreter rdfs:label "Interpreter"@en .
+
+ns1:InterpreterByReferent rdfs:label "InterpreterByReferent"@en .
+
+ns1:Measurer a owl:Class ;
+    rdfs:label "Measurer"@en ;
+    rdfs:subClassOf ns1:Observer ;
     skos:prefLabel "Measurer"@en ;
-    ns2:elucidation "An observer that makes use of a measurement tool and provides a quantitative property."@en .
+    ns1:elucidation "An observer that makes use of a measurement tool and provides a quantitative property."@en .
 
-ns2:Modeller a owl:Class ;
+ns1:Modeller a owl:Class ;
     rdfs:label "Modeller"@en ;
-    rdfs:subClassOf ns2:Estimator ;
+    rdfs:subClassOf ns1:Estimator ;
     skos:prefLabel "Modeller"@en ;
-    ns2:elucidation "A estimator that uses modelling to declare a property of an object (i.e. infer a property from other properties)."@en .
+    ns1:elucidation "A estimator that uses modelling to declare a property of an object (i.e. infer a property from other properties)."@en .
 
-ns2:hasCharacterised a owl:ObjectProperty ;
+ns1:SemioticEntity rdfs:label "SemioticEntity"@en .
+
+ns1:Semiotics rdfs:label "Semiotics"@en .
+
+ns1:hasCharacterised a owl:ObjectProperty ;
     rdfs:label "hasCharacterised"@en ;
-    ns1:python_name "hasCharacterised"@en ;
-    rdfs:domain ns2:Determiner ;
-    rdfs:subPropertyOf ns2:hasDeclared ;
+    ns2:python_name "hasCharacterised"@en ;
+    rdfs:domain ns1:Determiner ;
+    rdfs:subPropertyOf ns1:hasDeclared ;
     skos:prefLabel "hasCharacterised"@en .
 
-ns2:hasCharacteriser a owl:ObjectProperty ;
+ns1:hasCharacteriser a owl:ObjectProperty ;
     rdfs:label "hasCharacteriser"@en ;
-    ns1:python_name "hasCharacteriser"@en ;
-    rdfs:domain ns2:Property ;
-    rdfs:range ns2:Determiner ;
-    rdfs:subPropertyOf ns2:hasDeclarer ;
+    ns2:python_name "hasCharacteriser"@en ;
+    rdfs:domain ns1:Property ;
+    rdfs:range ns1:Determiner ;
+    rdfs:subPropertyOf ns1:hasDeclarer ;
     skos:prefLabel "hasCharacteriser"@en .
 
 : a owl:Ontology ;
@@ -53,7 +64,13 @@ Subclasses of property are subclasses that spesialise the type of observation pr
     owl:imports <https://w3id.org/emmo/1.1.0/perspectives/semiotics> ;
     owl:versionIRI <https://w3id.org/emmo/1.1.0/hume/disciplines/properties> ;
     owl:versionInfo "1.1.0"^^xsd:string ;
-    ns2:contact "emmo@emmc.eu"^^xsd:string .
+    ns1:contact "emmo@emmc.eu"^^xsd:string .
+
+ns1:Estimator rdfs:label "Estimator"@en .
+
+ns1:Observer rdfs:label "Observer"@en .
+
+ns1:Determiner rdfs:label "Determiner"@en .
 
 [] owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger .
 

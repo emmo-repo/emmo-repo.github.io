@@ -69,8 +69,6 @@ organization: person or group of people that has its own functions with responsi
     skos:prefLabel "Organisation"@en ;
     emmo:elucidation "An holistic system of people that has its own functions with responsibilities, authorities and relationships to achieve its objectives."@en .
 
-emmo:EMMO_ceaaf9f7_fd11_424b_8fda_9afa186af186 rdfs:label "Constituent"@en .
-
 emmo:EMMO_3c7f239f_e833_4a2b_98a1_c88831770c1b a owl:ObjectProperty ;
     rdfs:label "hasComponent"@en ;
     rdfs:domain emmo:EMMO_65a007dc_2550_46b0_b394_3346c67fbb69 ;

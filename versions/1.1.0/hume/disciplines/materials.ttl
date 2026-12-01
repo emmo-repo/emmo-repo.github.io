@@ -124,6 +124,8 @@ ns1:Conductor a owl:Class ;
     skos:prefLabel "Conductor"@en ;
     ns1:elucidation "Materials with high concentrations of mobile charge carriers (e.g., free electron gas) that respond to an electric field by establishing a continuous macroscopic current density governed by Ohm's law."@en .
 
+ns1:ContinuumSubstance rdfs:label "ContinuumSubstance"@en .
+
 ns1:CrystalCell a owl:Class ;
     rdfs:label "CrystalCell"@en ;
     rdfs:subClassOf ns1:MesoscopicSubstance ;
@@ -146,6 +148,8 @@ ns1:DiamagneticMaterial a owl:Class ;
     rdfs:subClassOf ns1:MagneticResponseMaterial ;
     skos:prefLabel "DiamagneticMaterial"@en ;
     ns1:elucidation "Materials composed of atoms with no net intrinsic magnetic moment, responding to an external field by inducing a weak, opposing magnetic moment."@en .
+
+ns1:Dispersion rdfs:label "Dispersion"@en .
 
 ns1:DuctileIron a owl:Class ;
     rdfs:label "DuctileIron"@en ;
@@ -201,6 +205,8 @@ ns1:Fireclay a owl:Class ;
     rdfs:subClassOf ns1:RefractoryCeramic ;
     skos:prefLabel "Fireclay"@en .
 
+ns1:Fluid rdfs:label "Fluid"@en .
+
 ns1:GasSensingMaterial a owl:Class ;
     rdfs:label "GasSensingMaterial"@en ;
     rdfs:subClassOf ns1:ChemicalAndBiochemicalMaterial ;
@@ -244,6 +250,10 @@ ns1:IsotropicMaterial a owl:Class ;
     skos:prefLabel "IsotropicMaterial"@en ;
     ns1:elucidation "A material whose properties do not depend on the direction in which measurements are taken."@en .
 
+ns1:Liquid rdfs:label "Liquid"@en .
+
+ns1:LiquidSolution rdfs:label "LiquidSolution"@en .
+
 ns1:LowCarbonSteel a owl:Class ;
     rdfs:label "LowCarbonSteel"@en ;
     rdfs:subClassOf ns1:LowAlloySteel ;
@@ -272,8 +282,6 @@ ns1:MartensiticStainlessSteel a owl:Class ;
     rdfs:subClassOf ns1:StainlessSteel ;
     skos:prefLabel "MartensiticStainlessSteel"@en .
 
-ns1:MatterByType rdfs:label "MatterByType"@en .
-
 ns1:MediumCarbonSteel a owl:Class ;
     rdfs:label "MediumCarbonSteel"@en ;
     rdfs:subClassOf ns1:LowAlloySteel ;
@@ -290,6 +298,8 @@ ns1:MiscellaneousNonFerrousAlloy a owl:Class ;
     rdfs:label "MiscellaneousNonFerrousAlloy"@en ;
     rdfs:subClassOf ns1:NonFerrousAlloy ;
     skos:prefLabel "MiscellaneousNonFerrousAlloy"@en .
+
+ns1:Mixture rdfs:label "Mixture"@en .
 
 ns1:Multiferroic a owl:Class ;
     rdfs:label "Multiferroic"@en ;
@@ -331,6 +341,10 @@ ns1:PhaseChangeMaterial a owl:Class ;
     rdfs:subClassOf ns1:ThermalAndThermoelectricMaterial ;
     skos:prefLabel "PhaseChangeMaterial"@en ;
     ns1:elucidation "Materials that absorb or release large quantities of latent heat during a reversible phase transition at a specific temperature."@en .
+
+ns1:PhaseHeterogeneousMixture rdfs:label "PhaseHeterogeneousMixture"@en .
+
+ns1:PhaseHomogeneousMixture rdfs:label "PhaseHomogeneousMixture"@en .
 
 ns1:PhotovoltaicMaterial a owl:Class ;
     rdfs:label "PhotovoltaicMaterial"@en ;
@@ -409,10 +423,14 @@ ns1:SingleCrystal a owl:Class ;
     ns1:elucidation "A crystalline state is a single crystal when the periodic and repeated arrangement of atoms is perfect or extends throughout the entirety of the specimen without interruption."@en ;
     ns1:iupacReference <https://doi.org/10.1351/goldbook.12754> .
 
+ns1:Solution rdfs:label "Solution"@en .
+
 ns1:SpecialRefractoryCeramic a owl:Class ;
     rdfs:label "SpecialRefractoryCeramic"@en ;
     rdfs:subClassOf ns1:RefractoryCeramic ;
     skos:prefLabel "SpecialRefractoryCeramic"@en .
+
+ns1:StateOfMatter rdfs:label "StateOfMatter"@en .
 
 ns1:StructuralClayProduct a owl:Class ;
     rdfs:label "StructuralClayProduct"@en ;
@@ -435,6 +453,8 @@ ns1:Superconductor a owl:Class ;
     rdfs:subClassOf ns1:ElectricalAndElectronicMaterial ;
     skos:prefLabel "Superconductor"@en ;
     ns1:elucidation "Materials that exhibit zero electrical resistance and the expulsion of magnetic fields (the Meissner effect) when cooled below a critical temperature."@en .
+
+ns1:Suspension rdfs:label "Suspension"@en .
 
 ns1:TexturedMaterial a owl:Class ;
     rdfs:label "TexturedMaterial"@en ;
@@ -528,6 +548,10 @@ ns1:AmorphousMaterial a owl:Class ;
     ns1:conceptualisation "While the strict definition of amorphous state includes gases and plasmas, in these states are usually not considered materials in matearial science. Restricting amorphous state only to condensed matter, is the way in which we define the class of amorphous materials."@en ;
     ns1:elucidation "An amorphous state which is also condensed matter."@en .
 
+ns1:AmorphousState rdfs:label "AmorphousState"@en .
+
+ns1:AqueousSolution rdfs:label "AqueousSolution"@en .
+
 ns1:CompactMaterial a owl:Class ;
     rdfs:label "CompactMaterial"@en ;
     rdfs:subClassOf ns1:MaterialByCompactness ;
@@ -546,6 +570,8 @@ ns1:HighAlloySteel a owl:Class ;
     rdfs:subClassOf ns1:Steel ;
     skos:prefLabel "HighAlloySteel"@en .
 
+ns1:LiquidGasSuspension rdfs:label "LiquidGasSuspension"@en .
+
 ns1:MaterialBySize a owl:Class ;
     rdfs:label "MaterialBySize"@en ;
     rdfs:seeAlso <https://www.iso.org/obp/ui/#iso:std:iso:80004:-1:ed-1:v1:en> ;
@@ -563,8 +589,6 @@ ns1:MetallicMaterial a owl:Class ;
     skos:prefLabel "MetallicMaterial"@en ;
     ns1:elucidation "Inorganic substance, consisting of one or more metallic elements, and often small amount of nonmetallic elements."@en ;
     ns1:note "Metallic materials are known for their shiny luster, excellent electrical/thermal conductivity, malleability (shapable by hammering), and ductility (can be drawn into wires), due to metallic bonding (shared electrons); they often form alloys (like steel from iron/carbon) to enhance these properties for diverse applications."@en .
-
-ns1:OrdinaryMatter rdfs:label "OrdinaryMatter"@en .
 
 ns1:Powder a owl:Class ;
     rdfs:label "Powder"@en ;
@@ -590,6 +614,8 @@ ns1:ClayProduct a owl:Class ;
     rdfs:label "ClayProduct"@en ;
     rdfs:subClassOf ns1:CeramicMaterial ;
     skos:prefLabel "ClayProduct"@en .
+
+ns1:CondensedMatter rdfs:label "CondensedMatter"@en .
 
 ns1:CopperAlloy a owl:Class ;
     rdfs:label "CopperAlloy"@en ;
@@ -646,6 +672,8 @@ ns1:MaterialByOrigin a owl:Class ;
     rdfs:label "MaterialByOrigin"@en ;
     rdfs:subClassOf ns1:Material ;
     skos:prefLabel "MaterialByOrigin"@en .
+
+ns1:MesoscopicSubstance rdfs:label "MesoscopicSubstance"@en .
 
 ns1:MetalAlloy a owl:Class ;
     rdfs:label "MetalAlloy"@en ;
@@ -878,11 +906,18 @@ Here we embrace this definition in its wide and literal meaning, even if in prac
     ns1:etymology "From Ancient Greek κρύσταλλος (krústallos, “clear ice”), from κρύος (krúos, “frost”) [Wiktionary]"@en .
 
 [] a owl:Axiom ;
-    rdfs:seeAlso <https://en.wiktionary.org/wiki/ceramic> ;
+    rdfs:seeAlso <https://en.wiktionary.org/wiki/powder> ;
     owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:CeramicMaterial ;
-    owl:annotatedTarget "CeramicMaterial"@en ;
-    ns1:etymology "From Ancient Greek κεραμικός (keramikós, “potter's”) [Wiktionary]"@en .
+    owl:annotatedSource ns1:Powder ;
+    owl:annotatedTarget "Powder"@en ;
+    ns1:etymology "From Latin pulverem, accusative singular of Latin pulvis (“dust, powder”) [Wiktionary]"@en .
+
+[] a owl:Axiom ;
+    rdfs:seeAlso <https://en.wiktionary.org/wiki/compact> ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:CompactMaterial ;
+    owl:annotatedTarget "CompactMaterial"@en ;
+    ns1:etymology "From Latin compāctus, perfect passive participle of compingō (“join together”), from com- (“together”) + pangō (“fasten”) [Wiktionary]"@en .
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
@@ -897,16 +932,9 @@ Here we embrace this definition in its wide and literal meaning, even if in prac
     owl:annotatedTarget "The distinction between amorphous and crystalline is about structural isotropy. Property isotropy is not necessarly related to structural isotropy (e.g., an amorphous material can express some anisotropic property under external conditions such a stress, flow, fields)."@en .
 
 [] a owl:Axiom ;
-    rdfs:seeAlso <https://en.wiktionary.org/wiki/compact> ;
+    rdfs:seeAlso <https://en.wiktionary.org/wiki/ceramic> ;
     owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:CompactMaterial ;
-    owl:annotatedTarget "CompactMaterial"@en ;
-    ns1:etymology "From Latin compāctus, perfect passive participle of compingō (“join together”), from com- (“together”) + pangō (“fasten”) [Wiktionary]"@en .
-
-[] a owl:Axiom ;
-    rdfs:seeAlso <https://en.wiktionary.org/wiki/powder> ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:Powder ;
-    owl:annotatedTarget "Powder"@en ;
-    ns1:etymology "From Latin pulverem, accusative singular of Latin pulvis (“dust, powder”) [Wiktionary]"@en .
+    owl:annotatedSource ns1:CeramicMaterial ;
+    owl:annotatedTarget "CeramicMaterial"@en ;
+    ns1:etymology "From Ancient Greek κεραμικός (keramikós, “potter's”) [Wiktionary]"@en .
 

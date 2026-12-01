@@ -66,7 +66,7 @@ EMMO is released under a Creative Commons license Attribution 4.0 International 
     bibo:doi "10.5281/zenodo.5730500"^^xsd:string ;
     bibo:status <http://purl.org/ontology/bibo/status/published> ;
     vann:preferredNamespacePrefix "emmo"^^xsd:string ;
-    vann:preferredNamespaceUri "https://w3id.org/emmo"^^xsd:string ;
+    vann:preferredNamespaceUri "https://w3id.org/emmo#"^^xsd:string ;
     rdfs:comment "The EMMO should be reasoned in order to visualize all inferences and class hierarchy in Protege (ctrl+R hotkey).  It is tested with both the HermiT (preferred) and HermiT reasoners."@en ;
     owl:imports <https://w3id.org/emmo/1.1.0/contributors-mappings>,
         <https://w3id.org/emmo/1.1.0/disciplines> ;

@@ -10,6 +10,8 @@
 ns1:ElementaryParticle rdfs:subClassOf ns1:PhysicalParticleByBond ;
     owl:disjointWith ns1:BondedParticle .
 
+ns1:GenericPhysicalSystem rdfs:label "GenericPhysicalSystem"@en .
+
 ns1:Heteronuclear a owl:Class ;
     rdfs:label "Heteronuclear"@en ;
     rdfs:subClassOf ns1:Molecule ;
@@ -96,12 +98,13 @@ ns1:AntiMatter a owl:Class ;
     ns1:note "This branch is not expanded due to the limited use of such entities."@en .
 
 ns1:Atom a owl:Class ;
+    rdfs:label "Atom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty ns1:hasSpatialPart ;
-            owl:someValuesFrom ns1:Nucleus ],
+            owl:someValuesFrom ns1:Electron ],
         [ a owl:Restriction ;
             owl:onProperty ns1:hasSpatialPart ;
-            owl:someValuesFrom ns1:Electron ],
+            owl:someValuesFrom ns1:Nucleus ],
         ns1:MolecularEntity ;
     skos:altLabel "ChemicalElement"@en ;
     skos:prefLabel "Atom"@en ;
@@ -128,6 +131,7 @@ spin 2: O15 in ground state."""@en ;
     ns1:elucidation "A non-elementary particle (bonded) of a fundamental bosonic type (integer spin)."@en .
 
 ns1:CompositePhysicalObject a owl:Class ;
+    rdfs:label "CompositePhysicalObject"@en ;
     rdfs:subClassOf ns1:PhysicalObjectByBond ;
     owl:disjointWith ns1:BondedObject ;
     skos:prefLabel "CompositePhysicalObject"@en ;
@@ -154,6 +158,7 @@ ns1:Neutron a owl:Class ;
     ns1:wikipediaReference "https://en.wikipedia.org/wiki/Neutron"^^xsd:string .
 
 ns1:OrdinaryMatter a owl:Class ;
+    rdfs:label "OrdinaryMatter"@en ;
     rdfs:subClassOf ns1:MatterByType ;
     skos:prefLabel "OrdinaryMatter"@en ;
     ns1:elucidation "Matter composed of only matter particles, excluding anti-matter particles."@en .
@@ -169,6 +174,7 @@ ns1:PhysicalPhenomenon a owl:Class ;
     ns1:elucidation "The class of individuals standing for causally non-convex interacting systems."@en .
 
 ns1:Substance a owl:Class ;
+    rdfs:label "Substance"@en ;
     rdfs:subClassOf ns1:CompositePhysicalObject,
         ns1:MatterByStructure ;
     skos:example "A litre of water."@en,
@@ -192,6 +198,7 @@ ns1:Baryon a owl:Class ;
     ns1:wikipediaReference "https://en.wikipedia.org/wiki/Baryon"^^xsd:string .
 
 ns1:BondedObject a owl:Class ;
+    rdfs:label "BondedObject"@en ;
     rdfs:subClassOf ns1:PhysicalObjectByBond ;
     skos:prefLabel "BondedObject"@en ;
     ns1:conceptualisation "A bonded object is a sequence of fundamental interactions that can be described approximatively by Schrodinger formulation. A bonded object is typically characterised by having quantum states (e.g.  electron states in an atom, energy levels of a molecule). Furthermore, a bonded object is made of elementary particles that travels from the beginning to the end of the entity (i.e. a bonded object doesn't change its components)."@en ;
@@ -210,6 +217,7 @@ spin 3/2: He5 in ground state, Delta baryons (excitations of the proton and neut
     ns1:elucidation "A non-elementary particle (bonded) of a fundamental fermionic type (half-integer spin)."@en .
 
 ns1:Fermion a owl:Class ;
+    rdfs:label "Fermion"@en ;
     rdfs:subClassOf ns1:PhysicalParticleBySpin ;
     owl:disjointWith ns1:Boson ;
     skos:prefLabel "Fermion"@en ;
@@ -231,9 +239,11 @@ ns1:HybridMatter a owl:Class ;
     skos:prefLabel "HybridMatter"@en ;
     ns1:elucidation "Matter composed of both matter and antimatter fundamental particles."@en .
 
-ns1:InteractingSystem ns1:OWLRL2DLAxioms "DisjointUnionOf: PhysicalObject, PhysicalPhenomenon"^^xsd:string .
+ns1:InteractingSystem rdfs:label "InteractingSystem"@en ;
+    ns1:OWLRL2DLAxioms "DisjointUnionOf: PhysicalObject, PhysicalPhenomenon"^^xsd:string .
 
 ns1:MatterByStructure a owl:Class ;
+    rdfs:label "MatterByStructure"@en ;
     rdfs:subClassOf ns1:Matter ;
     skos:prefLabel "MatterByStructure"@en ;
     ns1:conceptualisation "Matter can be categorized according to its structure in two types, by drawing a line between particulate matter (i.e., from elementary particles up to molecules) and aggregate of such particulates. When such aggregates show an homogeneity of property, according to some criteria, we call it a substance."@en ;
@@ -241,6 +251,7 @@ ns1:MatterByStructure a owl:Class ;
     ns1:note "Particulate matter and substance are not a covering for matter. Non-particulate matter are not represented with a class for simplicity."@en .
 
 ns1:MolecularEntity a owl:Class ;
+    rdfs:label "MolecularEntity"@en ;
     rdfs:isDefinedBy "https://goldbook.iupac.org/terms/view/M03986"@en ;
     rdfs:subClassOf ns1:ParticulateMatter ;
     skos:altLabel "ChemicalEntity"@en ;
@@ -283,23 +294,27 @@ ns1:Nucleus a owl:Class ;
     ns1:elucidation "The small, dense region at the centre of an atom consisting of protons and neutrons."@en .
 
 ns1:PhysicalObjectByBond a owl:Class ;
+    rdfs:label "PhysicalObjectByBond"@en ;
     rdfs:subClassOf ns1:PhysicalObject ;
     skos:prefLabel "PhysicalObjectByBond"@en ;
     ns1:elucidation "Categorisation of physical objects by how they are bonded."@en .
 
 ns1:PhysicalParticleByBond a owl:Class ;
+    rdfs:label "PhysicalParticleByBond"@en ;
     rdfs:subClassOf ns1:PhysicalParticle ;
     skos:prefLabel "PhysicalParticleByBond"@en ;
     ns1:OWLRL2DLAxioms "DisjointUnionOf: BondedParticle, ElementaryParticle"^^xsd:string ;
     ns1:elucidation "Categorisation of physical particles by whether they are bonded."@en .
 
 ns1:PhysicalParticleBySpin a owl:Class ;
+    rdfs:label "PhysicalParticleBySpin"@en ;
     rdfs:subClassOf ns1:PhysicalParticle ;
     skos:prefLabel "PhysicalParticleBySpin"@en ;
     ns1:OWLRL2DLAxioms "DisjointUnionOf: Boson, Fermion"^^xsd:string ;
     ns1:elucidation "Categorisation of physical particles by whether they have integer or half-odd-integer spin."@en .
 
 ns1:MatterByType a owl:Class ;
+    rdfs:label "MatterByType"@en ;
     rdfs:subClassOf ns1:Matter ;
     skos:prefLabel "MatterByType"@en ;
     ns1:OWLRL2DLAxioms "DisjointUnionOf: AntiMatter, HybridMatter, OrdinaryMatter"^^xsd:string ;
@@ -314,6 +329,7 @@ ns1:Nucleon a owl:Class ;
     ns1:wikipediaReference "https://en.wikipedia.org/wiki/Nucleon"^^xsd:string .
 
 ns1:ParticulateMatter a owl:Class ;
+    rdfs:label "ParticulateMatter"@en ;
     rdfs:subClassOf ns1:BondedParticle,
         ns1:MatterByStructure ;
     owl:equivalentClass [ a owl:Class ;
@@ -322,6 +338,7 @@ ns1:ParticulateMatter a owl:Class ;
     ns1:elucidation "Matter in the form of particulate of bonded constituents."@en .
 
 ns1:PhysicalParticle a owl:Class ;
+    rdfs:label "PhysicalParticle"@en ;
     rdfs:subClassOf ns1:CausalStructure ;
     skos:altLabel "Particle"@en ;
     skos:prefLabel "PhysicalParticle"@en ;
@@ -330,12 +347,14 @@ ns1:PhysicalParticle a owl:Class ;
     ns1:note "The scope of the physical particle definition goes from the elementary particles to molecules, as fundamental constituents of substances."@en .
 
 ns1:Boson a owl:Class ;
+    rdfs:label "Boson"@en ;
     rdfs:subClassOf ns1:PhysicalParticleBySpin ;
     skos:prefLabel "Boson"@en ;
     ns1:elucidation "A physical particle with integer spin that follows Bose–Einstein statistics."@en ;
     ns1:wikipediaReference "https://en.wikipedia.org/wiki/Boson"^^xsd:string .
 
 ns1:Matter a owl:Class ;
+    rdfs:label "Matter"@en ;
     rdfs:subClassOf ns1:PhysicalObject ;
     skos:altLabel "PhysicalSubstance"@en ;
     skos:prefLabel "Matter"@en ;
@@ -350,6 +369,7 @@ Matter is categorized by:
         "Matter includes ordinary- and anti-matter. It is possible to have entities that are made of particle and anti-particles (e.g. mesons made of a quark and an anti-quark pair) so that it is possible to have entities that are somewhat heterogeneous with regards to this distinction."@en .
 
 ns1:PhysicalObject a owl:Class ;
+    rdfs:label "PhysicalObject"@en ;
     rdfs:subClassOf ns1:InteractingSystem ;
     owl:disjointWith ns1:PhysicalPhenomenon ;
     skos:prefLabel "PhysicalObject"@en ;
@@ -360,6 +380,7 @@ A physical phenomenon is defined as a causally non-convex interacting system, co
     ns1:elucidation "The class of individuals standing for causally convex interacting systems."@en .
 
 ns1:BondedParticle a owl:Class ;
+    rdfs:label "BondedParticle"@en ;
     rdfs:subClassOf ns1:BondedObject,
         ns1:PhysicalParticleByBond ;
     skos:prefLabel "BondedParticle"@en ;
@@ -398,24 +419,24 @@ ns1:Meson a owl:Class ;
     owl:annotatedTarget "Particle"@en ;
     ns1:etymology "From Latin particula (“small part, particle”), diminutive of pars (“part, piece”)."@en .
 
-[] a owl:AllDisjointClasses ;
-    owl:members ( ns1:HybridMatter ns1:OrdinaryMatter ns1:AntiMatter ) .
-
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
     owl:annotatedSource ns1:PhysicalObject ;
     owl:annotatedTarget "PhysicalObject"@en ;
     ns1:etymology "From Latin physica \"study of nature\" (and Ancient Greek φυσικός, “natural”), and Medieval Latin obiectum (“object”, literally “thrown against”)."@en .
 
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:Matter ;
-    owl:annotatedTarget "Matter"@en ;
-    ns1:etymology "From Latin materia (“matter, stuff, material”), from mater (“mother”)."@en .
+[] a owl:AllDisjointClasses ;
+    owl:members ( ns1:HybridMatter ns1:OrdinaryMatter ns1:AntiMatter ) .
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
     owl:annotatedSource ns1:Substance ;
     owl:annotatedTarget "Substance"@en ;
     ns1:etymology "From Latin substantia (“substance, essence”), from substāns, present active participle of substō (“exist”, literally “stand under”), from sub + stō (“stand”) [Wikictionary]"@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:Matter ;
+    owl:annotatedTarget "Matter"@en ;
+    ns1:etymology "From Latin materia (“matter, stuff, material”), from mater (“mother”)."@en .
 

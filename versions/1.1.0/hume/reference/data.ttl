@@ -21,10 +21,7 @@ ns1:ClassicalData a owl:Class ;
     skos:prefLabel "ClassicalData"@en ;
     ns1:elucidation "Data that are expressed through classical physics mechanisms, having one value and one state, and being in the same place at the same time."@en .
 
-ns1:Contrast rdfs:label "Contrast"@en .
-
 ns1:DiscreteData a owl:Class ;
-    rdfs:label "DiscreteData"@en ;
     rdfs:subClassOf ns1:DataByDiscretness ;
     skos:example "A text is a collection of discrete symbols. A compact disc is designed to host discrete states in the form of pits and lands."@en ;
     skos:prefLabel "DiscreteData"@en ;
@@ -90,7 +87,6 @@ ns1:Datum a owl:Class ;
     ns1:elucidation "A self-consistent encoded data entity."@en .
 
 ns1:DataByDiscretness a owl:Class ;
-    rdfs:label "DataByDiscretness"@en ;
     rdfs:subClassOf ns1:Data ;
     skos:prefLabel "DataByDiscretness"@en ;
     ns1:OWLRL2DLAxioms "EquivalentTo: AnalogData or DiscreteData"^^xsd:string ;
@@ -116,6 +112,4 @@ ns1:DataByStructure a owl:Class ;
     skos:prefLabel "DataByStructure"@en ;
     ns1:OWLRL2DLAxioms "EquivalentTo: Dataset or Datum"^^xsd:string ;
     ns1:elucidation "Categorisation of data by its structure."@en .
-
-ns1:Data rdfs:label "Data"@en .
 

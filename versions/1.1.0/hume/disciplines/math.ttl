@@ -269,7 +269,6 @@ ns1:Expression a owl:Class ;
     ns1:elucidation "A well-formed finite combination of mathematical symbols according to some specific rules."@en .
 
 ns1:MathematicalFormula a owl:Class ;
-    rdfs:label "MathematicalFormula"@en ;
     rdfs:comment "The set X is called domain and the set Y range or codomain."@en ;
     rdfs:subClassOf ns1:Mathematical,
         ns1:SymbolicConstruct ;
@@ -338,7 +337,6 @@ and so forth..."""@en ;
     ns1:elucidation "Arrays are ordered mathematical objects who's elementary spatial parts are numbers. Their dimensionality is constructed with spatial direct parthood, where 1-dimensional arrays have spatial direct parts Number and n-dimensional array have spatial direct parts (n-1)-dimensional arrays."@en .
 
 ns1:Equation a owl:Class ;
-    rdfs:label "Equation"@en ;
     rdfs:comment """An equation with variables can always be represented as:
 
 f(v0, v1, ..., vn) = g(v0, v1, ..., vn)
@@ -406,13 +404,13 @@ ns1:Mathematical a owl:Class ;
     owl:annotatedTarget "Variable"@en ;
     ns1:etymology "Fom Latin variabilis (\"changeable\")."@en .
 
-[] owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger .
-
-[] owl:qualifiedCardinality "3"^^xsd:nonNegativeInteger .
-
 [] a owl:Axiom ;
     owl:annotatedProperty ns1:elucidation ;
     owl:annotatedSource ns1:Variable ;
     owl:annotatedTarget "A variable is a symbolic object that stands for any other mathematical object, such as  number, a vector, a matrix, a function, the argument of a function, a set, an element of a set."@en ;
     ns1:wikipediaReference "https://en.wikipedia.org/wiki/Variable_(mathematics)"^^xsd:anyURI .
+
+[] owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger .
+
+[] owl:qualifiedCardinality "3"^^xsd:nonNegativeInteger .
 

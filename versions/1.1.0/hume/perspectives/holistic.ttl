@@ -135,11 +135,10 @@ The role type requires that also the whole type depends on the existence of part
     ns1:elucidation "An entity that is categorized according to its relation with a whole through a parthood relation and that contributes to it according to an holistic criterion, where the type of the whole is not the type of the part."@en .
 
 [] a owl:Axiom ;
-    owl:annotatedProperty skos:altLabel ;
-    owl:annotatedSource ns1:Role ;
-    owl:annotatedTarget "Part"@en ;
-    ns1:etymology "From Latin partire, partiri ‘divide, share’."@en ;
-    ns1:note "The term 'part' is here intended not only in mereological sense but also as role. For example. the term part is used to define the role played by an actor, specifying not only a mereological participation of the actor to an act, but also a specific role for that actor."@en .
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:Whole ;
+    owl:annotatedTarget "Whole"@en ;
+    ns1:etymology "From Middle English hole (“healthy, unhurt, whole”)."@en .
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
@@ -154,10 +153,11 @@ The role type requires that also the whole type depends on the existence of part
     ns1:etymology "From French rôle, from obsolete French roule ‘roll’, referring originally to the roll of paper on which the actor's part was written."@en .
 
 [] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:Whole ;
-    owl:annotatedTarget "Whole"@en ;
-    ns1:etymology "From Middle English hole (“healthy, unhurt, whole”)."@en .
+    owl:annotatedProperty skos:altLabel ;
+    owl:annotatedSource ns1:Role ;
+    owl:annotatedTarget "Part"@en ;
+    ns1:etymology "From Latin partire, partiri ‘divide, share’."@en ;
+    ns1:note "The term 'part' is here intended not only in mereological sense but also as role. For example. the term part is used to define the role played by an actor, specifying not only a mereological participation of the actor to an act, but also a specific role for that actor."@en .
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:altLabel ;
