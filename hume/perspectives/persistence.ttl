@@ -14,7 +14,6 @@ ns2:affects a owl:AsymmetricProperty,
         owl:ObjectProperty ;
     rdfs:label "affects"@en ;
     ns1:python_name "affects"@en ;
-    rdfs:comment "The relation between a process P that through overlaps an object O."@en ;
     rdfs:domain ns2:Process ;
     rdfs:range ns2:Object ;
     rdfs:subPropertyOf ns2:throughOverlaps ;
@@ -28,7 +27,6 @@ ns2:generates a owl:AsymmetricProperty,
         owl:ObjectProperty ;
     rdfs:label "generates"@en ;
     ns1:python_name "generates"@en ;
-    rdfs:comment "The relation between an object O that proper overlaps a process P, where the non-overlapping part of P is caused by O."@en ;
     rdfs:range ns2:Process ;
     rdfs:subPropertyOf ns2:isLeftBy ;
     owl:inverseOf ns2:isGeneratedBy ;
@@ -41,7 +39,6 @@ ns2:gets a owl:AsymmetricProperty,
         owl:ObjectProperty ;
     rdfs:label "gets"@en ;
     ns1:python_name "gets"@en ;
-    rdfs:comment "The relation between an object O1 that proper overlaps an object O2, where the non-overlapping part of O2 causes O1."@en ;
     rdfs:range ns2:Object ;
     rdfs:subPropertyOf ns2:isJoinedBy ;
     owl:inverseOf ns2:isAddedTo ;
@@ -54,13 +51,22 @@ ns2:hasObjectInput a owl:AsymmetricProperty,
         owl:ObjectProperty ;
     rdfs:label "hasObjectInput"@en ;
     ns1:python_name "hasObjectInput"@en ;
-    rdfs:comment "The relation between a process P that proper overlaps an object O, where the non-overlapping part of O causes P."@en ;
     rdfs:range ns2:Object ;
     rdfs:subPropertyOf ns2:hasInput ;
     owl:inverseOf ns2:isObjectInputOf ;
     skos:prefLabel "hasObjectInput"@en ;
     ns2:elucidation "The relation between a process P that proper overlaps an object O, where the non-overlapping part of O causes P."@en ;
     ns2:illustration "https://raw.githubusercontent.com/emmo-repo/EMMO/master/doc/figs/hasObjectInput.png"^^xsd:string .
+
+ns2:impacts a owl:ObjectProperty ;
+    rdfs:label "impacts"@en ;
+    ns1:python_name "impacts"@en ;
+    rdfs:domain ns2:Process ;
+    rdfs:range ns2:Process ;
+    rdfs:subPropertyOf ns2:foreruns ;
+    owl:inverseOf ns2:isImpactedBy ;
+    skos:prefLabel "impacts"@en ;
+    ns2:elucidation "An indirect causal relation that relates process P1 to process P2 where the output of process P1 is the input to process P2."@en .
 
 ns2:isContributedBy a owl:AsymmetricProperty,
         owl:IrreflexiveProperty,
@@ -76,7 +82,6 @@ ns2:isInfluencedBy a owl:AsymmetricProperty,
         owl:ObjectProperty ;
     rdfs:label "isInfluencedBy"@en ;
     ns1:python_name "isInfluencedBy"@en ;
-    rdfs:comment "The relation between an object O that proper overlaps a process P, where the non-overlapping part of P causes O."@en ;
     rdfs:range ns2:Process ;
     rdfs:subPropertyOf ns2:isJoinedBy ;
     owl:inverseOf ns2:influences ;
@@ -99,7 +104,6 @@ ns2:isPartakenBy a owl:AsymmetricProperty,
         owl:ObjectProperty ;
     rdfs:label "isPartakenBy"@en ;
     ns1:python_name "isPartakenBy"@en ;
-    rdfs:comment "The relation between an object O1 that through overlaps an object O2."@en ;
     rdfs:subPropertyOf ns2:isThroughOverlappedBy ;
     owl:inverseOf ns2:partakesIn ;
     skos:prefLabel "isPartakenBy"@en ;
@@ -128,7 +132,6 @@ ns2:isProcessOutputOf a owl:AsymmetricProperty,
         owl:ObjectProperty ;
     rdfs:label "isProcessOutputOf"@en ;
     ns1:python_name "isProcessOutputOf"@en ;
-    rdfs:comment "The relation between a process P1 that proper overlaps a process P2, where the non overlapping part of P1 is caused by P2."@en ;
     rdfs:domain ns2:Process ;
     rdfs:subPropertyOf ns2:isOutputOf ;
     owl:inverseOf ns2:hasProcessOutput ;
@@ -140,13 +143,23 @@ ns2:isRemovedFrom a owl:AsymmetricProperty,
         owl:ObjectProperty ;
     rdfs:label "isRemovedFrom"@en ;
     ns1:python_name "isRemovedFrom"@en ;
-    rdfs:comment "The relation between an object O1 and a object O2 that proper overlap, where the non overapping part of O2 is caused by O1."@en ;
     rdfs:domain ns2:Object ;
     rdfs:range ns2:Object ;
     rdfs:subPropertyOf ns2:leaves ;
     owl:inverseOf ns2:releases ;
     skos:prefLabel "isRemovedFrom"@en ;
     ns2:elucidation "The relation between an object O1 and a object O2 that proper overlap, where the non overapping part of O2 is caused by O1."@en .
+
+ns2:processedTo a owl:AsymmetricProperty,
+        owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "processedTo"@en ;
+    ns1:python_name "processedTo"@en ;
+    rdfs:subPropertyOf ns2:foreruns ;
+    owl:inverseOf ns2:processedFrom ;
+    skos:altLabel "isProcessedTo"@en ;
+    skos:prefLabel "processedTo"@en ;
+    ns2:elucidation "An indirect causal relation that relates the input of a process to its output."@en .
 
 : a owl:Ontology ;
     dcterms:abstract ""@en ;
@@ -158,14 +171,13 @@ ns2:isRemovedFrom a owl:AsymmetricProperty,
     dcterms:title "Persistence"@en ;
     rdfs:comment <https://orcid.org/FrancescoZaccarini>,
         "The EMMO requires HermiT reasoner plugin in order to visualize all inferences and class hierarchy (ctrl+R hotkey in Protege)."@en ;
-    owl:imports <https://w3id.org/emmo/1.0.3/perspectives/perspective> ;
-    owl:versionIRI <https://w3id.org/emmo/1.0.3/hume/perspectives/persistence> ;
-    owl:versionInfo "1.0.3"^^xsd:string ;
+    owl:imports <https://w3id.org/emmo/1.0.4/perspectives/perspective> ;
+    owl:versionIRI <https://w3id.org/emmo/1.0.4/hume/perspectives/persistence> ;
+    owl:versionInfo "1.0.4"^^xsd:string ;
     ns2:contact "emmo@emmc.eu"^^xsd:string .
 
 ns2:Behaviour a owl:Class ;
     rdfs:label "Behaviour"@en ;
-    rdfs:comment "A process which is a temporal part of an object."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty [ owl:inverseOf ns2:hasBehaviour ] ;
             owl:someValuesFrom ns2:Object ],
@@ -175,8 +187,6 @@ ns2:Behaviour a owl:Class ;
     ns2:elucidation "A process which is a temporal part of an object."@en .
 
 ns2:Constituent a owl:Class ;
-    rdfs:label "Constituent"@en ;
-    rdfs:comment "An object which is a spatial part of another object."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty [ owl:inverseOf ns2:hasConstituent ] ;
             owl:someValuesFrom ns2:Object ],
@@ -188,7 +198,6 @@ ns2:Constituent a owl:Class ;
 
 ns2:ConstitutiveProcess a owl:Class ;
     rdfs:label "ConstitutiveProcess"@en ;
-    rdfs:comment "A process which is a spatial part of an object."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty [ owl:inverseOf ns2:hasConstitutiveProcess ] ;
             owl:someValuesFrom ns2:Object ],
@@ -209,7 +218,6 @@ ns2:Participant a owl:Class ;
 
 ns2:Stage a owl:Class ;
     rdfs:label "Stage"@en ;
-    rdfs:comment "A process which is a temporal part of another process."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty [ owl:inverseOf ns2:hasStage ] ;
             owl:someValuesFrom ns2:Process ],
@@ -220,7 +228,6 @@ ns2:Stage a owl:Class ;
 
 ns2:Status a owl:Class ;
     rdfs:label "Status"@en ;
-    rdfs:comment "An object which is a temporal part of a process."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty [ owl:inverseOf ns2:hasStatus ] ;
             owl:someValuesFrom ns2:Process ],
@@ -232,7 +239,6 @@ ns2:Status a owl:Class ;
 
 ns2:SubObject a owl:Class ;
     rdfs:label "SubObject"@en ;
-    rdfs:comment "An object which is a temporal part of another object."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty [ owl:inverseOf ns2:hasSubObject ] ;
             owl:someValuesFrom ns2:Object ],
@@ -244,7 +250,6 @@ ns2:SubObject a owl:Class ;
 
 ns2:SubProcess a owl:Class ;
     rdfs:label "SubProcess"@en ;
-    rdfs:comment "A process which is a spatial part of another process."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty [ owl:inverseOf ns2:hasSubProcess ] ;
             owl:someValuesFrom ns2:Process ],
@@ -261,7 +266,6 @@ ns2:contributesTo a owl:AsymmetricProperty,
         owl:ObjectProperty ;
     rdfs:label "contributesTo"@en ;
     ns1:python_name "contributesTo"@en ;
-    rdfs:comment "The relation between a process P1 that through overlaps a process P2."@en ;
     rdfs:domain ns2:Process ;
     rdfs:range ns2:Process ;
     rdfs:subPropertyOf ns2:throughOverlaps ;
@@ -280,7 +284,6 @@ ns2:hasBehaviour a owl:ObjectProperty ;
 ns2:hasConstituent a owl:ObjectProperty ;
     rdfs:label "hasConstituent"@en ;
     ns1:python_name "hasConstituent"@en ;
-    rdfs:comment "The relation between an object and one of its holistic part that contributes to the object under some spatial-based criteria."@en ;
     rdfs:domain ns2:Object ;
     rdfs:range ns2:Constituent ;
     rdfs:subPropertyOf ns2:hasNonTemporalPart ;
@@ -290,7 +293,6 @@ ns2:hasConstituent a owl:ObjectProperty ;
 ns2:hasConstitutiveProcess a owl:ObjectProperty ;
     rdfs:label "hasConstitutiveProcess"@en ;
     ns1:python_name "hasConstitutiveProcess"@en ;
-    rdfs:comment "Relates an object to one of its constitutive process parts that contributes to the object under some spatial-based criteria."@en ;
     rdfs:domain ns2:Object ;
     rdfs:range ns2:ConstitutiveProcess ;
     rdfs:subPropertyOf ns2:hasNonTemporalPart ;
@@ -302,7 +304,6 @@ ns2:hasObjectOutput a owl:AsymmetricProperty,
         owl:ObjectProperty ;
     rdfs:label "hasObjectOutput"@en ;
     ns1:python_name "hasObjectOutput"@en ;
-    rdfs:comment "The relation between a process P that proper overlaps an object O, where the non-overlapping part of O is caused by P."@en ;
     rdfs:range ns2:Object ;
     rdfs:subPropertyOf ns2:hasOutput ;
     skos:prefLabel "hasObjectOutput"@en ;
@@ -314,8 +315,7 @@ ns2:hasParticipant a owl:ObjectProperty ;
     ns1:python_name "hasParticipant"@en ;
     rdfs:comment """Participation is a parthood relation: you must be part of the process to contribute to it. A participant whose 4D extension is totally contained within the process.
 
-Participation is not under direct parthood since a process is not strictly related to reductionism, but it's a way to categorise temporal regions by the interpreters."""@en,
-        "The relation between a process and an object participating to it, i.e. that is relevant to the process itself."@en ;
+Participation is not under direct parthood since a process is not strictly related to reductionism, but it's a way to categorise temporal regions by the interpreters."""@en ;
     rdfs:domain ns2:Process ;
     rdfs:range ns2:Participant ;
     rdfs:subPropertyOf ns2:hasNonTemporalPart ;
@@ -327,7 +327,6 @@ ns2:hasProcessInput a owl:AsymmetricProperty,
         owl:ObjectProperty ;
     rdfs:label "hasProcessInput"@en ;
     ns1:python_name "hasProcessInput"@en ;
-    rdfs:comment "The relation between a process P1 that proper overlaps a process P2, where the non-overlapping part of P2 causes P1."@en ;
     rdfs:range ns2:Process ;
     rdfs:subPropertyOf ns2:hasInput ;
     skos:prefLabel "hasProcessInput"@en ;
@@ -339,7 +338,6 @@ ns2:hasProcessOutput a owl:AsymmetricProperty,
         owl:ObjectProperty ;
     rdfs:label "hasProcessOutput"@en ;
     ns1:python_name "hasProcessOutput"@en ;
-    rdfs:comment "The relation between a process P1 that proper overlaps a process P2, where the non-overlapping part of P2 is caused by P1."@en ;
     rdfs:range ns2:Process ;
     rdfs:subPropertyOf ns2:hasOutput ;
     skos:prefLabel "hasProcessOutput"@en ;
@@ -373,7 +371,6 @@ ns2:hasSubObject a owl:ObjectProperty ;
 ns2:hasSubProcess a owl:ObjectProperty ;
     rdfs:label "hasSubProcess"@en ;
     ns1:python_name "hasSubProcess"@en ;
-    rdfs:comment "The relation between a process and one of its process parts."@en ;
     rdfs:domain ns2:Process ;
     rdfs:range ns2:SubProcess ;
     rdfs:subPropertyOf ns2:hasNonTemporalPart ;
@@ -385,7 +382,6 @@ ns2:influences a owl:AsymmetricProperty,
         owl:ObjectProperty ;
     rdfs:label "influences"@en ;
     ns1:python_name "influences"@en ;
-    rdfs:comment "The relation between a process P that proper overlaps an object O, where the non overlapping part of P is cause of O."@en ;
     rdfs:subPropertyOf ns2:joins ;
     skos:prefLabel "influences"@en ;
     ns2:elucidation "The relation between a process P that proper overlaps an object O, where the non overlapping part of P is cause of O."@en .
@@ -395,7 +391,6 @@ ns2:isAddedTo a owl:AsymmetricProperty,
         owl:ObjectProperty ;
     rdfs:label "isAddedTo"@en ;
     ns1:python_name "isAddedTo"@en ;
-    rdfs:comment "The relation between an object O1 and a object O2 that proper overlap, and the overlapping part of O1 is: a) next of the non overlapping part and b) a constituent of O2."@en ;
     rdfs:domain ns2:Object ;
     rdfs:range ns2:Object ;
     rdfs:subPropertyOf ns2:joins ;
@@ -415,7 +410,6 @@ ns2:isGeneratedBy a owl:AsymmetricProperty,
         owl:ObjectProperty ;
     rdfs:label "isGeneratedBy"@en ;
     ns1:python_name "isGeneratedBy"@en ;
-    rdfs:comment "The relation between a process P that proper overlaps an object O , where the non overapping part of P is caused by O."@en ;
     rdfs:domain ns2:Process ;
     rdfs:range ns2:Object ;
     rdfs:subPropertyOf ns2:leaves ;
@@ -435,7 +429,6 @@ ns2:partakesIn a owl:AsymmetricProperty,
         owl:ObjectProperty ;
     rdfs:label "partakesIn"@en ;
     ns1:python_name "partakesIn"@en ;
-    rdfs:comment "The relation between an object O1 that through overlaps an object O2."@en ;
     rdfs:domain ns2:Object ;
     rdfs:range ns2:Object ;
     rdfs:subPropertyOf ns2:throughOverlaps ;
@@ -448,7 +441,6 @@ ns2:participatesTo a owl:AsymmetricProperty,
         owl:ObjectProperty ;
     rdfs:label "participatesTo"@en ;
     ns1:python_name "participatesTo"@en ;
-    rdfs:comment "The relation between an object O that through overlaps a process P."@en ;
     rdfs:domain ns2:Object ;
     rdfs:range ns2:Process ;
     rdfs:subPropertyOf ns2:throughOverlaps ;
@@ -456,32 +448,11 @@ ns2:participatesTo a owl:AsymmetricProperty,
     ns2:elucidation "The relation between an object O that through overlaps a process P."@en ;
     ns2:illustration "https://raw.githubusercontent.com/emmo-repo/EMMO/master/doc/figs/participatesTo.png"^^xsd:string .
 
-ns2:processedFrom a owl:AsymmetricProperty,
-        owl:IrreflexiveProperty,
-        owl:ObjectProperty ;
-    rdfs:label "processedFrom"@en ;
-    ns1:python_name "processedFrom"@en ;
-    rdfs:subPropertyOf ns2:successorOf ;
-    skos:prefLabel "processedFrom"@en .
-
-ns2:processedTo a owl:AsymmetricProperty,
-        owl:IrreflexiveProperty,
-        owl:ObjectProperty ;
-    rdfs:label "processedTo"@en ;
-    ns1:python_name "processedTo"@en ;
-    rdfs:comment "An indirect causal relation that relates the input of a process to its output."@en ;
-    rdfs:subPropertyOf ns2:foreruns ;
-    owl:inverseOf ns2:processedFrom ;
-    skos:altLabel "isProcessedTo"@en ;
-    skos:prefLabel "processedTo"@en ;
-    ns2:elucidation "An indirect causal relation that relates the input of a process to its output."@en .
-
 ns2:releases a owl:AsymmetricProperty,
         owl:IrreflexiveProperty,
         owl:ObjectProperty ;
     rdfs:label "releases"@en ;
     ns1:python_name "releases"@en ;
-    rdfs:comment "The relation between an object O1 that proper overlaps an object O2, where the non-overlapping part of O2 is caused by O1."@en ;
     rdfs:range ns2:Object ;
     rdfs:subPropertyOf ns2:isLeftBy ;
     skos:prefLabel "releases"@en ;
@@ -497,12 +468,17 @@ ns2:Persistence a owl:Class ;
 This perspective provides classes aimed to represent concepts similar to the ones of endurant and perdurant (a.k.a. continuant and occurrent). However, in the EMMO case, an entity is defined as an object or a process according to a specific type, and not per-se. For this reason an entity in the EMMO can be classified both object or a process depending on the reference type, due to the underlying 4D framework (e.g. an individual may belong both to the class of runners and the class of running process), and the distinction is purely representational.
 This categorisation has been introduced due to the large use of object/process commonsensical concepts, and the fact that our language distinguish between nouns and verbs to address things, forcing the separation between things that happens and things that persist."""@en .
 
+ns2:isImpactedBy a owl:ObjectProperty ;
+    rdfs:label "isImpactedBy"@en ;
+    ns1:python_name "isImpactedBy"@en ;
+    rdfs:subPropertyOf ns2:successorOf ;
+    skos:prefLabel "isImpactedBy"@en .
+
 ns2:isIncomingOverlappedBy a owl:AsymmetricProperty,
         owl:IrreflexiveProperty,
         owl:ObjectProperty ;
     rdfs:label "isIncomingOverlappedBy"@en ;
     ns1:python_name "isIncomingOverlappedBy"@en ;
-    rdfs:comment "The relation between an item I1 that proper overlaps an item I2, where the non-overlapping part of I2 causes I1."@en ;
     rdfs:domain ns2:Item ;
     rdfs:range ns2:Item ;
     rdfs:subPropertyOf ns2:properOverlaps ;
@@ -511,12 +487,20 @@ ns2:isIncomingOverlappedBy a owl:AsymmetricProperty,
     ns2:elucidation "The relation between an item I1 that proper overlaps an item I2, where the non-overlapping part of I2 causes I1."@en ;
     ns2:illustration "https://raw.githubusercontent.com/emmo-repo/EMMO/master/doc/figs/isIncomingOverlappedBy.png"^^xsd:string .
 
+ns2:isInputOf a owl:AsymmetricProperty,
+        owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "isInputOf"@en ;
+    ns1:python_name "isInputOf"@en ;
+    rdfs:subPropertyOf ns2:incomingOverlaps ;
+    owl:inverseOf ns2:hasInput ;
+    skos:prefLabel "isInputOf"@en .
+
 ns2:isLeftBy a owl:AsymmetricProperty,
         owl:IrreflexiveProperty,
         owl:ObjectProperty ;
     rdfs:label "isLeftBy"@en ;
     ns1:python_name "isLeftBy"@en ;
-    rdfs:comment "The relation between an object O that proper overlaps an item I, where the non-overlapping part of I is caused by O."@en ;
     rdfs:domain ns2:Object ;
     rdfs:subPropertyOf ns2:isOutgoingOverlappedBy ;
     owl:inverseOf ns2:leaves ;
@@ -529,7 +513,6 @@ ns2:isOutgoingOverlappedBy a owl:AsymmetricProperty,
         owl:ObjectProperty ;
     rdfs:label "isOutgoingOverlappedBy"@en ;
     ns1:python_name "isOutgoingOverlappedBy"@en ;
-    rdfs:comment "The relation between an item I1 that proper overlaps an item I2, where the non-overlapping part of I2 is caused by I1."@en ;
     rdfs:domain ns2:Item ;
     rdfs:range ns2:Item ;
     rdfs:subPropertyOf ns2:properOverlaps ;
@@ -537,16 +520,6 @@ ns2:isOutgoingOverlappedBy a owl:AsymmetricProperty,
     skos:prefLabel "isOutgoingOverlappedBy"@en ;
     ns2:elucidation "The relation between an item I1 that proper overlaps an item I2, where the non-overlapping part of I2 is caused by I1."@en ;
     ns2:illustration "https://raw.githubusercontent.com/emmo-repo/EMMO/master/doc/figs/isOutgoingOverlappedBy.png"^^xsd:string .
-
-ns2:isOutputOf a owl:AsymmetricProperty,
-        owl:IrreflexiveProperty,
-        owl:ObjectProperty ;
-    rdfs:label "isOutputOf"@en ;
-    ns1:python_name "isOutputOf"@en ;
-    rdfs:range ns2:Process ;
-    rdfs:subPropertyOf ns2:outgoingOverlaps ;
-    owl:inverseOf ns2:hasOutput ;
-    skos:prefLabel "isOutputOf"@en .
 
 ns2:joins a owl:AsymmetricProperty,
         owl:IrreflexiveProperty,
@@ -557,23 +530,24 @@ ns2:joins a owl:AsymmetricProperty,
     owl:inverseOf ns2:isJoinedBy ;
     skos:prefLabel "joins"@en .
 
-<urn:swrl:var#x> a swrl:Variable .
-
-<urn:swrl:var#y> a swrl:Variable .
-
-<urn:swrl:var#z> a swrl:Variable .
-
-ns2:hasInput a owl:AsymmetricProperty,
+ns2:processedFrom a owl:AsymmetricProperty,
         owl:IrreflexiveProperty,
         owl:ObjectProperty ;
-    rdfs:label "hasInput"@en ;
-    ns1:python_name "hasInput"@en ;
-    rdfs:comment "The relation between a process P that proper overlaps an item I, where the non-overlapping part of I causes P."@en ;
+    rdfs:label "processedFrom"@en ;
+    ns1:python_name "processedFrom"@en ;
+    rdfs:subPropertyOf ns2:successorOf ;
+    skos:prefLabel "processedFrom"@en .
+
+ns2:hasOutput a owl:AsymmetricProperty,
+        owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "hasOutput"@en ;
+    ns1:python_name "hasOutput"@en ;
     rdfs:domain ns2:Process ;
-    rdfs:subPropertyOf ns2:isIncomingOverlappedBy ;
-    skos:prefLabel "hasInput"@en ;
-    ns2:elucidation "The relation between a process P that proper overlaps an item I, where the non-overlapping part of I causes P."@en ;
-    ns2:illustration "https://raw.githubusercontent.com/emmo-repo/EMMO/master/doc/figs/hasInput.png"^^xsd:string .
+    rdfs:subPropertyOf ns2:isOutgoingOverlappedBy ;
+    skos:prefLabel "hasOutput"@en ;
+    ns2:elucidation "The relation between a process P that proper overlaps an item I, where the non-overlapping part of I is caused by P."@en ;
+    ns2:illustration "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.2/figs/hasOutput.png"^^xsd:string .
 
 ns2:incomingOverlaps a owl:AsymmetricProperty,
         owl:IrreflexiveProperty,
@@ -583,21 +557,11 @@ ns2:incomingOverlaps a owl:AsymmetricProperty,
     rdfs:subPropertyOf ns2:properOverlaps ;
     skos:prefLabel "incomingOverlaps"@en .
 
-ns2:isInputOf a owl:AsymmetricProperty,
-        owl:IrreflexiveProperty,
-        owl:ObjectProperty ;
-    rdfs:label "isInputOf"@en ;
-    ns1:python_name "isInputOf"@en ;
-    rdfs:subPropertyOf ns2:incomingOverlaps ;
-    owl:inverseOf ns2:hasInput ;
-    skos:prefLabel "isInputOf"@en .
-
 ns2:isJoinedBy a owl:AsymmetricProperty,
         owl:IrreflexiveProperty,
         owl:ObjectProperty ;
     rdfs:label "isJoinedBy"@en ;
     ns1:python_name "isJoinedBy"@en ;
-    rdfs:comment "The relation between an object O that proper overlaps an item I, where the non-overlapping part of I causes O."@en ;
     rdfs:domain ns2:Object ;
     rdfs:subPropertyOf ns2:isIncomingOverlappedBy ;
     skos:prefLabel "isJoinedBy"@en ;
@@ -629,29 +593,25 @@ ns2:ObjectByContext a owl:Class ;
 
 ns2:ProcessByContext a owl:Class ;
     rdfs:label "ProcessByContext"@en ;
-    rdfs:comment "The superclass for all classes that categorise projects according to their mereological and persistence context"@en ;
     rdfs:subClassOf ns2:Process ;
     skos:prefLabel "ProcessByContext"@en ;
     ns2:elucidation "The superclass for all classes that categorise projects according to their mereological and persistence context"@en .
 
-ns2:hasOutput a owl:AsymmetricProperty,
+ns2:isOutputOf a owl:AsymmetricProperty,
         owl:IrreflexiveProperty,
         owl:ObjectProperty ;
-    rdfs:label "hasOutput"@en ;
-    ns1:python_name "hasOutput"@en ;
-    rdfs:comment "The relation between a process P that proper overlaps an item I, where the non-overlapping part of I is caused by P."@en ;
-    rdfs:domain ns2:Process ;
-    rdfs:subPropertyOf ns2:isOutgoingOverlappedBy ;
-    skos:prefLabel "hasOutput"@en ;
-    ns2:elucidation "The relation between a process P that proper overlaps an item I, where the non-overlapping part of I is caused by P."@en ;
-    ns2:illustration "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.2/figs/hasOutput.png"^^xsd:string .
+    rdfs:label "isOutputOf"@en ;
+    ns1:python_name "isOutputOf"@en ;
+    rdfs:range ns2:Process ;
+    rdfs:subPropertyOf ns2:outgoingOverlaps ;
+    owl:inverseOf ns2:hasOutput ;
+    skos:prefLabel "isOutputOf"@en .
 
 ns2:throughOverlaps a owl:AsymmetricProperty,
         owl:IrreflexiveProperty,
         owl:ObjectProperty ;
     rdfs:label "throughOverlaps"@en ;
     ns1:python_name "throughOverlaps"@en ;
-    rdfs:comment "The relation between an item I1 that proper overlaps an Item I2 where I1 has two non-overlapping parts, one that causes I2 and one that is a cause of I2."@en ;
     rdfs:domain ns2:Item ;
     rdfs:range ns2:Item ;
     rdfs:subPropertyOf ns2:properOverlaps ;
@@ -659,6 +619,23 @@ ns2:throughOverlaps a owl:AsymmetricProperty,
     skos:prefLabel "throughOverlaps"@en ;
     ns2:elucidation "The relation between an item I1 that proper overlaps an Item I2 where I1 has two non-overlapping parts, one that causes I2 and one that is a cause of I2."@en ;
     ns2:illustration "https://raw.githubusercontent.com/emmo-repo/EMMO/master/doc/figs/throughOverlaps.png"^^xsd:string .
+
+<urn:swrl:var#x> a swrl:Variable .
+
+<urn:swrl:var#y> a swrl:Variable .
+
+<urn:swrl:var#z> a swrl:Variable .
+
+ns2:hasInput a owl:AsymmetricProperty,
+        owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "hasInput"@en ;
+    ns1:python_name "hasInput"@en ;
+    rdfs:domain ns2:Process ;
+    rdfs:subPropertyOf ns2:isIncomingOverlappedBy ;
+    skos:prefLabel "hasInput"@en ;
+    ns2:elucidation "The relation between a process P that proper overlaps an item I, where the non-overlapping part of I causes P."@en ;
+    ns2:illustration "https://raw.githubusercontent.com/emmo-repo/EMMO/master/doc/figs/hasInput.png"^^xsd:string .
 
 ns2:isThroughOverlappedBy a owl:AsymmetricProperty,
         owl:IrreflexiveProperty,
@@ -703,17 +680,38 @@ For this reason, the definition of object is done by considering only item tempo
             rdf:first [ a swrl:IndividualPropertyAtom ;
                     swrl:argument1 <urn:swrl:var#x> ;
                     swrl:argument2 <urn:swrl:var#y> ;
-                    swrl:propertyPredicate ns2:isInputOf ] ;
+                    swrl:propertyPredicate ns2:isOutputOf ] ;
             rdf:rest [ a swrl:AtomList ;
                     rdf:first [ a swrl:IndividualPropertyAtom ;
                             swrl:argument1 <urn:swrl:var#y> ;
                             swrl:argument2 <urn:swrl:var#z> ;
-                            swrl:propertyPredicate ns2:hasOutput ] ;
+                            swrl:propertyPredicate ns2:hasInput ] ;
                     rdf:rest () ] ] ;
     swrl:head [ a swrl:AtomList ;
             rdf:first [ a swrl:IndividualPropertyAtom ;
                     swrl:argument1 <urn:swrl:var#x> ;
                     swrl:argument2 <urn:swrl:var#z> ;
-                    swrl:propertyPredicate ns2:processedTo ] ;
-            rdf:rest () ] .
+                    swrl:propertyPredicate ns2:processedFrom ] ;
+            rdf:rest () ] ;
+    ns2:note "Implements ProcessedFrom."@en .
+
+[] a swrl:Imp ;
+    swrl:body [ a swrl:AtomList ;
+            rdf:first [ a swrl:IndividualPropertyAtom ;
+                    swrl:argument1 <urn:swrl:var#x> ;
+                    swrl:argument2 <urn:swrl:var#y> ;
+                    swrl:propertyPredicate ns2:hasInput ] ;
+            rdf:rest [ a swrl:AtomList ;
+                    rdf:first [ a swrl:IndividualPropertyAtom ;
+                            swrl:argument1 <urn:swrl:var#y> ;
+                            swrl:argument2 <urn:swrl:var#z> ;
+                            swrl:propertyPredicate ns2:isOutputOf ] ;
+                    rdf:rest () ] ] ;
+    swrl:head [ a swrl:AtomList ;
+            rdf:first [ a swrl:IndividualPropertyAtom ;
+                    swrl:argument1 <urn:swrl:var#x> ;
+                    swrl:argument2 <urn:swrl:var#z> ;
+                    swrl:propertyPredicate ns2:isImpactedBy ] ;
+            rdf:rest () ] ;
+    ns2:note "Implements impactedBy."@en .
 

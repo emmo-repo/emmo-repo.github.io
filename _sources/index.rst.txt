@@ -3,5 +3,9 @@
    :includehidden:
    :hidden:
 
-   Reference Index <emmo>
+   About <about.rst>
+   Reference Index <emmo.rst>
+
+.. include:: ../README.md
+   :parser: myst_parser.sphinx_
 

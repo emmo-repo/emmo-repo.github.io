@@ -13,7 +13,7 @@ dcterms:bibliographicCitation a owl:AnnotationProperty .
 
 dcterms:created a owl:AnnotationProperty .
 
-dcterms:hasFormat a owl:ObjectProperty .
+dcterms:hasFormat a owl:AnnotationProperty .
 
 dcterms:issued a owl:AnnotationProperty .
 
@@ -23,7 +23,7 @@ dcterms:source a owl:AnnotationProperty .
 
 bibo:doi a owl:AnnotationProperty .
 
-bibo:status a owl:ObjectProperty .
+bibo:status a owl:AnnotationProperty .
 
 vann:preferredNamespacePrefix a owl:AnnotationProperty .
 
@@ -68,13 +68,13 @@ EMMO is released under a Creative Commons license Attribution 4.0 International 
     vann:preferredNamespacePrefix "emmo"^^xsd:string ;
     vann:preferredNamespaceUri "https://w3id.org/emmo"^^xsd:string ;
     rdfs:comment "The EMMO should be reasoned in order to visualize all inferences and class hierarchy in Protege (ctrl+R hotkey).  It is tested with both the HermiT (preferred) and HermiT reasoners."@en ;
-    owl:imports <https://w3id.org/emmo/1.0.3/contributors-mappings>,
-        <https://w3id.org/emmo/1.0.3/disciplines> ;
-    owl:priorVersion "1.0.2"^^xsd:string ;
-    owl:versionIRI <https://w3id.org/emmo/1.0.3/emmo> ;
-    owl:versionInfo "1.0.3"^^xsd:string ;
+    owl:imports <https://w3id.org/emmo/1.0.4/contributors-mappings>,
+        <https://w3id.org/emmo/1.0.4/disciplines> ;
+    owl:priorVersion "1.0.3"^^xsd:string ;
+    owl:versionIRI <https://w3id.org/emmo/1.0.4/emmo> ;
+    owl:versionInfo "1.0.4"^^xsd:string ;
     foaf:homepage <https://github.com/emmo-repo/EMMO> ;
     foaf:logo "https://github.com/emmo-repo/EMMO/raw/master/doc/emmo-logo.png"^^xsd:string ;
     foaf:mbox <mailto:emmo@emmc.eu> ;
-    emmo:EMMO_1246b120_abbe_4840_b0f8_3e4348b24a17 "emmo@emmc.eu"^^xsd:string .
+    emmo:contact "emmo@emmc.eu"^^xsd:string .
 

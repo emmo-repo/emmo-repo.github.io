@@ -9,7 +9,6 @@
 
 ns1:Pictorial a owl:Class ;
     rdfs:label "Pictorial"@en ;
-    rdfs:comment "A 'Graphical' that stands for a real world object that shows a recognizable pictorial pattern without being necessarily associated to a symbolic language."@en ;
     rdfs:subClassOf ns1:Graphical ;
     skos:example """A drawing of a cat.
 A circle on a paper sheet.
@@ -19,7 +18,6 @@ The Mona Lisa."""@en ;
 
 ns1:Representation a owl:Class ;
     rdfs:label "Representation"@en ;
-    rdfs:comment "A graphical object aimed to represent schematically the conceptual, temporal or spatial structure of another object, that may or may not exist."@en ;
     rdfs:subClassOf ns1:Graphical ;
     skos:prefLabel "Representation"@en ;
     ns1:elucidation "A graphical object aimed to represent schematically the conceptual, temporal or spatial structure of another object, that may or may not exist."@en .
@@ -35,14 +33,13 @@ ns1:Representation a owl:Class ;
     dcterms:publisher <https://emmc.eu> ;
     dcterms:title "Perceptual"@en ;
     rdfs:comment "The EMMO requires FacT++ reasoner plugin in order to visualize all inferences and class hierarchy (ctrl+R hotkey in Protege)."@en ;
-    owl:imports <https://w3id.org/emmo/1.0.3/reference/data> ;
-    owl:versionIRI <https://w3id.org/emmo/1.0.3/hume/disciplines/perceptual> ;
-    owl:versionInfo "1.0.3"^^xsd:string ;
+    owl:imports <https://w3id.org/emmo/1.0.4/reference/data> ;
+    owl:versionIRI <https://w3id.org/emmo/1.0.4/hume/disciplines/perceptual> ;
+    owl:versionInfo "1.0.4"^^xsd:string ;
     ns1:contact "emmo@emmc.eu"^^xsd:string .
 
 ns1:Auditory a owl:Class ;
     rdfs:label "Auditory"@en ;
-    rdfs:comment "A 'Perceptual' which stands for a real world object whose spatiotemporal pattern makes it identifiable by an observer as a sound."@en ;
     rdfs:subClassOf ns1:Perceptual ;
     skos:altLabel "Sound"@en ;
     skos:example """When we use the term 'sound' what are we referring to? The EMMO identifies a sound as the physical object that can be heard by the observer (more exactly, by the sensor of the observer).
@@ -56,35 +53,30 @@ If the waveform is travelling through a cable as electronic signal (analog or di
 
 ns1:Document a owl:Class ;
     rdfs:label "Document"@en ;
-    rdfs:comment "A heterogeneous object made of different graphical object parts."@en ;
     rdfs:subClassOf ns1:Graphical ;
     skos:prefLabel "Document"@en ;
     ns1:elucidation "A heterogeneous object made of different graphical object parts."@en .
 
 ns1:Gustatory a owl:Class ;
     rdfs:label "Gustatory"@en ;
-    rdfs:comment "A 'Perceptual' which stands for a real world object whose spatiotemporal pattern makes it identifiable by an observer as a taste."@en ;
     rdfs:subClassOf ns1:Perceptual ;
     skos:prefLabel "Gustatory"@en ;
     ns1:elucidation "A 'Perceptual' which stands for a real world object whose spatiotemporal pattern makes it identifiable by an observer as a taste."@en .
 
 ns1:Olfactory a owl:Class ;
     rdfs:label "Olfactory"@en ;
-    rdfs:comment "A 'Perceptual' which stands for a real world object whose spatiotemporal pattern makes it identifiable by an observer as a smell."@en ;
     rdfs:subClassOf ns1:Perceptual ;
     skos:prefLabel "Olfactory"@en ;
     ns1:elucidation "A 'Perceptual' which stands for a real world object whose spatiotemporal pattern makes it identifiable by an observer as a smell."@en .
 
 ns1:Somatosensory a owl:Class ;
     rdfs:label "Somatosensory"@en ;
-    rdfs:comment "A 'Perceptual' which stands for a real world object whose spatiotemporal pattern makes it identifiable by an observer as a sensation (such as a pressure, pain or temperature)."@en ;
     rdfs:subClassOf ns1:Perceptual ;
     skos:prefLabel "Somatosensory"@en ;
     ns1:elucidation "A 'Perceptual' which stands for a real world object whose spatiotemporal pattern makes it identifiable by an observer as a sensation (such as a pressure, pain or temperature)."@en .
 
 ns1:Visual a owl:Class ;
     rdfs:label "Visual"@en ;
-    rdfs:comment "A 'Perceptual' which stands for a real world object whose spatiotemporal pattern makes it identifiable by an observer through an optical perception employing the visible part of the electromagnetic spectrum."@en ;
     rdfs:subClassOf ns1:Perceptual ;
     skos:example """A cloud.
 A picture.
@@ -96,7 +88,6 @@ A mail."""@en ;
 
 ns1:Graphical a owl:Class ;
     rdfs:label "Graphical"@en ;
-    rdfs:comment "A 'Perceptual' which stands for a real world object whose spatial configuration results from an explicit graphical procedure and shows an identifiable pattern."@en ;
     rdfs:subClassOf ns1:Data,
         ns1:Visual ;
     skos:example "'Graphical' objects include writings, pictures, sketches ..."@en ;
@@ -106,7 +97,6 @@ ns1:Graphical a owl:Class ;
 
 ns1:Perceptual a owl:Class ;
     rdfs:label "Perceptual"@en ;
-    rdfs:comment "The class contrast individuals standing for entities that can stimulate a perception (e.g. a retina impression) to a human being and that are categorized accordingly to human perception mechanisms."@en ;
     rdfs:subClassOf ns1:Contrast ;
     owl:equivalentClass [ a owl:Class ;
             owl:unionOf ( ns1:Auditory ns1:Somatosensory ns1:Visual ns1:Gustatory ns1:Olfactory ) ] ;
@@ -136,12 +126,6 @@ A 'Perceptual' becomes a semiotic object, when it is part of a 'Semiotic' proces
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:Perceptual ;
-    owl:annotatedTarget "Perceptual"@en ;
-    ns1:etymology "From Latin percipiō, past participle perceptus (“take hold of, obtain, receive, observe”), from per (“by, through”) + capiō (“to take”)."@en .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
     owl:annotatedSource ns1:Graphical ;
     owl:annotatedTarget "Graphical"@en ;
     ns1:etymology "From the Ancient Greek γραφή (graphḗ) which means drawing, painting, writing, a writing, description, and from γράφω (gráphō) which means scratch, carve."@en ;
@@ -152,4 +136,10 @@ A 'Perceptual' becomes a semiotic object, when it is part of a 'Semiotic' proces
     owl:annotatedSource ns1:Document ;
     owl:annotatedTarget "Document"@en ;
     ns1:etymology "From Latin documentum, from the verb doceō (“teach”) +‎ -mentum."@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:Perceptual ;
+    owl:annotatedTarget "Perceptual"@en ;
+    ns1:etymology "From Latin percipiō, past participle perceptus (“take hold of, obtain, receive, observe”), from per (“by, through”) + capiō (“to take”)."@en .
 

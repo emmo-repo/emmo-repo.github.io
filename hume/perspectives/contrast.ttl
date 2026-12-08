@@ -16,16 +16,15 @@
         <https://orcid.org/JesperFriis> ;
     dcterms:license "https://creativecommons.org/licenses/by/4.0/legalcode"^^xsd:string ;
     dcterms:publisher <https://emmc.eu> ;
-    dcterms:title "Data"@en ;
+    dcterms:title "Contrast"@en ;
     rdfs:comment "The EMMO requires HermiT reasoner plugin in order to visualize all inferences and class hierarchy (ctrl+R hotkey in Protege)."@en ;
-    owl:imports <https://w3id.org/emmo/1.0.3/perspectives/perspective> ;
-    owl:versionIRI <https://w3id.org/emmo/1.0.3/hume/perspectives/contrast> ;
-    owl:versionInfo "1.0.3"^^xsd:string ;
+    owl:imports <https://w3id.org/emmo/1.0.4/perspectives/perspective> ;
+    owl:versionIRI <https://w3id.org/emmo/1.0.4/hume/perspectives/contrast> ;
+    owl:versionInfo "1.0.4"^^xsd:string ;
     ns1:contact "emmo@emmc.eu"^^xsd:string .
 
 ns1:NonEncodedContrast a owl:Class ;
     rdfs:label "NonEncodedContrast"@en ;
-    rdfs:comment "Contrast that occurs naturally without an encoding agent producing it."@en ;
     rdfs:subClassOf ns1:Contrast ;
     skos:altLabel "EnvironmentalData"@en ;
     skos:example "A cloud in the sky. The radiative spectrum of a star."@en ;

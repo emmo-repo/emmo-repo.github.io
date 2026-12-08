@@ -1,198 +1,407 @@
 <!DOCTYPE html>
-<html>
-<head>
-  <meta charset="utf-8">
-  <meta name="author" content="Emanuele Ghedini, University of Bologne">
-  <meta name="author" content="Gerhard Goldbeck, Goldbeck Consulting">
-  <meta name="author" content="Jesper Friis, SINTEF">
-  <meta name="author" content="Adham Hashibon, Fraunhofer IWM">
-  <meta name="author" content="Georg Schmitz, ACCESS">
-  <meta name="institution" content="European Materials Modelling Council (EMMC)">
-  <meta name="keywords" content="EMMO, materials science, modelling, characterisation, materials, ontology">
-  <meta name="dcterms.date" content="2025-10-28">
-  <link rel="stylesheet" type="text/css" href="css/style.css">
-  <link rel="icon" type="image/png" href="https://avatars1.githubusercontent.com/u/51194521?s=400&u=d9e0bbceb9a6e4901077e92b2426c8bca46b1009&v=4">
-  <title>Elementary Multiperspective Material Ontology (EMMO)</title>
-</head>
-<body>
 
-<div class="header">
-  <img src="https://avatars1.githubusercontent.com/u/51194521?s=400&u=d9e0bbceb9a6e4901077e92b2426c8bca46b1009&v=4" class="logo" width="64" alt="EMMO">
-  <h1 class="logo">The Elementary Multiperspective Material Ontology (EMMO)</h1>
-  <img src="https://raw.githubusercontent.com/emmo-repo/emmo-repo.github.io/master/emmc.png" class="emmclogo" width="64" alt="EMMC">
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>&lt;no title&gt; &#8212; EMMO 1.0.0 documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="_static/custom.css?v=357b5d8a" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+
+    <script src="_static/documentation_options.js?v=8d563738"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'index';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="author" title="About these documents" href="about.html" />
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="EMMO Maximal (EMAX)" href="about.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
 </div>
-The Elementary Multiperspective Material Ontology (EMMO) is the result of a multidisciplinary effort within the EMMC, aimed at the development of a standard representational ontology framework based on current materials modelling and characterization knowledge. Instead of starting from general upper level concepts, as done by other ontologies, the EMMO development started from the very bottom level, using the actual picture of the physical world coming from applied sciences, and in particular from physics and material sciences.
-<p>
-The EMMO has grown from the bottom (i.e. scientific application field) to the top (i.e. conceptualization), staying focused on the original scope while at the same time maintaining an approach as general as possible. The ontological framework has been built around concepts like elementary particles, wave-particle dualism, finiteness of space and time intervals coming from the perspective for experimental physics. The development of the middle and upper layers of the ontology has been functional to the respect of these low level concepts, to facilitate the understanding of the high level concepts to users with limited or no philosophical background.
 
-<h2>Links</h2>
-<ul>
-  <li><a href="https://emmc.info/emmo-info/">EMMO on old EMMC site</a></li>
-  <li><a href="https://github.com/emmo-repo/EMMO">GitHub repository</a></li>
-  <li><a href="https://github.com/emmo-repo/EMMOntoPy">Python API</a></li>
-</ul>
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
 
-<h2>Releases</h2>
-<table class"reltable">
-  <tr>
-    <th></th>
-    <th></th>
-    <th colspan="2">Compacted ontology<sup><a href="#fn1" id="ref1">1</a></sup></th>
-    <th colspan="2">Inferred ontology<sup><a href="#fn2" id="ref2">2</a></sup></th>
-    <th colspan="2">Documentation</th>
-  </tr>
-  <tr>
-    <th>Version</th>
-    <th>Asserted ontology</th>
-    <th>rdf/xml</th>
-    <th>turtle</th>
-    <th>rdf/xml</th>
-    <th>turtle</th>
-    <th>html</th>
-    <th>pdf</th>
-  </tr>
+  
+    
+  
 
-  <tr>
-    <td>1.0.0-beta7</td>
-    <td><a href="http://emmo.info/emmo/1.0.0-beta7" target="_blank">http://emmo.info/emmo/1.0.0-beta7</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta7/emmo.owl" target="_blank">1.0.0-beta7</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta7/emmo.ttl" target="_blank">1.0.0-beta7</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta7/emmo-inferred.owl" target="_blank">1.0.0-beta7</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta7/emmo-inferred.ttl" target="_blank">1.0.0-beta7</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta7/emmo.html" target="_blank">1.0.0-beta7</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta7/emmo.pdf" target="_blank"></a></td>
-  </tr>
-  <tr>
-    <td>1.0.0-beta6</td>
-    <td><a href="http://emmo.info/emmo/1.0.0-beta6" target="_blank">http://emmo.info/emmo/1.0.0-beta6</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta6/emmo.owl" target="_blank">1.0.0-beta6</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta6/emmo.ttl" target="_blank">1.0.0-beta6</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta6/emmo-inferred.owl" target="_blank">1.0.0-beta6</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta6/emmo-inferred.ttl" target="_blank">1.0.0-beta6</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta6/emmo.html" target="_blank">1.0.0-beta6</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta6/emmo.pdf" target="_blank"></a></td>
-  </tr>
-  <tr>
-    <td>development</td>
-    <td><a href="http://emmo.info/emmo/1.0.0-beta5" target="_blank">http://emmo.info/emmo/1.0.0-beta5</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta5/emmo.owl" target="_blank">1.0.0-beta5</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta5/emmo.ttl" target="_blank">1.0.0-beta5</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta5/emmo-inferred.owl" target="_blank">1.0.0-beta5</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta5/emmo-inferred.ttl" target="_blank">1.0.0-beta5</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta5/emmo.html" target="_blank">1.0.0-beta5</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta5/emmo.pdf" target="_blank"></a></td>
-  </tr>
-  <tr>
-    <td>stable</td>
-    <td><a href="http://emmo.info/emmo/1.0.0-beta4" target="_blank">http://emmo.info/emmo/1.0.0-beta4</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta4/emmo.owl" target="_blank">1.0.0-beta4</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta4/emmo.ttl" target="_blank">1.0.0-beta4</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta4/emmo-inferred.owl" target="_blank">1.0.0-beta4</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta4/emmo-inferred.ttl" target="_blank">1.0.0-beta4</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta4/emmo.html" target="_blank">1.0.0-beta4</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta4/emmo.pdf" target="_blank"></a></td>
-  </tr>
-  <tr>
-    <td>1.0.0-beta3</td>
-    <td><a href="http://emmo.info/emmo/1.0.0-beta3" target="_blank">http://emmo.info/emmo/1.0.0-beta3</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta3/emmo.owl" target="_blank">1.0.0-beta3</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta3/emmo.ttl" target="_blank">1.0.0-beta3</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta3/emmo-inferred.owl" target="_blank">1.0.0-beta3</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta3/emmo-inferred.ttl" target="_blank">1.0.0-beta3</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta3/emmo.html" target="_blank">1.0.0-beta3</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta3/emmo.pdf" target="_blank"></a></td>
-  </tr>
-  <tr>
-    <td>1.0.0-beta2</td>
-    <td><a href="http://emmo.info/emmo/1.0.0-beta2" target="_blank">http://emmo.info/emmo/1.0.0-beta2</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta2/emmo.owl" target="_blank">1.0.0-beta2</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta2/emmo.ttl" target="_blank">1.0.0-beta2</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta2/emmo-inferred.owl" target="_blank">1.0.0-beta2</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta2/emmo-inferred.ttl" target="_blank">1.0.0-beta2</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta2/emmo.html" target="_blank">1.0.0-beta2</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta2/emmo.pdf" target="_blank"></a></td>
-  </tr>
-  <tr>
-    <td>1.0.0-beta</td>
-    <td><a href="http://emmo.info/emmo/1.0.0-beta" target="_blank">http://emmo.info/emmo/1.0.0-beta</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta/emmo.owl" target="_blank">1.0.0-beta</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta/emmo.ttl" target="_blank">1.0.0-beta</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta/emmo-inferred.owl" target="_blank">1.0.0-beta</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta/emmo-inferred.ttl" target="_blank">1.0.0-beta</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta/emmo.html" target="_blank">1.0.0-beta</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-beta/emmo.pdf" target="_blank">1.0.0-beta</a></td>
-  </tr>
-  <tr>
-    <td>1.0.0-alpha2</td>
-    <td><a href="http://emmo.info/emmo/1.0.0-alpha2" target="_blank">http://emmo.info/emmo/1.0.0-alpha2</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-alpha2/emmo.owl" target="_blank">1.0.0-alpha2</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-alpha2/emmo.ttl" target="_blank">1.0.0-alpha2</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-alpha2/emmo-inferred.owl" target="_blank">1.0.0-alpha2</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-alpha2/emmo-inferred.ttl" target="_blank">1.0.0-alpha2</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-alpha2/emmo.html" target="_blank">1.0.0-alpha2</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-alpha2/emmo.pdf" target="_blank">1.0.0-alpha2</a></td>
-  </tr>
-  <tr>
-    <td>1.0.0-alpha</td>
-    <td><a href="http://emmo.info/emmo/1.0.0-alpha" target="_blank">http://emmo.info/emmo/1.0.0-alpha</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-alpha/emmo.owl" target="_blank">1.0.0-alpha</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-alpha/emmo.ttl" target="_blank">1.0.0-alpha</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-alpha/emmo-inferred.owl" target="_blank">1.0.0-alpha</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-alpha/emmo-inferred.ttl" target="_blank">1.0.0-alpha</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-alpha/emmo.html" target="_blank">1.0.0-alpha</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/1.0.0-alpha/emmo.pdf" target="_blank">1.0.0-alpha</a></td>
-  </tr>
-  <tr>
-    <td>0.9.10</td>
-    <td><a href="http://emmo.info/emmo/0.9.10" target="_blank">http://emmo.info/emmo/0.9.10</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/0.9.10/emmo.owl" target="_blank">0.9.10</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/0.9.10/emmo.ttl" target="_blank">0.9.10</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/0.9.10/emmo-inferred.owl" target="_blank">0.9.10</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/0.9.10/emmo-inferred.ttl" target="_blank">0.9.10</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/0.9.10/emmo.html" target="_blank">0.9.10</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/0.9.10/emmo.pdf" target="_blank">0.9.10</a></td>
-  </tr>
-  <tr>
-    <td>0.9.10-beta</td>
-    <td><a href="http://emmo.info/emmo/0.9.10-beta" target="_blank">http://emmo.info/emmo/0.9.10-beta</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/0.9.10-beta/emmo.owl" target="_blank">0.9.10-beta</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/0.9.10-beta/emmo.ttl" target="_blank">0.9.10-beta</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/0.9.10-beta/emmo-inferred.owl" target="_blank">0.9.10-beta</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/0.9.10-beta/emmo-inferred.ttl" target="_blank">0.9.10-beta</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/0.9.10-beta/emmo.html" target="_blank">0.9.10-beta</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/0.9.10-beta/emmo.pdf" target="_blank">0.9.10-beta</a></td>
-  </tr>
-  <tr>
-    <td>0.9.9</td>
-    <td><a href="http://emmo.info/emmo/0.9.9" target="_blank">http://emmo.info/emmo/0.9.9</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/0.9.9/emmo.owl" target="_blank">0.9.9</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/0.9.9/emmo.ttl" target="_blank">0.9.9</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/0.9.9/emmo-inferred.owl" target="_blank">0.9.9</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/0.9.9/emmo-inferred.ttl" target="_blank">0.9.9</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/0.9.9/emmo.html" target="_blank">0.9.9</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/0.9.9/emmo.pdf" target="_blank">0.9.9</a></td>
-  </tr>
-  <tr>
-    <td>0.9.9-beta</td>
-    <td><a href="http://emmo.info/emmo/0.9.9-beta" target="_blank">http://emmo.info/emmo/0.9.9-beta</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/0.9.9-beta/emmo.owl" target="_blank">0.9.9-beta</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/0.9.9-beta/emmo.ttl" target="_blank">0.9.9-beta</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/0.9.9-beta/emmo-inferred.owl" target="_blank">0.9.9-beta</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/0.9.9-beta/emmo-inferred.ttl" target="_blank">0.9.9-beta</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/0.9.9-beta/emmo.html" target="_blank">0.9.9-beta</a></td>
-    <td><a href="https://emmo-repo.github.io/versions/0.9.9-beta/emmo.pdf" target="_blank">0.9.9-beta</a></td>
-  </tr>
-</table>
+<a class="navbar-brand logo" href="#">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/emmo-logo.png" class="logo__image only-light" alt="EMMO 1.0.0 documentation - Home"/>
+    <img src="_static/emmo-logo.png" class="logo__image only-dark pst-js-only" alt="EMMO 1.0.0 documentation - Home"/>
+  
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="about.html">
+    About
+  </a>
+</li>
 
-<small>
-  <br>
-  <sup id="fn1"><a href="#ref1" title="Jump back to footnote 1.">1</a></sup>
-  <b>Compacted ontology</b> means that all modules have been squashed together into a single file with no imports.
-  Also, <code>rdfs:isDefinedBy</code> annotations referring to the original module IRI have been added.
-  <br>
-  <sup id="fn2"><a href="#ref2" title="Jump back to footnote 2.">2</a></sup>
-  <b>Inferred ontology</b> is reasoned and compacted.
-</small>
 
-</body>
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="emmo.html">
+    Reference Index
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="about.html">
+    About
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="emmo.html">
+    Reference Index
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none"></div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <div class="toctree-wrapper compound">
+</div>
+
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="right-next"
+       href="about.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">EMMO Maximal (EMAX)</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+
+  <div class="tocsection sourcelink">
+    <a href="_sources/index.rst.txt">
+      <i class="fa-solid fa-file-lines"></i> Show Source
+    </a>
+  </div>
+</div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2024, EMMC.
+      <br/>
+    
+  </p>
+</div>
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.2.0.
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
 </html>
