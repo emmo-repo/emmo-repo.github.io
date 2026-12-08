@@ -1061,8 +1061,6 @@ ns1:MassUnit a owl:Class ;
     skos:prefLabel "MassUnit"@en ;
     ns1:elucidation "The class of units with dimensionality 'Mass'."@en .
 
-ns1:MeasurementUnitByDimensionality rdfs:label "MeasurementUnitByDimensionality"@en .
-
 ns1:MechanicalMobilityUnit a owl:Class ;
     rdfs:label "MechanicalMobilityUnit"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1721,12 +1719,9 @@ We kindly acknowledge NIST for reusing their content, including the physical dim
     owl:versionIRI <https://w3id.org/emmo/1.1.0/hume/disciplines/units/sidimensionalunits> ;
     ns1:contact "emmo@emmc.eu"^^xsd:string .
 
-ns1:DimensionalUnit rdfs:label "DimensionalUnit"@en .
-
 ns1:FractionUnit rdfs:label "FractionUnit"@en .
 
 ns1:SIDimensionalUnit a owl:Class ;
-    rdfs:label "SIDimensionalUnit"@en ;
     rdfs:seeAlso "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf"^^xsd:anyURI ;
     rdfs:subClassOf ns1:DimensionalUnit ;
     skos:prefLabel "SIDimensionalUnit"@en ;

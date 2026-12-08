@@ -389,7 +389,13 @@ emmo:EMMO_54ee6b5e_5261_44a8_86eb_5717e7fdb9d0 a owl:Class ;
     emmo:elucidation "The class of general mathematical symbolic objects respecting mathematical syntactic rules."@en ;
     emmo:note "A mathematical object in this branch is not representing a concept but an actual graphical object built using mathematcal symbols arranged in some way, according to math conventions."@en .
 
-[] owl:qualifiedCardinality "4"^^xsd:nonNegativeInteger .
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource emmo:EMMO_1eed0732_e3f1_4b2c_a9c4_b4e75eeb5895 ;
+    owl:annotatedTarget "Variable"@en ;
+    emmo:etymology "Fom Latin variabilis (\"changeable\")."@en .
+
+[] owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger .
 
 [] owl:qualifiedCardinality "3"^^xsd:nonNegativeInteger .
 
@@ -399,11 +405,5 @@ emmo:EMMO_54ee6b5e_5261_44a8_86eb_5717e7fdb9d0 a owl:Class ;
     owl:annotatedTarget "A variable is a symbolic object that stands for any other mathematical object, such as  number, a vector, a matrix, a function, the argument of a function, a set, an element of a set."@en ;
     emmo:wikipediaReference "https://en.wikipedia.org/wiki/Variable_(mathematics)"^^xsd:anyURI .
 
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource emmo:EMMO_1eed0732_e3f1_4b2c_a9c4_b4e75eeb5895 ;
-    owl:annotatedTarget "Variable"@en ;
-    emmo:etymology "Fom Latin variabilis (\"changeable\")."@en .
-
-[] owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger .
+[] owl:qualifiedCardinality "4"^^xsd:nonNegativeInteger .
 

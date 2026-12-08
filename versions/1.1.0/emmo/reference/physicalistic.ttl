@@ -118,6 +118,7 @@ emmo:EMMO_5cc4e111_3eb1_44a3_9369_5af3846cf605 a owl:Class ;
     emmo:elucidation "The class of individuals standing for causally non-convex interacting systems."@en .
 
 emmo:EMMO_6e9cb807_fc68_4bcf_b3ba_5fccc887c644 a owl:Class ;
+    rdfs:label "OrdinaryMatter"@en ;
     rdfs:subClassOf emmo:EMMO_43d0bb2c_bb0e_4312_a0de_084c29ff7f9e ;
     skos:prefLabel "OrdinaryMatter"@en ;
     emmo:elucidation "Matter composed of only matter particles, excluding anti-matter particles."@en .
@@ -156,10 +157,10 @@ emmo:EMMO_e024544d_e374_45b7_9340_1982040bc6b7 a owl:Class ;
 emmo:EMMO_eb77076b_a104_42ac_a065_798b2d2809ad a owl:Class ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty emmo:EMMO_dc57d998_23db_4d8e_b2cd_f346b195b846 ;
-            owl:someValuesFrom emmo:EMMO_f835f4d4_c665_403d_ab25_dca5cc74be52 ],
+            owl:someValuesFrom emmo:EMMO_730f2e31_ca78_410f_a5e1_4043217a41ab ],
         [ a owl:Restriction ;
             owl:onProperty emmo:EMMO_dc57d998_23db_4d8e_b2cd_f346b195b846 ;
-            owl:someValuesFrom emmo:EMMO_730f2e31_ca78_410f_a5e1_4043217a41ab ],
+            owl:someValuesFrom emmo:EMMO_f835f4d4_c665_403d_ab25_dca5cc74be52 ],
         emmo:EMMO_21205421_5783_4d3e_81e5_10c5d894a88a ;
     skos:altLabel "ChemicalElement"@en ;
     skos:prefLabel "Atom"@en ;
@@ -307,6 +308,7 @@ emmo:EMMO_32f55395_8b94_40de_a103_bffa5c121d98 a owl:Class ;
     emmo:elucidation "Matter in the form of particulate of bonded constituents."@en .
 
 emmo:EMMO_43d0bb2c_bb0e_4312_a0de_084c29ff7f9e a owl:Class ;
+    rdfs:label "MatterByType"@en ;
     rdfs:subClassOf emmo:EMMO_5b2222df_4da6_442f_8244_96e9e45887d1 ;
     skos:prefLabel "MatterByType"@en ;
     emmo:OWLRL2DLAxioms "DisjointUnionOf: AntiMatter, HybridMatter, OrdinaryMatter"^^xsd:string ;
@@ -381,9 +383,9 @@ emmo:EMMO_be0a7278_b4e6_4bca_88ba_de3f67a478e2 a owl:Class ;
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource emmo:EMMO_5b2222df_4da6_442f_8244_96e9e45887d1 ;
-    owl:annotatedTarget "Matter"@en ;
-    emmo:etymology "From Latin materia (“matter, stuff, material”), from mater (“mother”)."@en .
+    owl:annotatedSource emmo:EMMO_eb77076b_a104_42ac_a065_798b2d2809ad ;
+    owl:annotatedTarget "Atom"@en ;
+    emmo:etymology "From Ancient Greek ἄτομος (átomos, “indivisible”), from ἀ- (a-, “not”) +‎ τέμνω (témnō, “to cut”, o-grade in τομ-) +‎ -ος (-os) [Wiktionary]"@en .
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
@@ -391,8 +393,11 @@ emmo:EMMO_be0a7278_b4e6_4bca_88ba_de3f67a478e2 a owl:Class ;
     owl:annotatedTarget "PhysicalObject"@en ;
     emmo:etymology "From Latin physica \"study of nature\" (and Ancient Greek φυσικός, “natural”), and Medieval Latin obiectum (“object”, literally “thrown against”)."@en .
 
-[] a owl:AllDisjointClasses ;
-    owl:members ( emmo:EMMO_1c16bb7f_5400_4498_8ef2_54392908da4e emmo:EMMO_6e9cb807_fc68_4bcf_b3ba_5fccc887c644 emmo:EMMO_f13672a3_59cc_40ed_8def_65009a8f74e6 ) .
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:altLabel ;
+    owl:annotatedSource emmo:EMMO_a15cea10_9946_4d2b_95c5_cfc333fd2abb ;
+    owl:annotatedTarget "Particle"@en ;
+    emmo:etymology "From Latin particula (“small part, particle”), diminutive of pars (“part, piece”)."@en .
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
@@ -400,21 +405,18 @@ emmo:EMMO_be0a7278_b4e6_4bca_88ba_de3f67a478e2 a owl:Class ;
     owl:annotatedTarget "Substance"@en ;
     emmo:etymology "From Latin substantia (“substance, essence”), from substāns, present active participle of substō (“exist”, literally “stand under”), from sub + stō (“stand”) [Wikictionary]"@en .
 
+[] a owl:AllDisjointClasses ;
+    owl:members ( emmo:EMMO_1c16bb7f_5400_4498_8ef2_54392908da4e emmo:EMMO_6e9cb807_fc68_4bcf_b3ba_5fccc887c644 emmo:EMMO_f13672a3_59cc_40ed_8def_65009a8f74e6 ) .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource emmo:EMMO_5b2222df_4da6_442f_8244_96e9e45887d1 ;
+    owl:annotatedTarget "Matter"@en ;
+    emmo:etymology "From Latin materia (“matter, stuff, material”), from mater (“mother”)."@en .
+
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
     owl:annotatedSource emmo:EMMO_b5a5494c_83bf_44aa_a9a6_49b948e68939 ;
     owl:annotatedTarget "Boson"@en ;
     emmo:etymology "1940s: named after S.N. Bose."@en .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource emmo:EMMO_eb77076b_a104_42ac_a065_798b2d2809ad ;
-    owl:annotatedTarget "Atom"@en ;
-    emmo:etymology "From Ancient Greek ἄτομος (átomos, “indivisible”), from ἀ- (a-, “not”) +‎ τέμνω (témnō, “to cut”, o-grade in τομ-) +‎ -ος (-os) [Wiktionary]"@en .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:altLabel ;
-    owl:annotatedSource emmo:EMMO_a15cea10_9946_4d2b_95c5_cfc333fd2abb ;
-    owl:annotatedTarget "Particle"@en ;
-    emmo:etymology "From Latin particula (“small part, particle”), diminutive of pars (“part, piece”)."@en .
 

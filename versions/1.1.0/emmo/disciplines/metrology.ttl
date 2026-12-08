@@ -17,7 +17,11 @@ schema:unitCode a owl:AnnotationProperty ;
     emmo:note "Other codes than the UN/CEFACT Common Code may be used with a prefix followed by a colon."@en,
         "The UN/CEFACT Recommendation 20 provides three character alphabetic and alphanumeric codes for representing units of measurement for length, area, volume/capacity, mass (weight), time, and other quantities used in international trade. The codes are intended for use in manual and/or automated systems for the exchange of information between participants in international trade."@en .
 
+emmo:EMMO_008fd3b2_4013_451f_8827_52bceab11841 rdfs:label "Semiosis"@en .
+
 emmo:EMMO_0527413c_b286_4e9c_b2d0_03fb2a038dee rdfs:label "Interpreter"@en .
+
+emmo:EMMO_057e7d57_aff0_49de_911a_8861d85cef40 rdfs:label "Symbolic"@en .
 
 emmo:EMMO_0b1cbe60_d380_4787_b92e_be26bdacf2c2 a owl:AnnotationProperty ;
     rdfs:label "uneceCommonCode"@en ;
@@ -29,6 +33,8 @@ emmo:EMMO_0b1cbe60_d380_4787_b92e_be26bdacf2c2 a owl:AnnotationProperty ;
     skos:prefLabel "uneceCommonCode"@en ;
     emmo:elucidation "The unit of measurement given using the UN/CEFACT Common Code (3 characters) or a URL."@en ;
     emmo:note "The UN/CEFACT Recommendation 20 provides three character alphabetic and alphanumeric codes for representing units of measurement for length, area, volume/capacity, mass (weight), time, and other quantities used in international trade. The codes are intended for use in manual and/or automated systems for the exchange of information between participants in international trade."@en .
+
+emmo:EMMO_1141d225_fe90_4230_82c6_31cab6a4e3fe rdfs:label "SymbolicByStructure"@en .
 
 emmo:EMMO_15d62b55_38ea_4aec_b7c4_25db1a2e5a01 a owl:Class ;
     rdfs:label "CountingUnit"@en ;
@@ -54,6 +60,8 @@ The quantity is selected without an observation aimed to measure its actual valu
     emmo:elucidation "Assigns a quantity to an object by convention."@en .
 
 emmo:EMMO_1b52ee70_121e_4d8d_8419_3f97cd0bd89c rdfs:label "Determiner"@en .
+
+emmo:EMMO_1eed0732_e3f1_4b2c_a9c4_b4e75eeb5895 rdfs:label "Variable"@en .
 
 emmo:EMMO_1f1b164d_ec6a_4faa_8d5e_88bda62316cc a owl:AnnotationProperty ;
     rdfs:label "qudtReference"@en ;
@@ -97,12 +105,20 @@ emmo:EMMO_33ae2d07_5526_4555_a0b4_8f4c031b5652 a owl:AnnotationProperty ;
 
 emmo:EMMO_33dc57d7_68bd_460c_a440_26a78d57ea0d rdfs:label "InterpreterByReferent"@en .
 
+emmo:EMMO_35d2e130_6e01_41ed_94f7_00b333d46cf9 rdfs:label "Conventional"@en .
+
+emmo:EMMO_38f31ba5_348f_4ac2_9a67_a62b5dd7aadd rdfs:label "CodedByStructure"@en .
+
+emmo:EMMO_3d03a403_facd_48c6_b75e_7ab8b9299218 rdfs:label "CodedByObservation"@en .
+
 emmo:EMMO_3eb993a1_61ae_4a20_b168_dda853f51c14 a owl:Class ;
+    rdfs:label "SystemUnit"@en ;
     rdfs:subClassOf emmo:EMMO_b081b346_7279_46ef_9a3d_2c088fcd79f4 ;
     skos:prefLabel "SystemUnit"@en ;
     emmo:elucidation "A unit that belongs to one or more unit systems."@en .
 
 emmo:EMMO_3ee80521_3c23_4dd1_935d_9d522614a3e2 a owl:Class ;
+    rdfs:label "SpecialUnit"@en ;
     rdfs:comment "Special units are semiotic shortcuts to more complex composed symbolic objects."@en ;
     rdfs:subClassOf emmo:EMMO_08b308d4_31cd_4779_a784_aa92fc730f39,
         emmo:EMMO_216f448e_cdbc_4aeb_a529_7a5fe7fc38bb ;
@@ -119,12 +135,20 @@ emmo:EMMO_3f15d200_c97b_42c8_8ac0_d81d150361e2 a owl:Class ;
     skos:prefLabel "MeasuredConstant"@en ;
     emmo:elucidation "For a given unit system, measured constants are physical constants that are not used to define the unit system. Hence, these constants have to be measured and will therefore be associated with an uncertainty."@en .
 
+emmo:EMMO_4292fdcd_bbba_4d99_95c6_daa533d952ef rdfs:label "CodedBySubjectivity"@en .
+
+emmo:EMMO_47bf3513_4ae6_4858_9c45_76e23230d68d rdfs:label "Declaration"@en .
+
+emmo:EMMO_4a2bf359_c47b_4aa3_9811_b59c3e1dac1e rdfs:label "SignByReferent"@en .
+
 emmo:EMMO_4b3c7c64_fe82_41b5_bfc5_63614e1cfe7a a owl:DatatypeProperty ;
     rdfs:label "coverageProbability"@en ;
     rdfs:subPropertyOf emmo:EMMO_b6292331_94af_4f00_976b_ea55960c2f1c ;
     skos:prefLabel "coverageProbability"@en ;
     emmo:VIMTerm "VIM4: 3.13 coverage probability"@en ;
     emmo:elucidation "The probability that a data value is contained within a specified coverage interval."@en .
+
+emmo:EMMO_4d5621e8_af7f_4aef_abd5_f905a34f62af rdfs:label "SemiosisByReferent"@en .
 
 emmo:EMMO_50a3552e_859a_4ff7_946d_76d537cabce6 a owl:Class ;
     rdfs:label "MetrologicalSymbol"@en ;
@@ -136,6 +160,8 @@ emmo:EMMO_50a3552e_859a_4ff7_946d_76d537cabce6 a owl:Class ;
             owl:intersectionOf ( emmo:EMMO_985bec21_989f_4b9e_a4b3_735d88099c3c emmo:EMMO_a1083d0a_c1fb_471f_8e20_a98f881ad527 ) ] ;
     skos:prefLabel "MetrologicalSymbol"@en ;
     emmo:elucidation "A symbol that stands for a concept in the language of the meterological domain of ISO 80000."@en .
+
+emmo:EMMO_54ee6b5e_5261_44a8_86eb_5717e7fdb9d0 rdfs:label "Mathematical"@en .
 
 emmo:EMMO_593ce968_e1ec_4101_822a_1739ef13fb2b a owl:DatatypeProperty ;
     rdfs:label "meanQuantityValue"@en ;
@@ -168,6 +194,8 @@ emmo:EMMO_71f6ab56_342c_484b_bbe0_de86b7367cb3 a owl:Class ;
     emmo:VIMTerm "derived quantity"@en ;
     emmo:elucidation "\"Quantity, in a system of quantities, defined in terms of the base quantities of that system\"."@en .
 
+emmo:EMMO_7286b164_df4c_4c14_a4b5_d41ad9c121f3 rdfs:label "Coded"@en .
+
 emmo:EMMO_754fa9fa_1285_4e2f_b1fc_018c9321a0a8 a owl:Class ;
     rdfs:label "MetrologicalConstruct"@en ;
     owl:equivalentClass [ a owl:Class ;
@@ -181,6 +209,8 @@ emmo:EMMO_79751276_b2d0_4e2f_bbd4_99d412f43d55 a owl:Class ;
     rdfs:subClassOf emmo:EMMO_02c0621e_a527_4790_8a0f_2bb51973c819 ;
     skos:prefLabel "CategorizedPhysicalQuantity"@en ;
     emmo:elucidation "The superclass for all physical quantities classes that are categorized according to some domain of interests (e.g. metallurgy, chemistry), property (intensive/extensive) or application."@en .
+
+emmo:EMMO_8bb6b688_812a_4cb9_b76c_d5a058928719 rdfs:label "Semiotics"@en .
 
 emmo:EMMO_909415d1_7c43_4d5e_bbeb_7e1910159f66 a owl:Class ;
     rdfs:label "NominalProperty"@en ;
@@ -217,6 +247,8 @@ emmo:EMMO_9c407ac0_fd4c_4178_8763_95fad9fe29ec a owl:Class ;
     skos:prefLabel "StandardizedPhysicalQuantity"@en ;
     emmo:elucidation "The superclass for all physical quantities classes that are categorized according to a standard (e.g. ISQ)."^^xsd:string .
 
+emmo:EMMO_9e029526_79a2_47a8_a151_dd0545db471b rdfs:label "NumericalVariable"@en .
+
 emmo:EMMO_a9a6ddf8_7e16_420a_9f3d_df7d5cfe3536 a owl:Class ;
     rdfs:label "SubjectiveProperty"@en ;
     rdfs:subClassOf emmo:EMMO_251cfb4f_5c75_4778_91ed_6c8395212fd8,
@@ -234,6 +266,10 @@ emmo:EMMO_acd1a504_ca32_4f30_86ad_0b62cea5bc02 a owl:Class ;
     skos:prefLabel "StandardUnit"@en ;
     emmo:elucidation """A reference unit provided by a reference material.
 International vocabulary of metrology (VIM)"""@en .
+
+emmo:EMMO_b21a56ed_f969_4612_a6ec_cb7766f7f31d rdfs:label "Sign"@en .
+
+emmo:EMMO_b803f122_4acb_4064_9d71_c1e5fd091fc9 rdfs:label "SemioticEntity"@en .
 
 emmo:EMMO_b8f79e53_2ad4_441d_87ff_284a5c419e46 a owl:ObjectProperty ;
     rdfs:label "hasModelledProperty"@en ;
@@ -367,6 +403,7 @@ This module is based on the International vocabulary of metrology (VIM) as well 
     emmo:contact "emmo@emmc.eu"^^xsd:string .
 
 emmo:EMMO_08b308d4_31cd_4779_a784_aa92fc730f39 a owl:Class ;
+    rdfs:label "DerivedUnit"@en ;
     rdfs:subClassOf emmo:EMMO_b081b346_7279_46ef_9a3d_2c088fcd79f4 ;
     skos:prefLabel "DerivedUnit"@en ;
     emmo:VIMTerm "derived unit"@en ;
@@ -374,6 +411,10 @@ emmo:EMMO_08b308d4_31cd_4779_a784_aa92fc730f39 a owl:Class ;
     emmo:note """A measurement unit for a derived quantity.
 -- VIM"""@en,
         "When the numerical factor of this product is one, the derived units are called coherent derived units."@en .
+
+emmo:EMMO_1c0b22a2_be82_4fa8_9e2b_a569a625d442 rdfs:label "Estimation"@en .
+
+emmo:EMMO_251cfb4f_5c75_4778_91ed_6c8395212fd8 rdfs:label "Subjective"@en .
 
 emmo:EMMO_39cbed73_6e97_4ab2_bede_dc670e9469c9 a owl:DatatypeProperty ;
     rdfs:label "uncertainty"@en ;
@@ -384,6 +425,10 @@ emmo:EMMO_39cbed73_6e97_4ab2_bede_dc670e9469c9 a owl:DatatypeProperty ;
     emmo:elucidation "A parameter characterising the dispersion of a data value."@en ;
     emmo:note "The uncertainty data property doesn't specify how the uncertainty is defined. For accuracy, use one of the specialised sub-properties."@en,
         "VIM defined 'measurement uncertainty' as a \"parameter characterising the dispersion of the values being attributed to a measurand, based on the information used\"."@en .
+
+emmo:EMMO_3b19eab4_79be_4b02_bdaf_ecf1f0067a68 rdfs:label "Observation"@en .
+
+emmo:EMMO_472a0ca2_58bf_4618_b561_6fe68bd9fd49 rdfs:label "Procedure"@en .
 
 emmo:EMMO_4a1c73f1_b6f5_4d10_a3a6_5de90bac7cd0 rdfs:label "Estimator"@en .
 
@@ -457,6 +502,7 @@ emmo:EMMO_847724b7_acef_490e_9f0d_67da967f2812 a owl:Class ;
     emmo:note "Metrological uncertainty in EMMO is a slight generalisation of the VIM term 'measurement uncertainty', which is defined as \"a non-negative parameter characterising the dispersion of the quantity being measured\"."@en .
 
 emmo:EMMO_868ae137_4d25_493e_b270_21ea3d94849e a owl:Class ;
+    rdfs:label "NonPrefixedUnit"@en ;
     rdfs:subClassOf emmo:EMMO_4b965242_29f0_4e42_a4b6_f8a5988052df ;
     owl:disjointWith emmo:EMMO_c6d4a5e0_7e95_44df_a6db_84ee0a8bbc8e ;
     skos:prefLabel "NonPrefixedUnit"@en ;
@@ -478,6 +524,8 @@ emmo:EMMO_89762966_8076_4f7c_b745_f718d653e8e2 a owl:Class ;
     skos:prefLabel "ExactConstant"@en ;
     emmo:elucidation "Physical constant used to define a unit system. Hence, when expressed in that unit system they have an exact value with no associated uncertainty."@en .
 
+emmo:EMMO_8c64fcfa_23aa_45f8_9e58_bdfd065fab8f rdfs:label "Constant"@en .
+
 emmo:EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0 a owl:AsymmetricProperty,
         owl:InverseFunctionalProperty,
         owl:IrreflexiveProperty,
@@ -496,6 +544,8 @@ emmo:EMMO_963b7cf2_3358_463e_86fa_2e8ef00704d9 a owl:ObjectProperty ;
     rdfs:subPropertyOf emmo:EMMO_9e3ad976_b179_4315_b51e_7e874df583dc ;
     skos:prefLabel "hasDeterminedValue"@en ;
     emmo:elucidation "Relates a determination to a determined quantity value."@en .
+
+emmo:EMMO_9b87d718_9dcc_4f7d_ad20_12c2aa4c76be rdfs:label "Estimated"@en .
 
 emmo:EMMO_ae081613_1d3a_49af_ba03_7195fcc9ebba a owl:ObjectProperty ;
     rdfs:label "hasMeasuredObject"@en ;
@@ -561,7 +611,10 @@ Then I have two different physical quantities that are properties thanks to two 
     skos:prefLabel "ConventionalProperty"@en ;
     emmo:elucidation "A quantitative property attributed by agreement to a quantity for a given purpose."@en .
 
+emmo:EMMO_d8d2144e_5c8d_455d_a643_5caf4d8d9df8 rdfs:label "Language"@en .
+
 emmo:EMMO_db716151_6b73_45ff_910c_d182fdcbb4f5 a owl:Class ;
+    rdfs:label "BaseUnit"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:allValuesFrom emmo:EMMO_acaaa124_3dde_48b6_86e6_6ec6f364f408 ;
             owl:onProperty [ owl:inverseOf emmo:EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569 ] ],
@@ -621,7 +674,10 @@ A set of quantity values being attributed to a measurand (quantity) together wit
     emmo:note "A measurement result generally contains “relevant information” about the set of measured quantity properties, such that some may be more representative of the measured quantity than others. This may be expressed in the form of a probability density function (pdf)."@en,
         "A measurement result has the measured quantity, measurement uncertainty and other relevant attributes as holistic parts."@en .
 
+emmo:EMMO_10a5fd39_06aa_4648_9e70_f962a9cb2069 rdfs:label "Determination"@en .
+
 emmo:EMMO_442bd91e_a724_4e9f_89c1_18423016fb75 a owl:Class ;
+    rdfs:label "MetricPrefix"@en ;
     rdfs:seeAlso "https://en.wikipedia.org/wiki/Metric_prefix"^^xsd:anyURI ;
     rdfs:subClassOf emmo:EMMO_8c64fcfa_23aa_45f8_9e58_bdfd065fab8f,
         emmo:EMMO_985bec21_989f_4b9e_a4b3_735d88099c3c,
@@ -634,20 +690,20 @@ emmo:EMMO_463bcfda_867b_41d9_a967_211d4d437cfb a owl:Class ;
     rdfs:comment "A measurement always implies a causal interaction between the object and the observer."@en,
         "A measurement is the process of experimentally obtaining one or more measurement results that can reasonably be attributed to a quantity."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty emmo:EMMO_ae081613_1d3a_49af_ba03_7195fcc9ebba ;
-            owl:someValuesFrom emmo:EMMO_6f5af708_f825_4feb_a0d1_a8d813d3022b ],
+            owl:onProperty emmo:EMMO_963b7cf2_3358_463e_86fa_2e8ef00704d9 ;
+            owl:someValuesFrom emmo:EMMO_f658c301_ce93_46cf_9639_4eace2c5d1d5 ],
         [ a owl:Restriction ;
             owl:onProperty emmo:EMMO_802b7639_9498_4b47_ad45_1a087fe8fb85 ;
             owl:someValuesFrom emmo:EMMO_0650c031_42b6_4f0a_b62d_d88f071da6bf ],
         [ a owl:Restriction ;
-            owl:onProperty emmo:EMMO_c4bace1d_4db0_4cd3_87e9_18122bae2840 ;
-            owl:someValuesFrom emmo:EMMO_0f6f0120_c079_4d95_bb11_4ddee05e530e ],
+            owl:onProperty emmo:EMMO_ae081613_1d3a_49af_ba03_7195fcc9ebba ;
+            owl:someValuesFrom emmo:EMMO_6f5af708_f825_4feb_a0d1_a8d813d3022b ],
         [ a owl:Restriction ;
             owl:onProperty emmo:EMMO_cb804456_9459_4be5_ac63_a291a872fbd0 ;
             owl:someValuesFrom emmo:EMMO_7dea2572_ab42_45bd_9fd7_92448cec762a ],
         [ a owl:Restriction ;
-            owl:onProperty emmo:EMMO_963b7cf2_3358_463e_86fa_2e8ef00704d9 ;
-            owl:someValuesFrom emmo:EMMO_f658c301_ce93_46cf_9639_4eace2c5d1d5 ],
+            owl:onProperty emmo:EMMO_c4bace1d_4db0_4cd3_87e9_18122bae2840 ;
+            owl:someValuesFrom emmo:EMMO_0f6f0120_c079_4d95_bb11_4ddee05e530e ],
         emmo:EMMO_3b19eab4_79be_4b02_bdaf_ecf1f0067a68,
         emmo:EMMO_472a0ca2_58bf_4618_b561_6fe68bd9fd49 ;
     skos:altLabel "MeasurementProcedure"@en ;
@@ -658,6 +714,7 @@ emmo:EMMO_463bcfda_867b_41d9_a967_211d4d437cfb a owl:Class ;
         "The output of a measurement is in EMMO a measurement result, which in turn is attributed to one or more measurement values."@en .
 
 emmo:EMMO_4b965242_29f0_4e42_a4b6_f8a5988052df a owl:Class ;
+    rdfs:label "MeasurementUnitByPrefix"@en ;
     rdfs:subClassOf emmo:EMMO_b081b346_7279_46ef_9a3d_2c088fcd79f4 ;
     skos:prefLabel "MeasurementUnitByPrefix"@en ;
     emmo:OWLRL2DLAxioms "EquivalentTo: PrefixedUnit or NonPrefixedUnit"^^xsd:string ;
@@ -751,6 +808,10 @@ emmo:EMMO_dbbbf0ed_a446_4f9e_877c_8c46e7842f43 a owl:Class ;
     skos:prefLabel "QuantityByPhysicalNature"@en ;
     emmo:elucidation "Categorisation of quantities by their physical nature."@en .
 
+emmo:EMMO_2a888cdf_ec4a_4ec5_af1c_0343372fc978 rdfs:label "Objective"@en .
+
+emmo:EMMO_a1083d0a_c1fb_471f_8e20_a98f881ad527 rdfs:label "Symbol"@en .
+
 emmo:EMMO_0aa934ee_1ad4_4345_8a7f_bc73ec67c7e5 a owl:ObjectProperty ;
     rdfs:label "hasObjectiveProperty"@en ;
     rdfs:comment "Relates an object to a quantity describing a quantifiable property of the object obtained via a well-defined procedure."@en ;
@@ -770,13 +831,14 @@ Number of apples"""@en ;
     emmo:qudtReference "http://qudt.org/vocab/unit/UNITLESS"^^xsd:anyURI .
 
 emmo:EMMO_c6d4a5e0_7e95_44df_a6db_84ee0a8bbc8e a owl:Class ;
+    rdfs:label "PrefixedUnit"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onClass emmo:EMMO_216f448e_cdbc_4aeb_a529_7a5fe7fc38bb ;
-            owl:onProperty emmo:EMMO_d4e0a0ab_2f67_4f87_a0db_b544e6dceed4 ;
-            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
-        [ a owl:Restriction ;
             owl:onClass emmo:EMMO_442bd91e_a724_4e9f_89c1_18423016fb75 ;
             owl:onProperty emmo:EMMO_4be0acad_af05_426f_aa6d_fe7531072564 ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onClass emmo:EMMO_216f448e_cdbc_4aeb_a529_7a5fe7fc38bb ;
+            owl:onProperty emmo:EMMO_d4e0a0ab_2f67_4f87_a0db_b544e6dceed4 ;
             owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
         emmo:EMMO_4b965242_29f0_4e42_a4b6_f8a5988052df ;
     skos:prefLabel "PrefixedUnit"@en ;
@@ -833,6 +895,7 @@ A quantity in EMMO is a property and therefore only addresses the first part of 
     emmo:qudtReference "https://qudt.org/schema/qudt/Quantity"^^xsd:anyURI .
 
 emmo:EMMO_216f448e_cdbc_4aeb_a529_7a5fe7fc38bb a owl:Class ;
+    rdfs:label "UnitSymbol"@en ;
     rdfs:subClassOf emmo:EMMO_868ae137_4d25_493e_b270_21ea3d94849e ;
     owl:equivalentClass [ a owl:Class ;
             owl:intersectionOf ( emmo:EMMO_a1083d0a_c1fb_471f_8e20_a98f881ad527 emmo:EMMO_b081b346_7279_46ef_9a3d_2c088fcd79f4 ) ] ;
@@ -854,6 +917,7 @@ emmo:metrologyReference a owl:AnnotationProperty ;
     skos:prefLabel "metrologyReference"@en .
 
 emmo:EMMO_18ce5200_00f5_45bb_8c6f_6fb128cd41ae a owl:Class ;
+    rdfs:label "MetrologicalReference"@en ;
     rdfs:subClassOf emmo:EMMO_985bec21_989f_4b9e_a4b3_735d88099c3c ;
     skos:prefLabel "MetrologicalReference"@en ;
     emmo:OWLRL2DLAxioms "EquivalentTo: StandardUnit or MeasurementUnit or ProcedureUnit"^^xsd:string ;
@@ -865,6 +929,7 @@ because there exist reference units without being part of a quantity.
 This is peculiar to EMMO, where quantities as syntatic entities (explicit quantities) are distinct with quantities as semantic entities (properties)."""@en .
 
 emmo:EMMO_985bec21_989f_4b9e_a4b3_735d88099c3c a owl:Class ;
+    rdfs:label "Metrological"@en ;
     rdfs:subClassOf emmo:EMMO_d8d2144e_5c8d_455d_a643_5caf4d8d9df8 ;
     skos:prefLabel "Metrological"@en ;
     emmo:elucidation "A language entity used in the metrology discipline."@en ;
@@ -910,6 +975,7 @@ While the string "1 kg" is a 'QuantityValue'."""@en ;
     emmo:note "A quantity value is not necessarily a property, since it is possible to write \"10 kg\", without assigning this quantity to a specific object."@en .
 
 emmo:EMMO_b081b346_7279_46ef_9a3d_2c088fcd79f4 a owl:Class ;
+    rdfs:label "MeasurementUnit"@en ;
     rdfs:subClassOf emmo:EMMO_18ce5200_00f5_45bb_8c6f_6fb128cd41ae ;
     owl:disjointWith emmo:EMMO_c9c8f824_9127_4f93_bc21_69fe78a7f6f2 ;
     skos:example """kg
@@ -931,16 +997,16 @@ https://www.bipm.org/utils/common/pdf/si-brochure/SI-Brochure-9-EN.pdf"""@en,
         "Quantitative value are expressed as a multiple of the 'MeasurementUnit'."@en .
 
 [] a owl:Axiom ;
-    owl:annotatedProperty emmo:VIMTerm ;
-    owl:annotatedSource emmo:EMMO_0650c031_42b6_4f0a_b62d_d88f071da6bf ;
-    owl:annotatedTarget "measurand"@en ;
-    emmo:note "VIM defines measurand as a quantity intended to be measured. This is redundant in EMMO and correspond to Quantity."@en .
-
-[] a owl:Axiom ;
     rdfs:isDefinedBy "https://www.iso.org/standard/45324.html"^^xsd:anyURI ;
     owl:annotatedProperty rdfs:comment ;
     owl:annotatedSource emmo:EMMO_463bcfda_867b_41d9_a967_211d4d437cfb ;
     owl:annotatedTarget "A measurement is the process of experimentally obtaining one or more measurement results that can reasonably be attributed to a quantity."@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty emmo:VIMTerm ;
+    owl:annotatedSource emmo:EMMO_0650c031_42b6_4f0a_b62d_d88f071da6bf ;
+    owl:annotatedTarget "measurand"@en ;
+    emmo:note "VIM defines measurand as a quantity intended to be measured. This is redundant in EMMO and correspond to Quantity."@en .
 
 [] a owl:Axiom ;
     rdfs:isDefinedBy "https://www.bipm.org/documents/20126/2071204/JCGM_200_2012.pdf"^^xsd:string ;

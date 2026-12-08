@@ -5,6 +5,8 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+emmo:EMMO_0277f24a_ea7f_4917_81b7_fb0406c8fc62 rdfs:label "Holistic"@en .
+
 emmo:EMMO_1823c7ec_e097_4cfb_ad1a_ddbe42cb904b a owl:Class ;
     rdfs:label "SharedAgency"@en ;
     rdfs:isDefinedBy <https://plato.stanford.edu/entries/agency/#OthKinAgeMenShaColRelArt> ;
@@ -56,6 +58,12 @@ emmo:EMMO_8aba9715_d542_4a79_a778_6115d2b4febd a owl:Class ;
     emmo:elucidation "Collective agency occurs when two or more individuals act as a group, in accordance with certain principles or procedures that constitute and organize the group."@en ;
     emmo:note "The group acting collectively is intended to be represented as an item, meaning that all members of the group should have had at least one causal interaction with another member. The collective action in fact is taken in accordance with certain principles or procedures that constitute and organize the group itself that requires implicitly a causal interaction between members."@en .
 
+emmo:EMMO_90ae56e4_d197_49b6_be1a_0049e4756606 rdfs:label "Object"@en .
+
+emmo:EMMO_946b5162_95b0_4801_81d4_efef43842a0d rdfs:label "QualifiedRole"@en .
+
+emmo:EMMO_9d799b43_e188_4047_8167_121d96b31a26 rdfs:label "ObjectByContext"@en .
+
 emmo:EMMO_b91749cd_0dec_43d1_8f77_e266c762bccd a owl:Class ;
     rdfs:label "UnintentionalAgency"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -65,6 +73,8 @@ emmo:EMMO_b91749cd_0dec_43d1_8f77_e266c762bccd a owl:Class ;
     skos:prefLabel "UnintentionalAgency"@en ;
     emmo:elucidation "A process that does not have an active participation of an intentional agent driving it."@en .
 
+emmo:EMMO_e04884d9_eda6_487e_93d5_7722d7eda96b rdfs:label "Persistence"@en .
+
 emmo:EMMO_e62012fb_1b8c_45c7_b092_2178dcc455ae a owl:ObjectProperty ;
     rdfs:label "hasUnintentionalAgent"@en ;
     rdfs:range emmo:EMMO_fe1b173e_b3ce_403d_9d90_230a334eebf9 ;
@@ -73,6 +83,8 @@ emmo:EMMO_e62012fb_1b8c_45c7_b092_2178dcc455ae a owl:ObjectProperty ;
     skos:prefLabel "hasUnintentionalAgent"@en ;
     emmo:elucidation "Relates an agency to an unintentional agent participant."@en ;
     emmo:note "Note the domain is not UnintentionalAgency, since there exists an intentional agent that drives the process."@en .
+
+emmo:EMMO_eb50c9cb_9576_4a61_95ec_f81fb8218187 rdfs:label "QualifiedWhole"@en .
 
 emmo:EMMO_f1027c92_b145_48c7_aa42_3d831a6f2039 a owl:Class ;
     rdfs:label "NonAgent"@en ;
@@ -107,6 +119,10 @@ The represeantion is part of the EMMO framework and makes use of mereocausality 
     owl:versionInfo "1.1.0"^^xsd:string ;
     emmo:contact "emmo@emmc.eu"^^xsd:string .
 
+emmo:EMMO_13191289_6c2b_4741_93e1_82d53bd0e703 rdfs:label "Participant"@en .
+
+emmo:EMMO_1efe8b96_e006_4a33_bc9a_421406cbb9f0 rdfs:label "Whole"@en .
+
 emmo:EMMO_3674bfb6_6636_4e9d_aae1_07023ad96d61 a owl:Class ;
     rdfs:label "MentalAgent"@en ;
     rdfs:isDefinedBy <https://plato.stanford.edu/entries/agency/#OthKinAgeMenShaColRelArt> ;
@@ -114,6 +130,8 @@ emmo:EMMO_3674bfb6_6636_4e9d_aae1_07023ad96d61 a owl:Class ;
     skos:prefLabel "MentalAgent"@en ;
     emmo:elucidation "A biological agent possessing an intentional mental state."@en ;
     emmo:note "A mental agent is typically attributed to a human but not nessesary."@en .
+
+emmo:EMMO_4f226cf3_6d02_4d35_8566_a9e641bc6ff3 rdfs:label "Role"@en .
 
 emmo:EMMO_7cb03f8e_6062_4106_9ffb_38cbe8eaa5f6 a owl:Class ;
     rdfs:label "ArtificialIntelligence"@en ;
@@ -140,6 +158,8 @@ Carrying a piece of furniture together with others."""@en ;
     skos:prefLabel "SharedAgent"@en ;
     emmo:elucidation "An intentional agent that takes part in driving a process without being a group."@en .
 
+emmo:EMMO_43e9a05d_98af_41b4_92f6_00f79a09bfce rdfs:label "Process"@en .
+
 emmo:EMMO_cede9297_c60d_4487_9207_62ac963202b5 a owl:Class ;
     rdfs:label "ParticipantByAgency"@en ;
     rdfs:subClassOf emmo:EMMO_13191289_6c2b_4741_93e1_82d53bd0e703 ;
@@ -148,6 +168,7 @@ emmo:EMMO_cede9297_c60d_4487_9207_62ac963202b5 a owl:Class ;
     emmo:elucidation "Categorisation of participant in terms of being an agent or not an agent."@en .
 
 emmo:EMMO_f53f45f2_c354_417c_a904_a2606ad584d7 a owl:Class ;
+    rdfs:label "ProcessByAgency"@en ;
     rdfs:subClassOf emmo:EMMO_43e9a05d_98af_41b4_92f6_00f79a09bfce ;
     skos:prefLabel "ProcessByAgency"@en ;
     emmo:elucidation "Categorisation of processes by whether they are driven by an agent or not."@en .
@@ -160,6 +181,7 @@ emmo:EMMO_fe1b173e_b3ce_403d_9d90_230a334eebf9 a owl:Class ;
     emmo:elucidation "An agent that is driven by the law of physics rather than the intention to reach a defined objective."@en .
 
 emmo:EMMO_a49c2441_1e54_43f0_a1cf_2f553a23ac34 a owl:Class ;
+    rdfs:label "Agency"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty emmo:EMMO_cd24eb82_a11c_4a31_96ea_32f870c5580a ;
             owl:someValuesFrom emmo:EMMO_2480b72b_db8d_460f_9a5f_c2912f979046 ],
@@ -210,6 +232,7 @@ This concept covers both intentional and non intentional agency."""@en ;
     emmo:note "An agent is not necessarily human. In fact, the concept of agent has been generalised to encompass both intentional and unintentional acts primarily to take into account usage of the term in chemistry (e.g., chemical agent that intiitate a reaction), inline also with the most recent development in the philosophical debate."@en .
 
 emmo:EMMO_bafc17b5_9be4_4823_8bbe_ab4e90b6738c a owl:Class ;
+    rdfs:label "IntentionalAgency"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty emmo:EMMO_cd24eb82_a11c_4a31_96ea_32f870c5580a ;
             owl:someValuesFrom emmo:EMMO_c130614a_2985_476d_a7ed_8a137847703c ],
@@ -237,12 +260,6 @@ emmo:EMMO_cd24eb82_a11c_4a31_96ea_32f870c5580a a owl:ObjectProperty ;
     emmo:etymology "From Latin intentionem, derived from intendere (\"stretching out\")"@en .
 
 [] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource emmo:EMMO_bafc17b5_9be4_4823_8bbe_ab4e90b6738c ;
-    owl:annotatedTarget "IntentionalAgency"@en ;
-    emmo:etymology "From Latin agēns (present participle of agere (“to act”))"@en .
-
-[] a owl:Axiom ;
     rdfs:seeAlso <https://plato.stanford.edu/entries/agency> ;
     owl:annotatedProperty owl:priorVersion ;
     owl:annotatedSource emmo:EMMO_2480b72b_db8d_460f_9a5f_c2912f979046 ;
@@ -250,4 +267,10 @@ emmo:EMMO_cd24eb82_a11c_4a31_96ea_32f870c5580a a owl:ObjectProperty ;
 As for all holistic relations, there is a level of subjectivity in drawing whole-role relations, so that the identification of an agent within a process is not fully axiomatizable.
 What is axiomatically expressible is that an agent requires to be part of a process (i.e., an agent exists only within a process) but a process may not require an agent to exist (qualified role). Agentless processes may have a distributed causality chain so that the agency is exerted collectively and there is no motivation to draw an holistic connection between the whole and some parts. For example, the breaking of a nail can be caused by an agent such as an hammer, or by the rusting process which is not a participant as required by the agent definition. 
 This concept covers both intentional and non intentional agency."""@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource emmo:EMMO_bafc17b5_9be4_4823_8bbe_ab4e90b6738c ;
+    owl:annotatedTarget "IntentionalAgency"@en ;
+    emmo:etymology "From Latin agēns (present participle of agere (“to act”))"@en .
 

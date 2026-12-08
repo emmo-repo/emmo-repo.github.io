@@ -22,6 +22,7 @@ ns1:EMMO_607b00f2_812c_4aa9_9253_266d266af1fa a owl:ObjectProperty ;
     owl:inverseOf ns1:EMMO_64e4d7b0_f07b_4328_9282_7bf9fb0c3d09 .
 
 ns1:Estimated a owl:Class ;
+    rdfs:label "Estimated"@en ;
     rdfs:subClassOf ns1:CodedByObservation ;
     skos:example "The biography of a person that the author have not met."@en ;
     skos:prefLabel "Estimated"@en ;
@@ -40,6 +41,7 @@ ns1:Learning a owl:Class ;
     ns1:elucidation "A semiosis where the interpreter perceives a referent, that generates the interpretant as interpreter's internal representation.The interpretant is not commmunicated to the external world, but kept in the internal representational space of the interpreter."@en .
 
 ns1:Objective a owl:Class ;
+    rdfs:label "Objective"@en ;
     rdfs:comment """The word objective does not mean that each observation will provide the same results. It means that the observation followed a well defined procedure.
 
 This class refers to what is commonly known as physical property, i.e. a measurable property of physical system, whether is quantifiable or not."""@en ;
@@ -48,6 +50,7 @@ This class refers to what is commonly known as physical property, i.e. a measura
     ns1:elucidation "A coded conventional that is determined by each interpeter following a well defined determination procedure through a specific perception channel."@en .
 
 ns1:Observed a owl:Class ;
+    rdfs:label "Observed"@en ;
     rdfs:subClassOf ns1:CodedByObservation ;
     skos:example "The biography of a person met by the author."@en ;
     skos:prefLabel "Observed"@en ;
@@ -61,6 +64,7 @@ ns1:Resolving a owl:Class ;
     ns1:elucidation "A semiosis where the interpreter perceives a sign, that generates the interpretant as interpreter's internal representation. Than the interpretant is resolved by the interpreter by identifying the referent, i.e. the entity for which the sign stands for according to the interpreter understanding."@en .
 
 ns1:Subjective a owl:Class ;
+    rdfs:label "Subjective"@en ;
     rdfs:comment """The word subjective applies to property intrisically subjective or non-well defined. In general, when an black-box-like procedure is used for the definition of the property.
 
 This happens due to e.g. the complexity of the object, the lack of a underlying model for the representation of the object, the non-well specified meaning of the property symbols.
@@ -245,6 +249,7 @@ ns1:EMMO_64e4d7b0_f07b_4328_9282_7bf9fb0c3d09 a owl:ObjectProperty ;
     ns1:note "This relation is used to specify the detailed information that make up the overall description for an entity. A description can be used to summarize in one single entiity several properties relaterd to the same referent."@en .
 
 ns1:Estimator a owl:Class ;
+    rdfs:label "Estimator"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty [ owl:inverseOf ns1:hasInterpreter ] ;
             owl:someValuesFrom ns1:Estimation ],
@@ -253,6 +258,7 @@ ns1:Estimator a owl:Class ;
     ns1:elucidation "A characteriser that declares a property for an object without actually interact with it with the specific interaction required by the property definition (i.e. infer a property from other properties)."@en .
 
 ns1:FunctionalIcon a owl:Class ;
+    rdfs:label "FunctionalIcon"@en ;
     rdfs:subClassOf ns1:Icon ;
     skos:example "A data based model is only a functional icon, since it provide the same relations between the properties of the object (e.g., it can predict some properties as function of others) but is not considering the internal mechanisms (i.e., it can ignore the physics)."@en ;
     skos:prefLabel "FunctionalIcon"@en ;
@@ -283,6 +289,7 @@ ns1:Naming a owl:Class ;
     ns1:elucidation "A declaration that provides a sign for an object that is independent from any assignment rule."@en .
 
 ns1:Observer a owl:Class ;
+    rdfs:label "Observer"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty [ owl:inverseOf ns1:hasInterpreter ] ;
             owl:someValuesFrom ns1:Observation ],
@@ -396,16 +403,19 @@ ns1:refersTo a owl:ObjectProperty ;
     skos:prefLabel "refersTo"@en .
 
 ns1:CodedByObservation a owl:Class ;
+    rdfs:label "CodedByObservation"@en ;
     rdfs:subClassOf ns1:Coded ;
     skos:prefLabel "CodedByObservation"@en ;
     ns1:elucidation "A coded classified by observation."@en .
 
 ns1:CodedByStructure a owl:Class ;
+    rdfs:label "CodedByStructure"@en ;
     rdfs:subClassOf ns1:Coded ;
     skos:prefLabel "CodedByStructure"@en ;
     ns1:elucidation "A coded classified by its structure."@en .
 
 ns1:CodedBySubjectivity a owl:Class ;
+    rdfs:label "CodedBySubjectivity"@en ;
     rdfs:subClassOf ns1:Coded ;
     skos:prefLabel "CodedBySubjectivity"@en ;
     ns1:elucidation "A coded classified by whether it is determined subjectively or objectively."@en .
@@ -413,11 +423,11 @@ ns1:CodedBySubjectivity a owl:Class ;
 ns1:Cognition a owl:Class ;
     rdfs:label "Cognition"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:hasSign ;
-            owl:someValuesFrom ns1:Icon ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:hasInterpreter ;
             owl:someValuesFrom ns1:Cogniser ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:hasSign ;
+            owl:someValuesFrom ns1:Icon ],
         ns1:SemiosisByReferent ;
     skos:altLabel "IconSemiosis"@en ;
     skos:prefLabel "Cognition"@en ;
@@ -426,11 +436,11 @@ ns1:Cognition a owl:Class ;
 ns1:Deduction a owl:Class ;
     rdfs:label "Deduction"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:hasSign ;
-            owl:someValuesFrom ns1:Index ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:hasInterpreter ;
             owl:someValuesFrom ns1:Deducer ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:hasSign ;
+            owl:someValuesFrom ns1:Index ],
         ns1:SemiosisByReferent ;
     skos:altLabel "IndexSemiosis"@en ;
     skos:example "The interpreter feels that the plate is hot and assigns the status of the kitchen stove to be on."@en ;
@@ -438,6 +448,7 @@ ns1:Deduction a owl:Class ;
     ns1:elucidation "A semiotic process that assigns a sign by deduction from causal continguity."@en .
 
 ns1:Estimation a owl:Class ;
+    rdfs:label "Estimation"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty ns1:hasInterpreter ;
             owl:someValuesFrom ns1:Estimator ],
@@ -452,6 +463,7 @@ ns1:FullSemiosis a owl:Class ;
     ns1:elucidation "A semiosis where the triangle of relations is completely developed."@en .
 
 ns1:Observation a owl:Class ;
+    rdfs:label "Observation"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty ns1:hasInterpreter ;
             owl:someValuesFrom ns1:Observer ],
@@ -495,6 +507,7 @@ ns1:isSignifiedBy a owl:ObjectProperty ;
     skos:prefLabel "isSignifiedBy"@en .
 
 ns1:Coded a owl:Class ;
+    rdfs:label "Coded"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty [ owl:inverseOf ns1:hasSign ] ;
             owl:someValuesFrom ns1:Determination ],
@@ -529,6 +542,7 @@ ns1:Deducer a owl:Class ;
     ns1:elucidation "An interpreter who establish the connection between an index sign and an object according to a causal contiguity."@en .
 
 ns1:Description a owl:Class ;
+    rdfs:label "Description"@en ;
     rdfs:subClassOf ns1:CodedByStructure ;
     skos:example "A biography."@en,
         "A sentence about some object, depticting its properties."@en ;
@@ -537,6 +551,7 @@ ns1:Description a owl:Class ;
     ns1:note "A description is a collection of properties that depicts an object. It is not atomic since it is made of several properties collected together."@en .
 
 ns1:Determiner a owl:Class ;
+    rdfs:label "Determiner"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty [ owl:inverseOf ns1:hasInterpreter ] ;
             owl:someValuesFrom ns1:Determination ],
@@ -546,17 +561,20 @@ ns1:Determiner a owl:Class ;
     ns1:elucidation "An 'interpreter' that perceives another 'entity' (the 'object') through a specific perception mechanism and produces a 'property' (the 'sign') that stands for the result of that particular perception."@en .
 
 ns1:InterpreterByReferent a owl:Class ;
+    rdfs:label "InterpreterByReferent"@en ;
     rdfs:subClassOf ns1:Interpreter ;
     skos:prefLabel "InterpreterByReferent"@en ;
     ns1:elucidation "Interpreter classified by how the sign stands for its reference object."@en .
 
 ns1:SemiosisByReferent a owl:Class ;
+    rdfs:label "SemiosisByReferent"@en ;
     rdfs:seeAlso "https://plato.stanford.edu/entries/peirce-semiotics/"^^xsd:anyURI ;
     rdfs:subClassOf ns1:Semiosis ;
     skos:prefLabel "SemiosisByReferent"@en ;
     ns1:elucidation "Semiosis classified by how the sign stands for its reference object."@en .
 
 ns1:SignByReferent a owl:Class ;
+    rdfs:label "SignByReferent"@en ;
     rdfs:subClassOf ns1:Sign ;
     skos:prefLabel "SignByReferent"@en ;
     ns1:elucidation "Sign classified by how the sign stands for its reference object."@en .
@@ -590,12 +608,13 @@ ns1:Cogniser a owl:Class ;
     ns1:elucidation "An interpreter who establish the connection between an icon an an object recognizing their resemblance (e.g. logical, pictorial)"@en .
 
 ns1:Declaration a owl:Class ;
+    rdfs:label "Declaration"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:hasSign ;
-            owl:someValuesFrom ns1:Conventional ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:hasInterpreter ;
             owl:someValuesFrom ns1:Declarer ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:hasSign ;
+            owl:someValuesFrom ns1:Conventional ],
         ns1:SemiosisByReferent ;
     skos:altLabel "ConventionalSemiosis"@en ;
     skos:prefLabel "Declaration"@en ;
@@ -603,6 +622,7 @@ ns1:Declaration a owl:Class ;
     ns1:elucidation "A semiotic process that assigns a sign based on conventions."@en .
 
 ns1:Determination a owl:Class ;
+    rdfs:label "Determination"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty ns1:hasInterpreter ;
             owl:someValuesFrom ns1:Determiner ],
@@ -644,6 +664,7 @@ Vickers hardness is a subclass of hardness that involves the procedures and inst
     ns1:note "A property is atomic in the sense that is aimed to deliver one and one only aspect of the object according to one code, such as the color with one sign (e.g., black) or a quantitiative property (e.g., 1.4 kg)."@en .
 
 ns1:SemioticEntity a owl:Class ;
+    rdfs:label "SemioticEntity"@en ;
     rdfs:subClassOf ns1:Semiotics ;
     skos:prefLabel "SemioticEntity"@en ;
     ns1:OWLRL2DLAxioms "EquivalentTo: Interpreter or SemioticObject or Sign"^^xsd:string ;
@@ -660,6 +681,7 @@ The triadic elements:
 This class includes also the 'interpeter' i.e. the entity that connects the 'sign' to the 'object'"""@en .
 
 ns1:Semiotics a owl:Class ;
+    rdfs:label "Semiotics"@en ;
     rdfs:seeAlso "https://plato.stanford.edu/entries/peirce-semiotics/"^^xsd:anyURI,
         "https://github.com/emmo-repo/EMMO/wiki/EMMO-Introduction#25-Semiotic-Framework"^^xsd:string ;
     rdfs:subClassOf ns1:Perspective ;
@@ -684,6 +706,7 @@ ns1:isInterpretationAccordingTo a owl:ObjectProperty ;
     skos:prefLabel "isInterpretationAccordingTo"@en .
 
 ns1:Conventional a owl:Class ;
+    rdfs:label "Conventional"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty [ owl:inverseOf ns1:hasSign ] ;
             owl:someValuesFrom ns1:Declaration ],
@@ -694,6 +717,7 @@ ns1:Conventional a owl:Class ;
     ns1:note "In Peirce semiotics this kind of sign category is called symbol. However, since symbol is also used in formal languages, the name is changed in conventional."@en .
 
 ns1:Declarer a owl:Class ;
+    rdfs:label "Declarer"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty [ owl:inverseOf ns1:hasInterpreter ] ;
             owl:someValuesFrom ns1:Declaration ],
@@ -762,17 +786,17 @@ ns1:semioticOvercrosses a owl:ObjectProperty ;
 ns1:Interpretant a owl:Class ;
     rdfs:label "Interpretant"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isSignifiedBy ;
-            owl:someValuesFrom ns1:Sign ],
-        [ a owl:Restriction ;
             owl:onProperty [ owl:inverseOf ns1:hasInternalRepresentation ] ;
             owl:someValuesFrom ns1:Interpreter ],
         [ a owl:Restriction ;
-            owl:onProperty [ owl:inverseOf ns1:hasInterpretant ] ;
-            owl:someValuesFrom ns1:Semiosis ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:refersTo ;
             owl:someValuesFrom ns1:Referent ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isSignifiedBy ;
+            owl:someValuesFrom ns1:Sign ],
+        [ a owl:Restriction ;
+            owl:onProperty [ owl:inverseOf ns1:hasInterpretant ] ;
+            owl:someValuesFrom ns1:Semiosis ],
         ns1:SemioticEntity ;
     skos:example """A film is the interpretant for a camera, which is the interpreter. The object captured by the camera is the referent. The film is the internal representation of the object, i.e. how the camera understand the object according to its capacity. The film (interpretant) refers to the object (referent) according to the camera (interpreter).
 When the film is removed from the camera, developed and printed on photographic paper (or for digital camera the image is downloaded as jpeg and displayed on a laptop) then we create a sign other than the interpretant.
@@ -790,11 +814,11 @@ ns1:Referent a owl:Class ;
             owl:onProperty ns1:isInterpretationAccordingTo ;
             owl:someValuesFrom ns1:Interpreter ],
         [ a owl:Restriction ;
-            owl:onProperty ns1:isReferredBy ;
-            owl:someValuesFrom ns1:Interpretant ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isRepresentedBy ;
             owl:someValuesFrom ns1:Sign ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isReferredBy ;
+            owl:someValuesFrom ns1:Interpretant ],
         ns1:SemioticEntity ;
     skos:altLabel "Object"@en,
         "SemioticObject"@en ;
@@ -816,18 +840,19 @@ ns1:providesInterpretation a owl:ObjectProperty ;
     ns1:elucidation "A relation that connects the interpreter to the semiotic object in a semiotic process."@en .
 
 ns1:Interpreter a owl:Class ;
+    rdfs:label "Interpreter"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty [ owl:inverseOf ns1:hasInterpreter ] ;
-            owl:someValuesFrom ns1:Semiosis ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:hasInternalRepresentation ;
             owl:someValuesFrom ns1:Interpretant ],
         [ a owl:Restriction ;
-            owl:onProperty ns1:interprets ;
-            owl:someValuesFrom ns1:Sign ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:providesInterpretation ;
             owl:someValuesFrom ns1:Referent ],
+        [ a owl:Restriction ;
+            owl:onProperty [ owl:inverseOf ns1:hasInterpreter ] ;
+            owl:someValuesFrom ns1:Semiosis ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:interprets ;
+            owl:someValuesFrom ns1:Sign ],
         ns1:SemioticEntity ;
     skos:example """For example, the ontologist may be interest in cataloguing in the EMMO how the same object (e.g. a cat) is addressed using different signs (e.g. cat, gatto, chat) by different interpreters (e.g. english, italian or french people).
 
@@ -840,18 +865,19 @@ The same applies for the results of measurements: the ontologist may be interest
 On the contrary, the interpreter is an agent recognized by the ontologist. The semiotic branch of the EMMO is the tool used by the ontologist to represent an interpreter's semiotic activity."""@en .
 
 ns1:Sign a owl:Class ;
+    rdfs:label "Sign"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty ns1:standsFor ;
             owl:someValuesFrom ns1:Referent ],
-        [ a owl:Restriction ;
-            owl:onProperty ns1:isInterpretedBy ;
-            owl:someValuesFrom ns1:Interpreter ],
         [ a owl:Restriction ;
             owl:onProperty [ owl:inverseOf ns1:hasSign ] ;
             owl:someValuesFrom ns1:Semiosis ],
         [ a owl:Restriction ;
             owl:onProperty ns1:isSignificationFor ;
             owl:someValuesFrom ns1:Interpretant ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isInterpretedBy ;
+            owl:someValuesFrom ns1:Interpreter ],
         ns1:SemioticEntity ;
     skos:example """A novel is made of chapters, paragraphs, sentences, words and characters (in a direct parthood mereological hierarchy).
 
@@ -876,6 +902,7 @@ Just like an 'Elementary' in the 'Physical' branch, each 'Sign' branch should ha
 - icons: that stand for an object due to similitudes e.g. in shape or composition"""@en .
 
 ns1:Icon a owl:Class ;
+    rdfs:label "Icon"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty [ owl:inverseOf ns1:hasSign ] ;
             owl:someValuesFrom ns1:Cognition ],
@@ -896,15 +923,16 @@ For example, when a Boeing 747 is used as a sign for another Boeing 747."""@en,
 [Wikipedia]"""@en .
 
 ns1:Semiosis a owl:Class ;
+    rdfs:label "Semiosis"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:hasInterpreter ;
-            owl:someValuesFrom ns1:Interpreter ],
+            owl:onProperty ns1:hasInterpretant ;
+            owl:someValuesFrom ns1:Interpretant ],
         [ a owl:Restriction ;
             owl:onProperty ns1:hasSign ;
             owl:someValuesFrom ns1:Sign ],
         [ a owl:Restriction ;
-            owl:onProperty ns1:hasInterpretant ;
-            owl:someValuesFrom ns1:Interpretant ],
+            owl:onProperty ns1:hasInterpreter ;
+            owl:someValuesFrom ns1:Interpreter ],
         ns1:Semiotics ;
     skos:example """Me looking a cat and saying loud: "Cat!" -> the semiosis process
 
@@ -947,50 +975,6 @@ ns1:hasInterpreter a owl:ObjectProperty ;
     skos:prefLabel "hasInterpreter"@en ;
     ns1:elucidation "The relation between a semiotic process and the interpreter that is responsible for the sign-referent correspondance."@en .
 
-[] a swrl:Imp ;
-    swrl:body [ a swrl:AtomList ;
-            rdf:first [ a swrl:IndividualPropertyAtom ;
-                    swrl:argument1 <urn:swrl:var#x> ;
-                    swrl:argument2 <urn:swrl:var#y> ;
-                    swrl:propertyPredicate ns1:isRepresentedBy ] ;
-            rdf:rest [ a swrl:AtomList ;
-                    rdf:first [ a swrl:IndividualPropertyAtom ;
-                            swrl:argument1 <urn:swrl:var#y> ;
-                            swrl:argument2 <urn:swrl:var#z> ;
-                            swrl:propertyPredicate ns1:isInterpretedBy ] ;
-                    rdf:rest () ] ] ;
-    swrl:head [ a swrl:AtomList ;
-            rdf:first [ a swrl:IndividualPropertyAtom ;
-                    swrl:argument1 <urn:swrl:var#z> ;
-                    swrl:argument2 <urn:swrl:var#x> ;
-                    swrl:propertyPredicate ns1:providesInterpretation ] ;
-            rdf:rest () ] .
-
-[] a owl:Axiom ;
-    rdfs:seeAlso "https://en.wikipedia.org/wiki/Semiotic_theory_of_Charles_Sanders_Peirce#II._Icon,_index,_symbol"^^xsd:anyURI ;
-    owl:annotatedProperty ns1:note ;
-    owl:annotatedSource ns1:Icon ;
-    owl:annotatedTarget """In Peirce semiotics three subtypes of icon are possible:
-(a) the image, which depends on a simple quality (e.g. picture)
-(b) the diagram, whose internal relations, mainly dyadic or so taken, represent by analogy the relations in something (e.g. math formula, geometric flowchart)
-(c) the metaphor, which represents the representative character of a sign by representing a parallelism in something else
-[Wikipedia]"""@en .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:altLabel ;
-    owl:annotatedSource ns1:Icon ;
-    owl:annotatedTarget "Model"@en ;
-    ns1:etymology "From Latin modus (“measure”)."@en .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:AnalogicalIcon ;
-    owl:annotatedTarget "AnalogicalIcon"@en ;
-    ns1:etymology "From Ancient Greek ἀναλογία (analogía), from ἀνά (aná) + λόγος (lógos, “speech, reckoning”)."@en .
-
-[] ns1:note """The rule for the subproperty chain:
- inverse (hasReferent) o inverse (hasInterpreter) ⇒ hasSign"""@en .
-
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
     owl:annotatedSource ns1:FunctionalIcon ;
@@ -999,43 +983,15 @@ ns1:hasInterpreter a owl:ObjectProperty ;
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:AnalogicalIcon ;
+    owl:annotatedTarget "AnalogicalIcon"@en ;
+    ns1:etymology "From Ancient Greek ἀναλογία (analogía), from ἀνά (aná) + λόγος (lógos, “speech, reckoning”)."@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
     owl:annotatedSource ns1:ResemblanceIcon ;
     owl:annotatedTarget "ResemblanceIcon"@en ;
     ns1:etymology "From Old French sambler, sembler, from Late Latin similāre, present active infinitive of similō, from Latin similis, from Proto-Italic *semalis, from Proto-Indo-European *sem- (“together, one”)."@en .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:Cogniser ;
-    owl:annotatedTarget "Cogniser"@en ;
-    ns1:etymology "From Latin cognitio (“knowledge, perception, a judicial examination, trial”), from cognitus, past participle of cognoscere (“to know”), from co- (“together”) + *gnoscere, older form of noscere (“to know”"@en .
-
-[] ns1:note """The rule for the subproperty chain:
- inverse (hasInterpreter) o inverse (hasSign) ⇒ hasReferent"""@en .
-
-[] a swrl:Imp ;
-    swrl:body [ a swrl:AtomList ;
-            rdf:first [ a swrl:IndividualPropertyAtom ;
-                    swrl:argument1 <urn:swrl:var#x> ;
-                    swrl:argument2 <urn:swrl:var#y> ;
-                    swrl:propertyPredicate ns1:isInterpretedBy ] ;
-            rdf:rest [ a swrl:AtomList ;
-                    rdf:first [ a swrl:IndividualPropertyAtom ;
-                            swrl:argument1 <urn:swrl:var#y> ;
-                            swrl:argument2 <urn:swrl:var#z> ;
-                            swrl:propertyPredicate ns1:providesInterpretation ] ;
-                    rdf:rest () ] ] ;
-    swrl:head [ a swrl:AtomList ;
-            rdf:first [ a swrl:IndividualPropertyAtom ;
-                    swrl:argument1 <urn:swrl:var#z> ;
-                    swrl:argument2 <urn:swrl:var#x> ;
-                    swrl:propertyPredicate ns1:isRepresentedBy ] ;
-            rdf:rest () ] .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:Index ;
-    owl:annotatedTarget "Index"@en ;
-    ns1:etymology "From Latin index (“a discoverer, informer, spy; of things, an indicator, the forefinger, a title, superscription”), from indicō (“point out, show”)."@en .
 
 [] a swrl:Imp ;
     swrl:body [ a swrl:AtomList ;
@@ -1058,15 +1014,65 @@ ns1:hasInterpreter a owl:ObjectProperty ;
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:Estimation ;
+    owl:annotatedTarget "Estimation"@en ;
+    ns1:etymology "From Latin aestimatus (“to value, rate, esteem”)."@en .
+
+[] ns1:note """The rule for the subproperty chain:
+ inverse (hasInterpreter) o inverse (hasSign) ⇒ hasReferent"""@en .
+
+[] ns1:note """The rule for the subproperty chain:
+inverse (hasSign) o inverse (hasReferent) ⇒ hasInterpreter"""@en .
+
+[] a swrl:Imp ;
+    swrl:body [ a swrl:AtomList ;
+            rdf:first [ a swrl:IndividualPropertyAtom ;
+                    swrl:argument1 <urn:swrl:var#x> ;
+                    swrl:argument2 <urn:swrl:var#y> ;
+                    swrl:propertyPredicate ns1:isInterpretedBy ] ;
+            rdf:rest [ a swrl:AtomList ;
+                    rdf:first [ a swrl:IndividualPropertyAtom ;
+                            swrl:argument1 <urn:swrl:var#y> ;
+                            swrl:argument2 <urn:swrl:var#z> ;
+                            swrl:propertyPredicate ns1:providesInterpretation ] ;
+                    rdf:rest () ] ] ;
+    swrl:head [ a swrl:AtomList ;
+            rdf:first [ a swrl:IndividualPropertyAtom ;
+                    swrl:argument1 <urn:swrl:var#z> ;
+                    swrl:argument2 <urn:swrl:var#x> ;
+                    swrl:propertyPredicate ns1:isRepresentedBy ] ;
+            rdf:rest () ] .
+
+[] a owl:Axiom ;
+    rdfs:seeAlso "https://en.wikipedia.org/wiki/Semiotic_theory_of_Charles_Sanders_Peirce#II._Icon,_index,_symbol"^^xsd:anyURI ;
+    owl:annotatedProperty ns1:note ;
     owl:annotatedSource ns1:Icon ;
-    owl:annotatedTarget "Icon"@en ;
-    ns1:etymology "From Ancient Greek εἰκών (eikṓn, “likeness, image, portrait”)."@en .
+    owl:annotatedTarget """In Peirce semiotics three subtypes of icon are possible:
+(a) the image, which depends on a simple quality (e.g. picture)
+(b) the diagram, whose internal relations, mainly dyadic or so taken, represent by analogy the relations in something (e.g. math formula, geometric flowchart)
+(c) the metaphor, which represents the representative character of a sign by representing a parallelism in something else
+[Wikipedia]"""@en .
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
     owl:annotatedSource ns1:Observation ;
     owl:annotatedTarget "Observation"@en ;
     ns1:etymology "From Latin observare (“to watch, note, mark, heed, guard, keep, pay attention to, regard, comply with, etc.”), from ob (“before”) + servare (“to keep”),"@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:altLabel ;
+    owl:annotatedSource ns1:Icon ;
+    owl:annotatedTarget "Model"@en ;
+    ns1:etymology "From Latin modus (“measure”)."@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:Index ;
+    owl:annotatedTarget "Index"@en ;
+    ns1:etymology "From Latin index (“a discoverer, informer, spy; of things, an indicator, the forefinger, a title, superscription”), from indicō (“point out, show”)."@en .
+
+[] ns1:note """The rule for the subproperty chain:
+ inverse (hasReferent) o inverse (hasInterpreter) ⇒ hasSign"""@en .
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
@@ -1076,12 +1082,34 @@ ns1:hasInterpreter a owl:ObjectProperty ;
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:Estimation ;
-    owl:annotatedTarget "Estimation"@en ;
-    ns1:etymology "From Latin aestimatus (“to value, rate, esteem”)."@en .
+    owl:annotatedSource ns1:Icon ;
+    owl:annotatedTarget "Icon"@en ;
+    ns1:etymology "From Ancient Greek εἰκών (eikṓn, “likeness, image, portrait”)."@en .
 
-[] ns1:note """The rule for the subproperty chain:
-inverse (hasSign) o inverse (hasReferent) ⇒ hasInterpreter"""@en .
+[] a swrl:Imp ;
+    swrl:body [ a swrl:AtomList ;
+            rdf:first [ a swrl:IndividualPropertyAtom ;
+                    swrl:argument1 <urn:swrl:var#x> ;
+                    swrl:argument2 <urn:swrl:var#y> ;
+                    swrl:propertyPredicate ns1:isRepresentedBy ] ;
+            rdf:rest [ a swrl:AtomList ;
+                    rdf:first [ a swrl:IndividualPropertyAtom ;
+                            swrl:argument1 <urn:swrl:var#y> ;
+                            swrl:argument2 <urn:swrl:var#z> ;
+                            swrl:propertyPredicate ns1:isInterpretedBy ] ;
+                    rdf:rest () ] ] ;
+    swrl:head [ a swrl:AtomList ;
+            rdf:first [ a swrl:IndividualPropertyAtom ;
+                    swrl:argument1 <urn:swrl:var#z> ;
+                    swrl:argument2 <urn:swrl:var#x> ;
+                    swrl:propertyPredicate ns1:providesInterpretation ] ;
+            rdf:rest () ] .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:Cogniser ;
+    owl:annotatedTarget "Cogniser"@en ;
+    ns1:etymology "From Latin cognitio (“knowledge, perception, a judicial examination, trial”), from cognitus, past participle of cognoscere (“to know”), from co- (“together”) + *gnoscere, older form of noscere (“to know”"@en .
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:altLabel ;

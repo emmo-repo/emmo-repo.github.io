@@ -3,6 +3,7 @@
    :includehidden:
    :hidden:
 
+   About <about.rst>
    Reference Index <emmo.rst>
 
 .. include:: ../README.md

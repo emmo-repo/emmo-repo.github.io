@@ -13,11 +13,19 @@ emmo:EMMO_0d1c0018_42e2_4506_bc3d_f53c117c1ad3 a owl:Class ;
     emmo:elucidation "Data that are decoded retaining its continuous variations characteristic."@en ;
     emmo:note "The fact that there may be a finite granularity in the variations of the material basis (e.g. the smallest peak in a vynil that can be recognized by the piezo-electric transducer) does not prevent a data to be analog. It means only that the focus on such data encoding is on a scale that makes such variations negligible, making them practically a continuum."@en .
 
+emmo:EMMO_1e877c70_3b01_45a8_a8f6_8ce4f6a24660 rdfs:label "Contrast"@en .
+
+emmo:EMMO_49267eba_5548_4163_8f36_518d65b583f9 rdfs:label "Perspective"@en .
+
+emmo:EMMO_53ed8611_2cd7_4286_9ef0_36572117b963 rdfs:label "Fusion"@en .
+
 emmo:EMMO_6fa1feac_c388_44cc_a721_283499d5addc a owl:Class ;
     rdfs:label "QuantumData"@en ;
     rdfs:subClassOf emmo:EMMO_1e1cfc11_aa1a_44d4_a8d0_31e26deb2d19 ;
     skos:prefLabel "QuantumData"@en ;
     emmo:elucidation "Data that are expressed through quantum mechanical principles, and that can have several values ​​/ be in several states in the same place at the same time (quantum superposition), each of them with a certain probability."@en .
+
+emmo:EMMO_802d3e92_8770_4f98_a289_ccaaab7fdddf rdfs:label "EMMO"@en .
 
 emmo:EMMO_888a5dea_3b7d_4dc0_93f2_d4e345a1f903 a owl:Class ;
     rdfs:label "NumericalData"@en ;
@@ -40,12 +48,17 @@ emmo:EMMO_b19aacfc_5f73_4c33_9456_469c1e89a53e a owl:ObjectProperty ;
     emmo:elucidation "Relates a dataset to its datum."@en .
 
 emmo:EMMO_be8592a7_68d1_4a06_ad23_82f2b56ef926 a owl:Class ;
+    rdfs:label "DiscreteData"@en ;
     rdfs:subClassOf emmo:EMMO_c66ad523_3937_485e_91bb_ad488ddb373f ;
     skos:example "A text is a collection of discrete symbols. A compact disc is designed to host discrete states in the form of pits and lands."@en ;
     skos:prefLabel "DiscreteData"@en ;
     emmo:elucidation "Data whose variations are decoded according to a discrete schema."@en ;
     emmo:note """A discrete schema may be based on a continuum material basis that is filtered according to its variations. For example, a continuous voltage based signal can be considered 1 or 0 according to some threshold.
 Discrete does not mean that the material basis is discrete, but that the data are encoded according to such step-based rules."""@en .
+
+emmo:EMMO_c5ddfdba_c074_4aa4_ad6b_1ac4942d300d rdfs:label "CausalStructure"@en .
+
+emmo:EMMO_eb3a768e_d53e_4be9_a23b_0714833c36de rdfs:label "Item"@en .
 
 emmo:EMMO_ed257e78_8b59_44c3_9d61_06c261184f55 a owl:Class ;
     rdfs:label "ClassicalData"@en ;
@@ -98,6 +111,7 @@ emmo:EMMO_1e1cfc11_aa1a_44d4_a8d0_31e26deb2d19 a owl:Class ;
     emmo:elucidation "Categorisation of data by its nature."@en .
 
 emmo:EMMO_c66ad523_3937_485e_91bb_ad488ddb373f a owl:Class ;
+    rdfs:label "DataByDiscretness"@en ;
     rdfs:subClassOf emmo:EMMO_3e7add3d_e6ed_489a_a796_8e31fef9b490 ;
     skos:prefLabel "DataByDiscretness"@en ;
     emmo:OWLRL2DLAxioms "EquivalentTo: AnalogData or DiscreteData"^^xsd:string ;
@@ -109,4 +123,6 @@ emmo:EMMO_f0fec2df_41f0_4412_b28a_592858c065f0 a owl:Class ;
     skos:prefLabel "DataByNumerical"@en ;
     emmo:OWLRL2DLAxioms "EquivalentTo: NumericalData or NonNumericalData"^^xsd:string ;
     emmo:elucidation "Categorisation of data by whether it is numerical or not."@en .
+
+emmo:EMMO_3e7add3d_e6ed_489a_a796_8e31fef9b490 rdfs:label "Data"@en .
 

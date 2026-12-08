@@ -12,6 +12,8 @@ rdf:HTML a rdfs:Datatype .
 
 owl:qualifiedCardinality a owl:AnnotationProperty .
 
+ns1:Agency rdfs:label "Agency"@en .
+
 ns1:ApplicationSpecificScript a owl:Class ;
     rdfs:label "ApplicationSpecificScript"@en ;
     rdfs:subClassOf ns1:ScriptingLanguage ;
@@ -37,6 +39,8 @@ ns1:CSharp a owl:Class ;
     skos:altLabel "C#"@en ;
     skos:prefLabel "CSharp"@en .
 
+ns1:CausalStructure rdfs:label "CausalStructure"@en .
+
 ns1:Command a owl:Class ;
     rdfs:label "Command"@en ;
     rdfs:comment "An instruction to a computer system to perform a given task."@en ;
@@ -55,6 +59,12 @@ ns1:ConfigurationLanguage a owl:Class ;
     ns1:elucidation "A construction language used to write configuration files."@en ;
     ns1:wikipediaReference "https://en.wikipedia.org/wiki/Configuration_file#Configuration_languages"^^xsd:anyURI .
 
+ns1:Contrast rdfs:label "Contrast"@en .
+
+ns1:Data rdfs:label "Data"@en .
+
+ns1:DataByDiscretness rdfs:label "DataByDiscretness"@en .
+
 ns1:DataExchangeLanguage a owl:Class ;
     rdfs:label "DataExchangeLanguage"@en ;
     rdfs:subClassOf ns1:ComputerLanguage ;
@@ -71,6 +81,8 @@ ns1:Database a owl:Class ;
     skos:prefLabel "Database"@en ;
     ns1:elucidation "A structured collection of data held in a computer system that has a well-defined interface."@en .
 
+ns1:EMMO rdfs:label "EMMO"@en .
+
 ns1:FORTRAN a owl:Class ;
     rdfs:label "FORTRAN"@en ;
     rdfs:subClassOf ns1:CompiledLanguage ;
@@ -85,6 +97,12 @@ ns1:File a owl:Class ;
         ns1:SystemResource ;
     skos:prefLabel "File"@en ;
     ns1:elucidation "In computing, a computer file is a resource for recording data on a computer storage device, primarily identified by its file path."@en .
+
+ns1:Fusion rdfs:label "Fusion"@en .
+
+ns1:Holistic rdfs:label "Holistic"@en .
+
+ns1:IntentionalAgency rdfs:label "IntentionalAgency"@en .
 
 ns1:Java a owl:Class ;
     rdfs:label "Java"@en ;
@@ -104,12 +122,22 @@ ns1:MarkupLanguage a owl:Class ;
     ns1:elucidation "A grammar for annotating a document in a way that is syntactically distinguishable from the text."@en ;
     ns1:wikipediaReference "https://en.wikipedia.org/wiki/Markup_language"^^xsd:anyURI .
 
+ns1:Persistence rdfs:label "Persistence"@en .
+
+ns1:Perspective rdfs:label "Perspective"@en .
+
 ns1:Procedure rdfs:label "Procedure"@en .
+
+ns1:Process rdfs:label "Process"@en .
+
+ns1:ProcessByAgency rdfs:label "ProcessByAgency"@en .
 
 ns1:Python a owl:Class ;
     rdfs:label "Python"@en ;
     rdfs:subClassOf ns1:ScriptingLanguage ;
     skos:prefLabel "Python"@en .
+
+ns1:QualifiedWhole rdfs:label "QualifiedWhole"@en .
 
 ns1:QueryLanguage a owl:Class ;
     rdfs:label "QueryLanguage"@en ;
@@ -154,6 +182,12 @@ ns1:StyleSheetLanguage a owl:Class ;
     ns1:elucidation "A computer language that expresses the presentation of structured documents."@en ;
     ns1:wikipediaReference "https://en.wikipedia.org/wiki/Style_sheet_language"^^xsd:anyURI .
 
+ns1:Symbolic rdfs:label "Symbolic"@en .
+
+ns1:SymbolicByStructure rdfs:label "SymbolicByStructure"@en .
+
+ns1:SymbolicConstruct rdfs:label "SymbolicConstruct"@en .
+
 ns1:TransformationLanguage a owl:Class ;
     rdfs:label "TransformationLanguage"@en ;
     rdfs:subClassOf ns1:ConstructionLanguage ;
@@ -161,6 +195,8 @@ ns1:TransformationLanguage a owl:Class ;
     skos:prefLabel "TransformationLanguage"@en ;
     ns1:elucidation "A construction language designed to transform some input text in a certain formal language into a modified output text that meets some specific goal."@en ;
     ns1:wikipediaReference "https://en.wikipedia.org/wiki/Transformation_language"^^xsd:anyURI .
+
+ns1:Whole rdfs:label "Whole"@en .
 
 ns1:hasJSONValue a owl:DatatypeProperty ;
     rdfs:label "hasJSONValue"@en ;
@@ -233,6 +269,12 @@ ns1:ComputerSystem a owl:Class ;
     ns1:elucidation "Electronic device capable of processing data, typically in binary form, according to instructions given to it in a variable program."@en ;
     ns1:wikipediaReference "https://en.wikipedia.org/wiki/Computer"^^xsd:anyURI .
 
+ns1:DiscreteData rdfs:label "DiscreteData"@en .
+
+ns1:Item rdfs:label "Item"@en .
+
+ns1:Language rdfs:label "Language"@en .
+
 ns1:LanguageData a owl:Class ;
     rdfs:label "LanguageData"@en ;
     rdfs:subClassOf ns1:TokenData ;
@@ -280,6 +322,10 @@ ns1:SourceCode a owl:Class ;
     ns1:note "A source code is the companion of an application, being it the entity used to generate the application list of CPU executable instructions."@en,
         "Source code (also referred to as source or code) is the version of software as it is originally written (i.e., typed into a computer) by a human in plain text (i.e., human readable alphanumeric characters)."@en .
 
+ns1:String rdfs:label "String"@en .
+
+ns1:StringData rdfs:label "StringData"@en .
+
 ns1:SystemProgram a owl:Class ;
     rdfs:label "SystemProgram"@en ;
     rdfs:subClassOf ns1:Software ;
@@ -325,6 +371,8 @@ ns1:NormalizedStringData a owl:Class ;
     rdfs:subClassOf ns1:StringData ;
     skos:prefLabel "NormalizedStringData"@en .
 
+ns1:Object rdfs:label "Object"@en .
+
 ns1:Path a owl:Class ;
     rdfs:label "Path"@en ;
     rdfs:subClassOf ns1:ResourceIdentifier,
@@ -333,6 +381,8 @@ ns1:Path a owl:Class ;
 C:\\\\Users\\\\John\\\\Desktop  (DOS-like path)"""@en ;
     skos:prefLabel "Path"@en ;
     ns1:elucidation "A path is a string of characters used to uniquely identify a location in a directory structure according to a particular convention."@en .
+
+ns1:SymbolicData rdfs:label "SymbolicData"@en .
 
 ns1:SystemResource a owl:Class ;
     rdfs:label "SystemResource"@en ;
@@ -450,11 +500,102 @@ ns1:Software a owl:Class ;
     ns1:note """Software is usually used as a generic term for programs. However, in its broadest sense it can refer to all information (i.e., both programs and data) in electronic form and can provide a distinction from hardware, which refers to computers or other electronic systems on which software can exist and be use.
 Here we explicitly include in the definition also all the data (e.g. source code, script files) that takes part to the building of the executable, are necessary to the execution of a program or that document it for the users."""@en .
 
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:JSONData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom rdf:JSON .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:NameData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:Name .
+
+[] owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger .
+
 [] a owl:Axiom ;
     rdfs:isDefinedBy "https://www.ietf.org/rfc/rfc3986.txt"^^xsd:anyURI ;
     owl:annotatedProperty ns1:elucidation ;
     owl:annotatedSource ns1:URL ;
     owl:annotatedTarget "The term \"Uniform Resource Locator\" (URL) refers to the subset of URIs that, in addition to identifying a resource, provide a means of locating the resource by describing its primary access mechanism (e.g., its network \"location\")."@en .
+
+[] a owl:Axiom ;
+    rdfs:isDefinedBy "https://www.iso.org/obp/ui/fr/#iso:std:iso-iec:2382:-1:ed-3:en"@en ;
+    owl:annotatedProperty ns1:elucidation ;
+    owl:annotatedSource ns1:Software ;
+    owl:annotatedTarget "All or part of the programs, procedures, rules, and associated documentation of an information processing system."@en .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:NCNameData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:NCName .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:NMTOKENData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:NMTOKEN .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:URI ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:anyURI .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:NormalizedStringData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:normalizedString .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:LanguageData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:language .
+
+[] a owl:Axiom ;
+    rdfs:isDefinedBy "http://www.linfo.org/program.html"^^xsd:anyURI ;
+    owl:annotatedProperty ns1:note ;
+    owl:annotatedSource ns1:Program ;
+    owl:annotatedTarget "A program is a sequence of instructions understandable by a computer's central processing unit (CPU) that indicates which operations the computer should perform on a set of data."@en .
+
+[] a owl:Axiom ;
+    rdfs:isDefinedBy "http://www.linfo.org/source_code.html"^^xsd:anyURI ;
+    owl:annotatedProperty ns1:note ;
+    owl:annotatedSource ns1:SourceCode ;
+    owl:annotatedTarget "Source code (also referred to as source or code) is the version of software as it is originally written (i.e., typed into a computer) by a human in plain text (i.e., human readable alphanumeric characters)."@en .
+
+[] a owl:Axiom ;
+    rdfs:seeAlso "http://www.linfo.org/program.html"^^xsd:anyURI ;
+    owl:annotatedProperty ns1:note ;
+    owl:annotatedSource ns1:Software ;
+    owl:annotatedTarget """Software is usually used as a generic term for programs. However, in its broadest sense it can refer to all information (i.e., both programs and data) in electronic form and can provide a distinction from hardware, which refers to computers or other electronic systems on which software can exist and be use.
+Here we explicitly include in the definition also all the data (e.g. source code, script files) that takes part to the building of the executable, are necessary to the execution of a program or that document it for the users."""@en .
+
+[] a owl:Axiom ;
+    rdfs:isDefinedBy "https://datatracker.ietf.org/doc/rfc3987/"^^xsd:anyURI ;
+    owl:annotatedProperty ns1:elucidation ;
+    owl:annotatedSource ns1:IRI ;
+    owl:annotatedTarget "An Internationalized Resource Identifier (IRI) is a compact sequence of characters that identifies an abstract or physical resource. It is similar to URI, but greatly extends the allowed character set from ASCII to the Universal Character Set (Unicode/ISO 10646).."@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:DigitalData ;
+    owl:annotatedTarget "DigitalData"@en ;
+    ns1:etymology "From Latin digitus (“finger”)."^^xsd:string .
+
+[] a owl:Axiom ;
+    rdfs:isDefinedBy "https://www.ietf.org/rfc/rfc3986.txt"^^xsd:anyURI ;
+    owl:annotatedProperty ns1:elucidation ;
+    owl:annotatedSource ns1:URI ;
+    owl:annotatedTarget "A Uniform Resource Identifier (URI) is a compact sequence of characters that identifies an abstract or physical resource."@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:Software ;
+    owl:annotatedTarget "Software"@en ;
+    ns1:etymology "From soft +‎ -ware, by contrast with hardware (“the computer itself”). Coined by Paul Niquette in 1953."@en .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:TokenData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:token .
 
 [] a owl:Axiom ;
     owl:annotatedProperty ns1:elucidation ;
@@ -465,97 +606,6 @@ Here we explicitly include in the definition also all the data (e.g. source code
 [] a owl:Axiom ;
     rdfs:isDefinedBy "https://www.ietf.org/rfc/rfc3986.txt"^^xsd:anyURI ;
     owl:annotatedProperty ns1:elucidation ;
-    owl:annotatedSource ns1:URI ;
-    owl:annotatedTarget "A Uniform Resource Identifier (URI) is a compact sequence of characters that identifies an abstract or physical resource."@en .
-
-[] a owl:Axiom ;
-    rdfs:isDefinedBy "https://www.ietf.org/rfc/rfc3986.txt"^^xsd:anyURI ;
-    owl:annotatedProperty ns1:elucidation ;
     owl:annotatedSource ns1:URN ;
     owl:annotatedTarget "The term \"Uniform Resource Name\" (URN) has been used historically to refer to both URIs under the \"urn\" scheme [RFC2141], which are required to remain globally unique and persistent even when the resource ceases to exist or becomes unavailable, and to any other URI with the properties of a name."@en .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:NameData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:Name .
-
-[] a owl:Axiom ;
-    rdfs:isDefinedBy "https://www.iso.org/obp/ui/fr/#iso:std:iso-iec:2382:-1:ed-3:en"@en ;
-    owl:annotatedProperty ns1:elucidation ;
-    owl:annotatedSource ns1:Software ;
-    owl:annotatedTarget "All or part of the programs, procedures, rules, and associated documentation of an information processing system."@en .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:URI ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:anyURI .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:Software ;
-    owl:annotatedTarget "Software"@en ;
-    ns1:etymology "From soft +‎ -ware, by contrast with hardware (“the computer itself”). Coined by Paul Niquette in 1953."@en .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:LanguageData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:language .
-
-[] a owl:Axiom ;
-    rdfs:seeAlso "http://www.linfo.org/program.html"^^xsd:anyURI ;
-    owl:annotatedProperty ns1:note ;
-    owl:annotatedSource ns1:Software ;
-    owl:annotatedTarget """Software is usually used as a generic term for programs. However, in its broadest sense it can refer to all information (i.e., both programs and data) in electronic form and can provide a distinction from hardware, which refers to computers or other electronic systems on which software can exist and be use.
-Here we explicitly include in the definition also all the data (e.g. source code, script files) that takes part to the building of the executable, are necessary to the execution of a program or that document it for the users."""@en .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:NMTOKENData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:NMTOKEN .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:NCNameData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:NCName .
-
-[] a owl:Axiom ;
-    rdfs:isDefinedBy "http://www.linfo.org/program.html"^^xsd:anyURI ;
-    owl:annotatedProperty ns1:note ;
-    owl:annotatedSource ns1:Program ;
-    owl:annotatedTarget "A program is a sequence of instructions understandable by a computer's central processing unit (CPU) that indicates which operations the computer should perform on a set of data."@en .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:TokenData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:token .
-
-[] a owl:Axiom ;
-    rdfs:isDefinedBy "http://www.linfo.org/source_code.html"^^xsd:anyURI ;
-    owl:annotatedProperty ns1:note ;
-    owl:annotatedSource ns1:SourceCode ;
-    owl:annotatedTarget "Source code (also referred to as source or code) is the version of software as it is originally written (i.e., typed into a computer) by a human in plain text (i.e., human readable alphanumeric characters)."@en .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:JSONData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom rdf:JSON .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:NormalizedStringData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:normalizedString .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:DigitalData ;
-    owl:annotatedTarget "DigitalData"@en ;
-    ns1:etymology "From Latin digitus (“finger”)."^^xsd:string .
-
-[] owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger .
-
-[] a owl:Axiom ;
-    rdfs:isDefinedBy "https://datatracker.ietf.org/doc/rfc3987/"^^xsd:anyURI ;
-    owl:annotatedProperty ns1:elucidation ;
-    owl:annotatedSource ns1:IRI ;
-    owl:annotatedTarget "An Internationalized Resource Identifier (IRI) is a compact sequence of characters that identifies an abstract or physical resource. It is similar to URI, but greatly extends the allowed character set from ASCII to the Universal Character Set (Unicode/ISO 10646).."@en .
 

@@ -305,7 +305,6 @@ ns1:Matrix a owl:Class ;
     ns1:elucidation "2-dimensional array who's spatial direct parts are vectors."@en .
 
 ns1:Vector a owl:Class ;
-    rdfs:label "Vector"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty ns1:hasSpatialTile ;
             owl:someValuesFrom ns1:Number ],
@@ -323,7 +322,6 @@ ns1:AlgebraicExpression a owl:Class ;
     skos:prefLabel "AlgebraicExpression"@en .
 
 ns1:Array a owl:Class ;
-    rdfs:label "Array"@en ;
     rdfs:comment """Array subclasses with a specific shape can be constructed with cardinality restrictions.
 
 See Shape4x3Matrix as an example."""@en,
@@ -396,14 +394,6 @@ ns1:Mathematical a owl:Class ;
     ns1:elucidation "The class of general mathematical symbolic objects respecting mathematical syntactic rules."@en ;
     ns1:note "A mathematical object in this branch is not representing a concept but an actual graphical object built using mathematcal symbols arranged in some way, according to math conventions."@en .
 
-[] owl:qualifiedCardinality "4"^^xsd:nonNegativeInteger .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:Variable ;
-    owl:annotatedTarget "Variable"@en ;
-    ns1:etymology "Fom Latin variabilis (\"changeable\")."@en .
-
 [] a owl:Axiom ;
     owl:annotatedProperty ns1:elucidation ;
     owl:annotatedSource ns1:Variable ;
@@ -412,5 +402,13 @@ ns1:Mathematical a owl:Class ;
 
 [] owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger .
 
+[] owl:qualifiedCardinality "4"^^xsd:nonNegativeInteger .
+
 [] owl:qualifiedCardinality "3"^^xsd:nonNegativeInteger .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:Variable ;
+    owl:annotatedTarget "Variable"@en ;
+    ns1:etymology "Fom Latin variabilis (\"changeable\")."@en .
 

@@ -368,11 +368,11 @@ ns1:ChemicalSubstance a owl:Class ;
 ns1:SingleComponentComposition a owl:Class ;
     rdfs:label "SingleComponentComposition"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:hasSpeciesPart ;
-            owl:someValuesFrom ns1:ChemicalSpecies ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:hasQuantityPart ;
             owl:someValuesFrom ns1:ChemicalCompositionQuantity ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:hasSpeciesPart ;
+            owl:someValuesFrom ns1:ChemicalSpecies ],
         ns1:ChemicalComposition ;
     skos:prefLabel "SingleComponentComposition"@en ;
     ns1:elucidation "A language construct that represents the fraction or amount of a single constituent of a substance."@en .

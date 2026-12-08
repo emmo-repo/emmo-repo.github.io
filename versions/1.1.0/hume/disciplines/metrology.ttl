@@ -620,20 +620,20 @@ ns1:Measurement a owl:Class ;
     rdfs:comment "A measurement always implies a causal interaction between the object and the observer."@en,
         "A measurement is the process of experimentally obtaining one or more measurement results that can reasonably be attributed to a quantity."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty ns1:hasInterpreter ;
+            owl:someValuesFrom ns1:MeasuringSystem ],
+        [ a owl:Restriction ;
             owl:onProperty ns1:hasOutput ;
             owl:someValuesFrom ns1:MeasurementResult ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:hasMeasuredObject ;
+            owl:someValuesFrom ns1:Referent ],
         [ a owl:Restriction ;
             owl:onProperty ns1:hasDeterminedProperty ;
             owl:someValuesFrom ns1:Quantity ],
         [ a owl:Restriction ;
-            owl:onProperty ns1:hasInterpreter ;
-            owl:someValuesFrom ns1:MeasuringSystem ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:hasDeterminedValue ;
             owl:someValuesFrom ns1:QuantityValue ],
-        [ a owl:Restriction ;
-            owl:onProperty ns1:hasMeasuredObject ;
-            owl:someValuesFrom ns1:Referent ],
         ns1:Observation,
         ns1:Procedure ;
     skos:altLabel "MeasurementProcedure"@en ;
@@ -759,12 +759,12 @@ Number of apples"""@en ;
 
 ns1:PrefixedUnit a owl:Class ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onClass ns1:UnitSymbol ;
-            owl:onProperty ns1:hasUnitSymbol ;
-            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
-        [ a owl:Restriction ;
             owl:onClass ns1:MetricPrefix ;
             owl:onProperty ns1:hasMetricPrefix ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onClass ns1:UnitSymbol ;
+            owl:onProperty ns1:hasUnitSymbol ;
             owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
         ns1:MeasurementUnitByPrefix ;
     skos:prefLabel "PrefixedUnit"@en ;
@@ -886,12 +886,12 @@ So, for the EMMO the symbol "kg" is not a physical quantity but simply a 'Symbol
 
 While the string "1 kg" is a 'QuantityValue'."""@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onClass ns1:Numerical ;
-            owl:onProperty ns1:hasNumericalPart ;
-            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
-        [ a owl:Restriction ;
             owl:onClass ns1:MetrologicalReference ;
             owl:onProperty ns1:hasReferencePart ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onClass ns1:Numerical ;
+            owl:onProperty ns1:hasNumericalPart ;
             owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
         ns1:Metrological ;
     skos:example """6.8 m
@@ -926,6 +926,12 @@ https://www.bipm.org/utils/common/pdf/si-brochure/SI-Brochure-9-EN.pdf"""@en,
         "Quantitative value are expressed as a multiple of the 'MeasurementUnit'."@en .
 
 [] a owl:Axiom ;
+    rdfs:isDefinedBy "https://www.iso.org/standard/45324.html"^^xsd:anyURI ;
+    owl:annotatedProperty rdfs:comment ;
+    owl:annotatedSource ns1:Measurement ;
+    owl:annotatedTarget "A measurement is the process of experimentally obtaining one or more measurement results that can reasonably be attributed to a quantity."@en .
+
+[] a owl:Axiom ;
     rdfs:isDefinedBy "https://www.bipm.org/documents/20126/2071204/JCGM_200_2012.pdf"^^xsd:string ;
     owl:annotatedProperty ns1:note ;
     owl:annotatedSource ns1:Metrological ;
@@ -936,10 +942,4 @@ https://www.bipm.org/utils/common/pdf/si-brochure/SI-Brochure-9-EN.pdf"""@en,
     owl:annotatedSource ns1:Quantity ;
     owl:annotatedTarget "measurand"@en ;
     ns1:note "VIM defines measurand as a quantity intended to be measured. This is redundant in EMMO and correspond to Quantity."@en .
-
-[] a owl:Axiom ;
-    rdfs:isDefinedBy "https://www.iso.org/standard/45324.html"^^xsd:anyURI ;
-    owl:annotatedProperty rdfs:comment ;
-    owl:annotatedSource ns1:Measurement ;
-    owl:annotatedTarget "A measurement is the process of experimentally obtaining one or more measurement results that can reasonably be attributed to a quantity."@en .
 

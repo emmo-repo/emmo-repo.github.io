@@ -425,7 +425,6 @@ ns1:universe a owl:NamedIndividual,
     ns1:definition "u ≡ σx⟨P(x, x)⟩"^^xsd:string .
 
 ns1:CausalCluster a owl:Class ;
-    rdfs:label "CausalCluster"@en ;
     rdfs:subClassOf ns1:Fusion ;
     skos:prefLabel "CausalCluster"@en ;
     ns1:OWLRL2DLAxioms "EquivalentTo: Collection or CausalSystem"^^xsd:string ;
@@ -576,7 +575,7 @@ Antisymmetry: (Pxy ∧ Pyx) → x=y."""@en ;
 
 ns1:CausalPath a owl:Class ;
     rdfs:label "CausalPath"@en ;
-    rdfs:subClassOf _:N54b973a8d4c0430fbfec8ea02e8a3b19,
+    rdfs:subClassOf _:N5ac6344dc5fa47b298001d088ff5cfdb,
         ns1:CausalParticle,
         ns1:CausalStructure ;
     skos:altLabel "CausalChain"@en,
@@ -619,7 +618,7 @@ ns1:isProperPartOf a owl:AsymmetricProperty,
 
 ns1:Collection a owl:Class ;
     rdfs:label "Collection"@en ;
-    rdfs:subClassOf _:N66d8a430993e47d1b0d2dc972f7483cc,
+    rdfs:subClassOf _:N182ae81ec1cd48008ebaa26c56f05baf,
         ns1:CausalCluster ;
     owl:disjointWith ns1:Item ;
     skos:example "The collection of users of a particular software, the collection of atoms that have been part of that just dissociated molecule."@en ;
@@ -676,7 +675,6 @@ Following graph theory concepts, the quantums of an item are all connected toget
     ns1:note "The concept of self-connectivity is applied using a 4D approach. Given that, the entity made of an electron and a proton that travel, interact, and then depart from each other is an item, since we don't focus only on the beginning or the end stage but to the overall 4D entity, being the interaction the connectivity bridge between the two particles."^^xsd:string .
 
 ns1:CausalSystem a owl:Class ;
-    rdfs:label "CausalSystem"@en ;
     rdfs:subClassOf ns1:CausalCluster,
         ns1:CausalStructure ;
     skos:example "A electron binded by a nucleus."@en ;
@@ -688,8 +686,8 @@ A causal system is always a spatial-like structure, and is represented as a mult
 <urn:swrl:var#z> a swrl:Variable .
 
 ns1:EMMO a owl:Class ;
-    rdfs:subClassOf _:Nb0e135435ed34861b1660b403085671c,
-        _:Nd8fce86a1fa244de840322f8fb748ff0 ;
+    rdfs:subClassOf _:N494579ad21e34a60ab628d53b962a05f,
+        _:N83079ea8402747f9b41d9e7540ef3cea ;
     skos:prefLabel "EMMO"@en ;
     ns1:OWLRL2DLAxioms "DisjointUnion: CausalPath, Collection, Quantum, CausalSystem"^^xsd:string ;
     ns1:conceptualisation """The EMMO conceptualises the world using the primitive concepts of causality and parthood. Parthood is about the composition of world entities starting from other more fundamental entities. Causality is about the interactions between world entities.
@@ -754,30 +752,37 @@ ns1:hasProperPart a owl:AsymmetricProperty,
 
 <urn:swrl:var#x> a swrl:Variable .
 
+[] a owl:Axiom ;
+    rdfs:seeAlso ns1:isPartOf ;
+    owl:annotatedProperty ns1:definition ;
+    owl:annotatedSource ns1:overlaps ;
+    owl:annotatedTarget "Oxy ≡ ∃z(Pzx ∧ Pzy)"^^xsd:string .
+
 [] a swrl:Imp ;
-    rdfs:comment "Implementation of equality based on mereology."^^rdfs:Literal ;
     swrl:body [ a swrl:AtomList ;
+            rdf:first [ a swrl:ClassAtom ;
+                    swrl:argument1 <urn:swrl:var#x> ;
+                    swrl:classPredicate ns1:EMMO ] ;
+            rdf:rest () ] ;
+    swrl:head [ a swrl:AtomList ;
             rdf:first [ a swrl:IndividualPropertyAtom ;
                     swrl:argument1 <urn:swrl:var#x> ;
-                    swrl:argument2 <urn:swrl:var#y> ;
-                    swrl:propertyPredicate ns1:hasPart ] ;
-            rdf:rest [ a swrl:AtomList ;
-                    rdf:first [ a swrl:IndividualPropertyAtom ;
-                            swrl:argument1 <urn:swrl:var#y> ;
-                            swrl:argument2 <urn:swrl:var#x> ;
-                            swrl:propertyPredicate ns1:hasPart ] ;
-                    rdf:rest () ] ] ;
-    swrl:head [ a swrl:AtomList ;
-            rdf:first [ a swrl:SameIndividualAtom ;
-                    swrl:argument1 <urn:swrl:var#x> ;
-                    swrl:argument2 <urn:swrl:var#y> ] ;
-            rdf:rest () ] .
+                    swrl:argument2 <urn:swrl:var#x> ;
+                    swrl:propertyPredicate ns1:overlaps ] ;
+            rdf:rest () ] ;
+    ns1:note "Enforcing reflexivity of overlapping."@en .
+
+[] a owl:Axiom ;
+    rdfs:seeAlso ns1:hasRedundantPart ;
+    owl:annotatedProperty ns1:note ;
+    owl:annotatedSource ns1:hasDistinctPart ;
+    owl:annotatedTarget "A part is always distinct xor redundant."@en .
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:altLabel ;
-    owl:annotatedSource ns1:foreruns ;
-    owl:annotatedTarget "hasSuccessor"@en ;
-    ns1:etymology "From Latin succedĕre (\"coming after\")."@en .
+    owl:annotatedSource ns1:CausalPath ;
+    owl:annotatedTarget "Elementary"@en ;
+    ns1:etymology "From Latin elementārius (“elementary”), from elementum (“one of the four elements of antiquity; fundamentals”)."@en .
 
 [] a owl:Axiom ;
     owl:annotatedProperty rdf:type ;
@@ -787,94 +792,39 @@ ns1:hasProperPart a owl:AsymmetricProperty,
 This axiom may be seen as Ockam's razor applied to causality."""@en .
 
 [] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:CausalCluster ;
-    owl:annotatedTarget "CausalCluster"@en ;
-    ns1:etymology "From Proto-Germanic *klas-, *klus- (“to clump, lump together”)."@en .
-
-[] a owl:Axiom ;
+    rdfs:seeAlso ns1:hasProperPart ;
     owl:annotatedProperty ns1:definition ;
-    owl:annotatedSource ns1:universe ;
-    owl:annotatedTarget "u ≡ σx⟨P(x, x)⟩"^^xsd:string ;
-    ns1:note "This definition reads: \"The universe is the sum of all entities that are part of themselves\". Since parthood (P) is reflexive by axiom, then the universe is the sum of all mereological entities."@en .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:mereological ;
-    owl:annotatedTarget "mereological"@en ;
-    ns1:etymology """Coined by Stanisław Leśniewski in 1927, from Ancient Greek μέρος (méros, “part”) +‎ -logy (“study, discussion, science”).
-https://en.wiktionary.org/wiki/mereology"""@en .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( ns1:CausalPath ns1:Collection ns1:Quantum ns1:CausalSystem ) .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:Quantum ;
-    owl:annotatedTarget "Quantum"@en ;
-    ns1:etymology "From Latin quantum (plural quanta) \"as much as, so much as\"."@en .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:CausalSystem ;
-    owl:annotatedTarget "CausalSystem"@en ;
-    ns1:etymology "From Latin causa (“reason, sake, cause”), and Ancient Greek σύστημα (sústēma, “musical scale; organized body; whole made of several parts or members”), from σῠν- (sun-, prefix meaning ‘with, together’) + ἵστημι (hístēmi, “to stand”)."@en .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:CausalParticle ;
-    owl:annotatedTarget "CausalParticle"@en ;
-    ns1:etymology "From Latin particula (“small part, particle”), diminutive of pars (“part, piece”)."@en .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty rdfs:subClassOf ;
-    owl:annotatedSource ns1:EMMO ;
-    owl:annotatedTarget _:Nd8fce86a1fa244de840322f8fb748ff0 ;
-    ns1:note "All EMMO individuals are part of the most comprehensive entity which is the universe."@en .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:isCauseOf ;
-    owl:annotatedTarget "isCauseOf"@en ;
-    ns1:etymology "From Latin causa (“reason, sake, cause”)."@en .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:altLabel ;
-    owl:annotatedSource ns1:Item ;
-    owl:annotatedTarget "CausalObject"@en ;
-    ns1:etymology "From Latin causa (“reason, sake, cause”), and Medieval Latin obiectum (“object”, literally “thrown against”)."@en .
-
-[] a owl:Axiom ;
-    rdfs:seeAlso ns1:hasDistinctPart ;
-    owl:annotatedProperty ns1:note ;
     owl:annotatedSource ns1:hasRedundantPart ;
-    owl:annotatedTarget "A part is always distinct xor redundant."@en .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:Fusion ;
-    owl:annotatedTarget "Fusion"@en ;
-    ns1:etymology "From Latin fusio, from fundere ‘pour, melt’."@en .
+    owl:annotatedTarget "RP(x, y) ≡ PP(x, y) ∧ ∃φ(φ(x) ∧ φ(y))"^^xsd:string ;
+    ns1:note "We usa a predicate template notation as RP<φ>(x,y) to specify subclasses of RP(x,y) for the class φ, meaning that RP<φ>(x, y) ≡ PP(x, y) ∧ φ(x) ∧ φ(y)"@en,
+        "φ is a class of the theory that in the EMMO OWL is supposed to be subclass of CausalStructure."@en .
 
 [] a swrl:Imp ;
     swrl:body [ a swrl:AtomList ;
-            rdf:first [ a swrl:IndividualPropertyAtom ;
+            rdf:first [ a swrl:ClassAtom ;
                     swrl:argument1 <urn:swrl:var#x> ;
-                    swrl:argument2 <urn:swrl:var#y> ;
-                    swrl:propertyPredicate ns1:hasProperPart ] ;
-            rdf:rest [ a swrl:AtomList ;
-                    rdf:first [ a swrl:IndividualPropertyAtom ;
-                            swrl:argument1 <urn:swrl:var#y> ;
-                            swrl:argument2 <urn:swrl:var#z> ;
-                            swrl:propertyPredicate ns1:hasProperPart ] ;
-                    rdf:rest () ] ] ;
+                    swrl:classPredicate ns1:EMMO ] ;
+            rdf:rest () ] ;
     swrl:head [ a swrl:AtomList ;
             rdf:first [ a swrl:IndividualPropertyAtom ;
                     swrl:argument1 <urn:swrl:var#x> ;
-                    swrl:argument2 <urn:swrl:var#z> ;
-                    swrl:propertyPredicate ns1:hasProperPart ] ;
+                    swrl:argument2 <urn:swrl:var#x> ;
+                    swrl:propertyPredicate ns1:hasPart ] ;
             rdf:rest () ] ;
-    ns1:note "Transitivity for proper parthood."@en .
+    ns1:note "Enforcing parthood reflexivity."@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:EMMO ;
+    owl:annotatedTarget "EMMO"@en ;
+    ns1:etymology "EMMO is the acronym of Elementary Multiperspective Material Ontology."@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty ns1:definition ;
+    owl:annotatedSource ns1:hasDistinctPart ;
+    owl:annotatedTarget "DP(x, y) ≡ PP(x, y) ∧ ∃φ[φ(x) ↔ ¬φ(y)]"^^xsd:string ;
+    ns1:note "We usa a predicate template notation as DP<φ>(x,y) to specify subclasses of DP(x,y) for the class φ, meaning that DP<φ>(x, y) ≡ PP(x, y) ∧ (φ(x) ↔ ¬φ(y))"@en,
+        "φ is a class of the theory"@en .
 
 [] a swrl:Imp ;
     swrl:body [ a swrl:AtomList ;
@@ -897,32 +847,31 @@ https://en.wiktionary.org/wiki/mereology"""@en .
     ns1:note "Transitivity for parthood."@en .
 
 [] a owl:Axiom ;
+    owl:annotatedProperty skos:altLabel ;
+    owl:annotatedSource ns1:Item ;
+    owl:annotatedTarget "CausalObject"@en ;
+    ns1:etymology "From Latin causa (“reason, sake, cause”), and Medieval Latin obiectum (“object”, literally “thrown against”)."@en .
+
+[] a owl:Axiom ;
+    rdfs:seeAlso ns1:Quantum,
+        "doi:10.3233/FAIA231120"^^xsd:string ;
     owl:annotatedProperty ns1:conceptualisation ;
-    owl:annotatedSource ns1:EMMO ;
-    owl:annotatedTarget """The EMMO conceptualises the world using the primitive concepts of causality and parthood. Parthood is about the composition of world entities starting from other more fundamental entities. Causality is about the interactions between world entities.
-The quantum is the smallest indivisible part of any world entity. Quantum individuals are the fundamental causal constituents of the universe, since it is implied that causality originates from quantum-to-quantum interactions. Quantums are no-dimensional, and their aggregation makes spacetime emerge from their causal structure. We can think of a quantum as an elementary particle after and interaction and before another interaction.
-Causality between macro entities (i.e. entities made of more than one quantum) is explained as the sum of the causality relations between their quantum constituents. Fundamental interactions (quantum fields) are represented as symmetric causality relation between macro entities, while classical interactions are mediated by chain of quantums (i.e. elementary particles).
-The fundamental distinction between world entities is causality self-connectedness: a world entity can be self-connected xor not self-connected depending on the causality network of its fundamental components.
-Void regions do not exist in the EMMO. In other words there is no spacetime without entities and spacetime emerges as relational property not as a self-standing entity). Entities are not placed in space or time: space and time are measured quantities, always relative between entities and are measured. In other words, space and time relations originates from causality interactions."""@en ;
-    ns1:note "While EMMO mereocausality conceptualisation can be used on any possibile domain, so that a quantum can be a Lego brick or an furniture component, it can be better understood when a quantum is elucidated as an elementary particle after and interaction and before another interaction. (e.g. quark, photon)."@en .
+    owl:annotatedSource ns1:causal ;
+    owl:annotatedTarget """Causality is the fundamental concept describing how entities affect each other, and conceptually precedes time and space relations. In the EMMO causality is the foundation for space and time relations.
+Embracing a strong reductionistic view, causality originates at quantum entities level, meaning that causal relations between macroscopic entities is simply the sum of quantum level causality relations."""@en .
 
 [] a owl:Axiom ;
-    rdfs:seeAlso ns1:isProperPartOf ;
+    rdfs:seeAlso ns1:overlaps ;
     owl:annotatedProperty ns1:definition ;
-    owl:annotatedSource ns1:Quantum ;
-    owl:annotatedTarget "Q(x) ≡ ¬∃y(PP(y,x))"@en .
-
-[] a owl:Axiom ;
-    rdfs:seeAlso ns1:hasRedundantPart ;
-    owl:annotatedProperty ns1:note ;
-    owl:annotatedSource ns1:hasDistinctPart ;
-    owl:annotatedTarget "A part is always distinct xor redundant."@en .
+    owl:annotatedSource ns1:notOverlaps ;
+    owl:annotatedTarget "Dxy ≡ ¬Oxy."^^xsd:string .
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:EMMO ;
-    owl:annotatedTarget "EMMO"@en ;
-    ns1:etymology "EMMO is the acronym of Elementary Multiperspective Material Ontology."@en .
+    owl:annotatedSource ns1:mereological ;
+    owl:annotatedTarget "mereological"@en ;
+    ns1:etymology """Coined by Stanisław Leśniewski in 1927, from Ancient Greek μέρος (méros, “part”) +‎ -logy (“study, discussion, science”).
+https://en.wiktionary.org/wiki/mereology"""@en .
 
 [] a swrl:Imp ;
     rdfs:comment "Implementing Transitivity."@en ;
@@ -945,50 +894,28 @@ Void regions do not exist in the EMMO. In other words there is no spacetime with
             rdf:rest () ] .
 
 [] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:CausalParticle ;
+    owl:annotatedTarget "CausalParticle"@en ;
+    ns1:etymology "From Latin particula (“small part, particle”), diminutive of pars (“part, piece”)."@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:CausalCluster ;
+    owl:annotatedTarget "CausalCluster"@en ;
+    ns1:etymology "From Proto-Germanic *klas-, *klus- (“to clump, lump together”)."@en .
+
+[] a owl:Axiom ;
     owl:annotatedProperty rdfs:subClassOf ;
-    owl:annotatedSource ns1:EMMO ;
-    owl:annotatedTarget _:Nb0e135435ed34861b1660b403085671c ;
-    ns1:note "Every entity is made of quantum parts. This axiomatisation is the expression of the radical reductionistic approach of the EMMO."@en .
-
-[] a owl:Axiom ;
-    rdfs:seeAlso ns1:overlaps ;
-    owl:annotatedProperty ns1:definition ;
-    owl:annotatedSource ns1:notOverlaps ;
-    owl:annotatedTarget "Dxy ≡ ¬Oxy."^^xsd:string .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:altLabel ;
     owl:annotatedSource ns1:CausalPath ;
-    owl:annotatedTarget "Elementary"@en ;
-    ns1:etymology "From Latin elementārius (“elementary”), from elementum (“one of the four elements of antiquity; fundamentals”)."@en .
+    owl:annotatedTarget _:N5ac6344dc5fa47b298001d088ff5cfdb ;
+    ns1:elucidation "This axiom underlines the monodimensional nature of a causal chain, as a sequence of quanta."@en .
 
 [] a owl:Axiom ;
-    rdfs:seeAlso ns1:Quantum,
-        "doi:10.3233/FAIA231120"^^xsd:string ;
-    owl:annotatedProperty ns1:conceptualisation ;
-    owl:annotatedSource ns1:causal ;
-    owl:annotatedTarget """Causality is the fundamental concept describing how entities affect each other, and conceptually precedes time and space relations. In the EMMO causality is the foundation for space and time relations.
-Embracing a strong reductionistic view, causality originates at quantum entities level, meaning that causal relations between macroscopic entities is simply the sum of quantum level causality relations."""@en .
-
-[] a owl:Axiom ;
-    rdfs:seeAlso ns1:isPartOf ;
-    owl:annotatedProperty ns1:definition ;
-    owl:annotatedSource ns1:overlaps ;
-    owl:annotatedTarget "Oxy ≡ ∃z(Pzx ∧ Pzy)"^^xsd:string .
-
-[] a swrl:Imp ;
-    swrl:body [ a swrl:AtomList ;
-            rdf:first [ a swrl:IndividualPropertyAtom ;
-                    swrl:argument1 <urn:swrl:var#x> ;
-                    swrl:argument2 <urn:swrl:var#y> ;
-                    swrl:propertyPredicate ns1:equalsTo ] ;
-            rdf:rest () ] ;
-    swrl:head [ a swrl:AtomList ;
-            rdf:first [ a swrl:SameIndividualAtom ;
-                    swrl:argument1 <urn:swrl:var#x> ;
-                    swrl:argument2 <urn:swrl:var#y> ] ;
-            rdf:rest () ] ;
-    ns1:note "The equalsTo object property is equivalent to the OWL  SameAs"@en .
+    rdfs:seeAlso ns1:hasDistinctPart ;
+    owl:annotatedProperty ns1:note ;
+    owl:annotatedSource ns1:hasRedundantPart ;
+    owl:annotatedTarget "A part is always distinct xor redundant."@en .
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
@@ -1013,15 +940,74 @@ Embracing a strong reductionistic view, causality originates at quantum entities
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:Fusion ;
+    owl:annotatedTarget "Fusion"@en ;
+    ns1:etymology "From Latin fusio, from fundere ‘pour, melt’."@en .
+
+[] a owl:Axiom ;
+    rdfs:seeAlso ns1:isProperPartOf ;
+    owl:annotatedProperty ns1:definition ;
+    owl:annotatedSource ns1:Quantum ;
+    owl:annotatedTarget "Q(x) ≡ ¬∃y(PP(y,x))"@en .
+
+[] a swrl:Imp ;
+    rdfs:comment "Implementation of equality based on mereology."^^rdfs:Literal ;
+    swrl:body [ a swrl:AtomList ;
+            rdf:first [ a swrl:IndividualPropertyAtom ;
+                    swrl:argument1 <urn:swrl:var#x> ;
+                    swrl:argument2 <urn:swrl:var#y> ;
+                    swrl:propertyPredicate ns1:hasPart ] ;
+            rdf:rest [ a swrl:AtomList ;
+                    rdf:first [ a swrl:IndividualPropertyAtom ;
+                            swrl:argument1 <urn:swrl:var#y> ;
+                            swrl:argument2 <urn:swrl:var#x> ;
+                            swrl:propertyPredicate ns1:hasPart ] ;
+                    rdf:rest () ] ] ;
+    swrl:head [ a swrl:AtomList ;
+            rdf:first [ a swrl:SameIndividualAtom ;
+                    swrl:argument1 <urn:swrl:var#x> ;
+                    swrl:argument2 <urn:swrl:var#y> ] ;
+            rdf:rest () ] .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
     owl:annotatedSource ns1:CausalPath ;
     owl:annotatedTarget "CausalPath"@en ;
     ns1:etymology "From Ancient Greek πάτος (pátos, “path”)."@en .
 
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:Collection ;
-    owl:annotatedTarget "Collection"@en ;
-    ns1:etymology "From Latin collectio, from colligere ‘gather together’."@en .
+[] a swrl:Imp ;
+    swrl:body [ a swrl:AtomList ;
+            rdf:first [ a swrl:ClassAtom ;
+                    swrl:argument1 <urn:swrl:var#x> ;
+                    swrl:classPredicate ns1:EMMO ] ;
+            rdf:rest () ] ;
+    swrl:head [ a swrl:AtomList ;
+            rdf:first [ a swrl:IndividualPropertyAtom ;
+                    swrl:argument1 <urn:swrl:var#x> ;
+                    swrl:argument2 <urn:swrl:var#x> ;
+                    swrl:propertyPredicate ns1:isNotCauseOf ] ;
+            rdf:rest () ] ;
+    ns1:note "Enforcing the fact that an entity cannot cause itself."@en .
+
+[] a swrl:Imp ;
+    swrl:body [ a swrl:AtomList ;
+            rdf:first [ a swrl:IndividualPropertyAtom ;
+                    swrl:argument1 <urn:swrl:var#x> ;
+                    swrl:argument2 <urn:swrl:var#y> ;
+                    swrl:propertyPredicate ns1:hasProperPart ] ;
+            rdf:rest [ a swrl:AtomList ;
+                    rdf:first [ a swrl:IndividualPropertyAtom ;
+                            swrl:argument1 <urn:swrl:var#y> ;
+                            swrl:argument2 <urn:swrl:var#z> ;
+                            swrl:propertyPredicate ns1:hasProperPart ] ;
+                    rdf:rest () ] ] ;
+    swrl:head [ a swrl:AtomList ;
+            rdf:first [ a swrl:IndividualPropertyAtom ;
+                    swrl:argument1 <urn:swrl:var#x> ;
+                    swrl:argument2 <urn:swrl:var#z> ;
+                    swrl:propertyPredicate ns1:hasProperPart ] ;
+            rdf:rest () ] ;
+    ns1:note "Transitivity for proper parthood."@en .
 
 [] a swrl:Imp ;
     rdfs:comment "Implementing transitivity."@en ;
@@ -1043,40 +1029,6 @@ Embracing a strong reductionistic view, causality originates at quantum entities
                     swrl:propertyPredicate ns1:indirectlyCauses ] ;
             rdf:rest () ] .
 
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:CausalStructure ;
-    owl:annotatedTarget "CausalStructure"@en ;
-    ns1:etymology "From Latin causa (“reason, sake, cause”), and from Latin struere (“arrange, assemble, build”)."@en .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty rdfs:subClassOf ;
-    owl:annotatedSource ns1:Collection ;
-    owl:annotatedTarget _:N66d8a430993e47d1b0d2dc972f7483cc ;
-    ns1:note "Every collection has at least two item members, since a collection of one item is a self-connected entity (and then an item)."@en .
-
-[] a owl:Axiom ;
-    rdfs:seeAlso "doi:10.3233/FAIA231120"^^xsd:string ;
-    owl:annotatedProperty ns1:note ;
-    owl:annotatedSource ns1:isCauseOf ;
-    owl:annotatedTarget """The OWL 2 DL version of the EMMO introduces this object property as primitive causal relation. It refers to the macro causality relation mC(x,y), defined in the EMMO FOL version.
-While the EMMO FOL introduces the quantum causality relation C(x,y) as primitive, the OWL 2 DL version of the EMMO substantially simplifies the theory, neglecting these lower level relations that are well above DL expressivity.
-For this reason the EMMO OWL 2 DL will only deal with macro causality relations, sacrificing the full FOL theory expressivity for the sake of simplicity."""@en .
-
-[] a swrl:Imp ;
-    swrl:body [ a swrl:AtomList ;
-            rdf:first [ a swrl:ClassAtom ;
-                    swrl:argument1 <urn:swrl:var#x> ;
-                    swrl:classPredicate ns1:EMMO ] ;
-            rdf:rest () ] ;
-    swrl:head [ a swrl:AtomList ;
-            rdf:first [ a swrl:IndividualPropertyAtom ;
-                    swrl:argument1 <urn:swrl:var#x> ;
-                    swrl:argument2 <urn:swrl:var#x> ;
-                    swrl:propertyPredicate ns1:isNotCauseOf ] ;
-            rdf:rest () ] ;
-    ns1:note "Enforcing the fact that an entity cannot cause itself."@en .
-
 [] a swrl:Imp ;
     rdfs:comment "Implementig transitivity."@en ;
     swrl:body [ a swrl:AtomList ;
@@ -1097,47 +1049,85 @@ For this reason the EMMO OWL 2 DL will only deal with macro causality relations,
                     swrl:propertyPredicate ns1:foreruns ] ;
             rdf:rest () ] .
 
-[] a swrl:Imp ;
-    swrl:body [ a swrl:AtomList ;
-            rdf:first [ a swrl:ClassAtom ;
-                    swrl:argument1 <urn:swrl:var#x> ;
-                    swrl:classPredicate ns1:EMMO ] ;
-            rdf:rest () ] ;
-    swrl:head [ a swrl:AtomList ;
-            rdf:first [ a swrl:IndividualPropertyAtom ;
-                    swrl:argument1 <urn:swrl:var#x> ;
-                    swrl:argument2 <urn:swrl:var#x> ;
-                    swrl:propertyPredicate ns1:overlaps ] ;
-            rdf:rest () ] ;
-    ns1:note "Enforcing reflexivity of overlapping."@en .
+[] a owl:Axiom ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource ns1:EMMO ;
+    owl:annotatedTarget _:N83079ea8402747f9b41d9e7540ef3cea ;
+    ns1:note "All EMMO individuals are part of the most comprehensive entity which is the universe."@en .
 
 [] a owl:Axiom ;
-    rdfs:seeAlso ns1:hasProperPart ;
-    owl:annotatedProperty ns1:definition ;
-    owl:annotatedSource ns1:hasRedundantPart ;
-    owl:annotatedTarget "RP(x, y) ≡ PP(x, y) ∧ ∃φ(φ(x) ∧ φ(y))"^^xsd:string ;
-    ns1:note "We usa a predicate template notation as RP<φ>(x,y) to specify subclasses of RP(x,y) for the class φ, meaning that RP<φ>(x, y) ≡ PP(x, y) ∧ φ(x) ∧ φ(y)"@en,
-        "φ is a class of the theory that in the EMMO OWL is supposed to be subclass of CausalStructure."@en .
+    owl:annotatedProperty ns1:conceptualisation ;
+    owl:annotatedSource ns1:EMMO ;
+    owl:annotatedTarget """The EMMO conceptualises the world using the primitive concepts of causality and parthood. Parthood is about the composition of world entities starting from other more fundamental entities. Causality is about the interactions between world entities.
+The quantum is the smallest indivisible part of any world entity. Quantum individuals are the fundamental causal constituents of the universe, since it is implied that causality originates from quantum-to-quantum interactions. Quantums are no-dimensional, and their aggregation makes spacetime emerge from their causal structure. We can think of a quantum as an elementary particle after and interaction and before another interaction.
+Causality between macro entities (i.e. entities made of more than one quantum) is explained as the sum of the causality relations between their quantum constituents. Fundamental interactions (quantum fields) are represented as symmetric causality relation between macro entities, while classical interactions are mediated by chain of quantums (i.e. elementary particles).
+The fundamental distinction between world entities is causality self-connectedness: a world entity can be self-connected xor not self-connected depending on the causality network of its fundamental components.
+Void regions do not exist in the EMMO. In other words there is no spacetime without entities and spacetime emerges as relational property not as a self-standing entity). Entities are not placed in space or time: space and time are measured quantities, always relative between entities and are measured. In other words, space and time relations originates from causality interactions."""@en ;
+    ns1:note "While EMMO mereocausality conceptualisation can be used on any possibile domain, so that a quantum can be a Lego brick or an furniture component, it can be better understood when a quantum is elucidated as an elementary particle after and interaction and before another interaction. (e.g. quark, photon)."@en .
 
 [] a owl:Axiom ;
     owl:annotatedProperty rdfs:subClassOf ;
-    owl:annotatedSource ns1:CausalPath ;
-    owl:annotatedTarget _:N54b973a8d4c0430fbfec8ea02e8a3b19 ;
-    ns1:elucidation "This axiom underlines the monodimensional nature of a causal chain, as a sequence of quanta."@en .
+    owl:annotatedSource ns1:Collection ;
+    owl:annotatedTarget _:N182ae81ec1cd48008ebaa26c56f05baf ;
+    ns1:note "Every collection has at least two item members, since a collection of one item is a self-connected entity (and then an item)."@en .
 
 [] a swrl:Imp ;
     swrl:body [ a swrl:AtomList ;
-            rdf:first [ a swrl:ClassAtom ;
-                    swrl:argument1 <urn:swrl:var#x> ;
-                    swrl:classPredicate ns1:EMMO ] ;
-            rdf:rest () ] ;
-    swrl:head [ a swrl:AtomList ;
             rdf:first [ a swrl:IndividualPropertyAtom ;
                     swrl:argument1 <urn:swrl:var#x> ;
-                    swrl:argument2 <urn:swrl:var#x> ;
-                    swrl:propertyPredicate ns1:hasPart ] ;
+                    swrl:argument2 <urn:swrl:var#y> ;
+                    swrl:propertyPredicate ns1:equalsTo ] ;
             rdf:rest () ] ;
-    ns1:note "Enforcing parthood reflexivity."@en .
+    swrl:head [ a swrl:AtomList ;
+            rdf:first [ a swrl:SameIndividualAtom ;
+                    swrl:argument1 <urn:swrl:var#x> ;
+                    swrl:argument2 <urn:swrl:var#y> ] ;
+            rdf:rest () ] ;
+    ns1:note "The equalsTo object property is equivalent to the OWL  SameAs"@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:Collection ;
+    owl:annotatedTarget "Collection"@en ;
+    ns1:etymology "From Latin collectio, from colligere ‘gather together’."@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:CausalStructure ;
+    owl:annotatedTarget "CausalStructure"@en ;
+    ns1:etymology "From Latin causa (“reason, sake, cause”), and from Latin struere (“arrange, assemble, build”)."@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:CausalSystem ;
+    owl:annotatedTarget "CausalSystem"@en ;
+    ns1:etymology "From Latin causa (“reason, sake, cause”), and Ancient Greek σύστημα (sústēma, “musical scale; organized body; whole made of several parts or members”), from σῠν- (sun-, prefix meaning ‘with, together’) + ἵστημι (hístēmi, “to stand”)."@en .
+
+[] a owl:Axiom ;
+    rdfs:seeAlso "doi:10.3233/FAIA231120"^^xsd:string ;
+    owl:annotatedProperty ns1:note ;
+    owl:annotatedSource ns1:isCauseOf ;
+    owl:annotatedTarget """The OWL 2 DL version of the EMMO introduces this object property as primitive causal relation. It refers to the macro causality relation mC(x,y), defined in the EMMO FOL version.
+While the EMMO FOL introduces the quantum causality relation C(x,y) as primitive, the OWL 2 DL version of the EMMO substantially simplifies the theory, neglecting these lower level relations that are well above DL expressivity.
+For this reason the EMMO OWL 2 DL will only deal with macro causality relations, sacrificing the full FOL theory expressivity for the sake of simplicity."""@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty ns1:definition ;
+    owl:annotatedSource ns1:universe ;
+    owl:annotatedTarget "u ≡ σx⟨P(x, x)⟩"^^xsd:string ;
+    ns1:note "This definition reads: \"The universe is the sum of all entities that are part of themselves\". Since parthood (P) is reflexive by axiom, then the universe is the sum of all mereological entities."@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource ns1:EMMO ;
+    owl:annotatedTarget _:N494579ad21e34a60ab628d53b962a05f ;
+    ns1:note "Every entity is made of quantum parts. This axiomatisation is the expression of the radical reductionistic approach of the EMMO."@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:isCauseOf ;
+    owl:annotatedTarget "isCauseOf"@en ;
+    ns1:etymology "From Latin causa (“reason, sake, cause”)."@en .
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:altLabel ;
@@ -1146,34 +1136,42 @@ For this reason the EMMO OWL 2 DL will only deal with macro causality relations,
     ns1:etymology "From Old French chaine, chaene (“chain”), from Latin catēna (“chain”)."@en .
 
 [] a owl:Axiom ;
-    owl:annotatedProperty ns1:definition ;
-    owl:annotatedSource ns1:hasDistinctPart ;
-    owl:annotatedTarget "DP(x, y) ≡ PP(x, y) ∧ ∃φ[φ(x) ↔ ¬φ(y)]"^^xsd:string ;
-    ns1:note "We usa a predicate template notation as DP<φ>(x,y) to specify subclasses of DP(x,y) for the class φ, meaning that DP<φ>(x, y) ≡ PP(x, y) ∧ (φ(x) ↔ ¬φ(y))"@en,
-        "φ is a class of the theory"@en .
+    owl:annotatedProperty skos:altLabel ;
+    owl:annotatedSource ns1:foreruns ;
+    owl:annotatedTarget "hasSuccessor"@en ;
+    ns1:etymology "From Latin succedĕre (\"coming after\")."@en .
 
-_:N62d12b34243b4dc39723606bc95afe92 rdf:first ns1:Quantum ;
-    rdf:rest () .
+[] a owl:AllDisjointClasses ;
+    owl:members ( ns1:CausalPath ns1:Collection ns1:Quantum ns1:CausalSystem ) .
 
-_:N7e62622999db4e7c85532789d62ace7c a owl:Class ;
-    owl:unionOf ( ns1:CausalPath ns1:Quantum ) .
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:Quantum ;
+    owl:annotatedTarget "Quantum"@en ;
+    ns1:etymology "From Latin quantum (plural quanta) \"as much as, so much as\"."@en .
 
-_:Nc014634687b44d8a81ba93e86d24ae51 owl:inverseOf ns1:hasPart .
+_:N05a49bb97c484c9abda7725c9a9cd52d rdf:first ns1:CausalPath ;
+    rdf:rest ( ns1:Quantum ) .
 
-_:N54b973a8d4c0430fbfec8ea02e8a3b19 a owl:Restriction ;
-    owl:allValuesFrom _:N7e62622999db4e7c85532789d62ace7c ;
-    owl:onProperty ns1:hasTemporalPart .
+_:N400b9ddc03be47f9964cf6d61af690b8 a owl:Class ;
+    owl:unionOf _:N05a49bb97c484c9abda7725c9a9cd52d .
 
-_:N66d8a430993e47d1b0d2dc972f7483cc a owl:Restriction ;
+_:Nf699fd7b7bb54e88855d77e899e3fc96 owl:inverseOf ns1:hasPart .
+
+_:N182ae81ec1cd48008ebaa26c56f05baf a owl:Restriction ;
     owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger ;
     owl:onClass ns1:Item ;
     owl:onProperty ns1:hasSingleMember .
 
-_:Nb0e135435ed34861b1660b403085671c a owl:Restriction ;
+_:N494579ad21e34a60ab628d53b962a05f a owl:Restriction ;
     owl:onProperty ns1:hasPart ;
     owl:someValuesFrom ns1:Quantum .
 
-_:Nd8fce86a1fa244de840322f8fb748ff0 a owl:Restriction ;
+_:N5ac6344dc5fa47b298001d088ff5cfdb a owl:Restriction ;
+    owl:allValuesFrom _:N400b9ddc03be47f9964cf6d61af690b8 ;
+    owl:onProperty ns1:hasTemporalPart .
+
+_:N83079ea8402747f9b41d9e7540ef3cea a owl:Restriction ;
     owl:hasValue ns1:universe ;
-    owl:onProperty _:Nc014634687b44d8a81ba93e86d24ae51 .
+    owl:onProperty _:Nf699fd7b7bb54e88855d77e899e3fc96 .
 

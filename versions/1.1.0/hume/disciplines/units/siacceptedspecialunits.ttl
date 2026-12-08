@@ -9,10 +9,6 @@
 
 ns1:MeasurementUnitByPrefix rdfs:label "MeasurementUnitByPrefix"@en .
 
-ns1:Metrological rdfs:label "Metrological"@en .
-
-ns1:MetrologicalReference rdfs:label "MetrologicalReference"@en .
-
 ns1:NonPrefixedUnit rdfs:label "NonPrefixedUnit"@en .
 
 ns1:UnitSymbol rdfs:label "UnitSymbol"@en .
@@ -37,8 +33,6 @@ We kindly acknowledge NIST for reusing their content, including the selection of
     ns1:contact "emmo@emmc.eu"^^xsd:string .
 
 ns1:DerivedUnit rdfs:label "DerivedUnit"@en .
-
-ns1:MeasurementUnit rdfs:label "MeasurementUnit"@en .
 
 ns1:PrefixedUnit rdfs:label "PrefixedUnit"@en .
 

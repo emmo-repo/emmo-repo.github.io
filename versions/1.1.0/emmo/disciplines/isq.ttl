@@ -2137,6 +2137,8 @@ emmo:EMMO_6f55a062_4a3b_4bb7_b2d3_54a4a93ce5cc a owl:Class ;
     emmo:qudtReference "https://qudt.org/vocab/quantitykind/RichardsonConstant"^^xsd:string ;
     emmo:wikidataReference "https://www.wikidata.org/wiki/Q105883079"^^xsd:string .
 
+emmo:EMMO_70bbb94e_2ca7_4d73_ba01_6397f134d172 rdfs:label "SymbolicData"@en .
+
 emmo:EMMO_71a0d05d_4c29_4eae_aff1_fb34b8d36f96 a owl:Class ;
     rdfs:label "EnergyDensityOfStates"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -5118,11 +5120,11 @@ emmo:EMMO_04cc9451_5306_45d0_8554_22cee4d6e785 a owl:Class ;
 emmo:EMMO_06448f64_8db6_4304_8b2c_e785dba82044 a owl:Class ;
     rdfs:label "Density"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom emmo:EMMO_5b2222df_4da6_442f_8244_96e9e45887d1 ;
-            owl:onProperty [ owl:inverseOf emmo:EMMO_e1097637_70d2_4895_973f_2396f04fa204 ] ],
-        [ a owl:Restriction ;
             owl:onProperty emmo:EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569 ;
             owl:someValuesFrom emmo:EMMO_1c957677_a460_4702_85a6_baef659d14b1 ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom emmo:EMMO_5b2222df_4da6_442f_8244_96e9e45887d1 ;
+            owl:onProperty [ owl:inverseOf emmo:EMMO_e1097637_70d2_4895_973f_2396f04fa204 ] ],
         emmo:EMMO_2946d40b_24a1_47fa_8176_e3f79bb45064,
         emmo:EMMO_602397bd_e302_42a6_be33_fe67ea81933a ;
     skos:altLabel "MassConcentration"@en,
@@ -6611,11 +6613,11 @@ emmo:EMMO_95a9bf22_eabc_4a84_863d_9ea398c8a52e a owl:Class ;
 emmo:EMMO_ed4af7ae_63a2_497e_bb88_2309619ea405 a owl:Class ;
     rdfs:label "Mass"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom emmo:EMMO_5b2222df_4da6_442f_8244_96e9e45887d1 ;
-            owl:onProperty [ owl:inverseOf emmo:EMMO_e1097637_70d2_4895_973f_2396f04fa204 ] ],
-        [ a owl:Restriction ;
             owl:onProperty emmo:EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569 ;
             owl:someValuesFrom emmo:EMMO_77e9dc31_5b19_463e_b000_44c6e79f98aa ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom emmo:EMMO_5b2222df_4da6_442f_8244_96e9e45887d1 ;
+            owl:onProperty [ owl:inverseOf emmo:EMMO_e1097637_70d2_4895_973f_2396f04fa204 ] ],
         emmo:EMMO_194100e1_e11a_4b7c_bb5a_171655679fc8,
         emmo:EMMO_1a4c1a97_88a7_4d8e_b2f9_2ca58e92dde4,
         emmo:EMMO_be76ad52_2e29_4202_be6f_0a15eb9c1817 ;

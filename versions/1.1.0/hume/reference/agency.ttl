@@ -45,6 +45,10 @@ ns1:NonAgent a owl:Class ;
     skos:prefLabel "NonAgent"@en ;
     ns1:elucidation "A participant that does not have an active role in driving the process."@en .
 
+ns1:ObjectByContext rdfs:label "ObjectByContext"@en .
+
+ns1:QualifiedRole rdfs:label "QualifiedRole"@en .
+
 ns1:SharedAgency a owl:Class ;
     rdfs:label "SharedAgency"@en ;
     rdfs:isDefinedBy <https://plato.stanford.edu/entries/agency/#OthKinAgeMenShaColRelArt> ;
@@ -135,6 +139,10 @@ ns1:MentalAgent a owl:Class ;
     ns1:elucidation "A biological agent possessing an intentional mental state."@en ;
     ns1:note "A mental agent is typically attributed to a human but not nessesary."@en .
 
+ns1:Participant rdfs:label "Participant"@en .
+
+ns1:Role rdfs:label "Role"@en .
+
 ns1:SharedAgent a owl:Class ;
     rdfs:label "SharedAgent"@en ;
     rdfs:isDefinedBy <https://plato.stanford.edu/entries/agency/#OthKinAgeMenShaColRelArt> ;
@@ -145,6 +153,7 @@ Carrying a piece of furniture together with others."""@en ;
     ns1:elucidation "An intentional agent that takes part in driving a process without being a group."@en .
 
 ns1:ParticipantByAgency a owl:Class ;
+    rdfs:label "ParticipantByAgency"@en ;
     rdfs:subClassOf ns1:Participant ;
     skos:prefLabel "ParticipantByAgency"@en ;
     ns1:OWLRL2DLAxioms "EquivalentTo: Agent or NonAgent"^^xsd:string ;
@@ -173,6 +182,7 @@ ns1:Agency a owl:Class ;
     ns1:elucidation "A process that occurs because of the exercise of the capacity to act of an agent."@en .
 
 ns1:IntentionalAgent a owl:Class ;
+    rdfs:label "IntentionalAgent"@en ;
     rdfs:seeAlso <https://plato.stanford.edu/entries/agency> ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty [ owl:inverseOf ns1:hasAgent ] ;
@@ -195,6 +205,7 @@ ns1:IntentionalAgentByKind a owl:Class ;
     ns1:elucidation "Categorisation of intentional agents by their kind."@en .
 
 ns1:Agent a owl:Class ;
+    rdfs:label "Agent"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty [ owl:inverseOf ns1:hasAgent ] ;
             owl:someValuesFrom ns1:Process ],
@@ -233,15 +244,6 @@ ns1:hasAgent a owl:ObjectProperty ;
     ns1:elucidation "The relation within a process and an agent participant."@en .
 
 [] a owl:Axiom ;
-    rdfs:seeAlso <https://plato.stanford.edu/entries/agency> ;
-    owl:annotatedProperty owl:priorVersion ;
-    owl:annotatedSource ns1:Agent ;
-    owl:annotatedTarget """The agent concept identifies the parts of a process that are also its drivers. An agent part has an active role with respect to any other generic part, meaning that is involved in the causal chain that characterize the process. An agent is a participant, meaning that is qualifiable as an object.
-As for all holistic relations, there is a level of subjectivity in drawing whole-role relations, so that the identification of an agent within a process is not fully axiomatizable.
-What is axiomatically expressible is that an agent requires to be part of a process (i.e., an agent exists only within a process) but a process may not require an agent to exist (qualified role). Agentless processes may have a distributed causality chain so that the agency is exerted collectively and there is no motivation to draw an holistic connection between the whole and some parts. For example, the breaking of a nail can be caused by an agent such as an hammer, or by the rusting process which is not a participant as required by the agent definition. 
-This concept covers both intentional and non intentional agency."""@en .
-
-[] a owl:Axiom ;
     owl:annotatedProperty skos:altLabel ;
     owl:annotatedSource ns1:IntentionalAgency ;
     owl:annotatedTarget "IntentionalProcess"@en ;
@@ -252,4 +254,13 @@ This concept covers both intentional and non intentional agency."""@en .
     owl:annotatedSource ns1:IntentionalAgency ;
     owl:annotatedTarget "IntentionalAgency"@en ;
     ns1:etymology "From Latin agēns (present participle of agere (“to act”))"@en .
+
+[] a owl:Axiom ;
+    rdfs:seeAlso <https://plato.stanford.edu/entries/agency> ;
+    owl:annotatedProperty owl:priorVersion ;
+    owl:annotatedSource ns1:Agent ;
+    owl:annotatedTarget """The agent concept identifies the parts of a process that are also its drivers. An agent part has an active role with respect to any other generic part, meaning that is involved in the causal chain that characterize the process. An agent is a participant, meaning that is qualifiable as an object.
+As for all holistic relations, there is a level of subjectivity in drawing whole-role relations, so that the identification of an agent within a process is not fully axiomatizable.
+What is axiomatically expressible is that an agent requires to be part of a process (i.e., an agent exists only within a process) but a process may not require an agent to exist (qualified role). Agentless processes may have a distributed causality chain so that the agency is exerted collectively and there is no motivation to draw an holistic connection between the whole and some parts. For example, the breaking of a nail can be caused by an agent such as an hammer, or by the rusting process which is not a participant as required by the agent definition. 
+This concept covers both intentional and non intentional agency."""@en .
 

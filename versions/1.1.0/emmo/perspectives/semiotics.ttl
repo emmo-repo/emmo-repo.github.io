@@ -382,11 +382,11 @@ emmo:EMMO_38f31ba5_348f_4ac2_9a67_a62b5dd7aadd a owl:Class ;
 emmo:EMMO_39a4e2a4_d835_426d_b497_182d06e1caff a owl:Class ;
     rdfs:label "Deduction"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty emmo:EMMO_cb804456_9459_4be5_ac63_a291a872fbd0 ;
-            owl:someValuesFrom emmo:EMMO_36a4c1ca_5085_49ca_9e13_4c70d00c50a5 ],
-        [ a owl:Restriction ;
             owl:onProperty emmo:EMMO_9e3ad976_b179_4315_b51e_7e874df583dc ;
             owl:someValuesFrom emmo:EMMO_0cd58641_824c_4851_907f_f4c3be76630c ],
+        [ a owl:Restriction ;
+            owl:onProperty emmo:EMMO_cb804456_9459_4be5_ac63_a291a872fbd0 ;
+            owl:someValuesFrom emmo:EMMO_36a4c1ca_5085_49ca_9e13_4c70d00c50a5 ],
         emmo:EMMO_4d5621e8_af7f_4aef_abd5_f905a34f62af ;
     skos:altLabel "IndexSemiosis"@en ;
     skos:example "The interpreter feels that the plate is hot and assigns the status of the kitchen stove to be on."@en ;
@@ -426,11 +426,11 @@ emmo:EMMO_55375713_8f92_473b_a688_b7fcc14f7797 a owl:ObjectProperty ;
 emmo:EMMO_7cdc375d_d371_4d78_acd5_d51732f52126 a owl:Class ;
     rdfs:label "Cognition"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty emmo:EMMO_9e3ad976_b179_4315_b51e_7e874df583dc ;
-            owl:someValuesFrom emmo:EMMO_d7788d1a_020d_4c78_85a1_13563fcec168 ],
-        [ a owl:Restriction ;
             owl:onProperty emmo:EMMO_cb804456_9459_4be5_ac63_a291a872fbd0 ;
             owl:someValuesFrom emmo:EMMO_19608340_178c_4bfd_bd4d_0d3b935c6fec ],
+        [ a owl:Restriction ;
+            owl:onProperty emmo:EMMO_9e3ad976_b179_4315_b51e_7e874df583dc ;
+            owl:someValuesFrom emmo:EMMO_d7788d1a_020d_4c78_85a1_13563fcec168 ],
         emmo:EMMO_4d5621e8_af7f_4aef_abd5_f905a34f62af ;
     skos:altLabel "IconSemiosis"@en ;
     skos:prefLabel "Cognition"@en ;
@@ -593,11 +593,11 @@ emmo:EMMO_19608340_178c_4bfd_bd4d_0d3b935c6fec a owl:Class ;
 
 emmo:EMMO_47bf3513_4ae6_4858_9c45_76e23230d68d a owl:Class ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty emmo:EMMO_9e3ad976_b179_4315_b51e_7e874df583dc ;
-            owl:someValuesFrom emmo:EMMO_35d2e130_6e01_41ed_94f7_00b333d46cf9 ],
-        [ a owl:Restriction ;
             owl:onProperty emmo:EMMO_cb804456_9459_4be5_ac63_a291a872fbd0 ;
             owl:someValuesFrom emmo:EMMO_2d72e38c_d587_437f_98f6_f2718fb130eb ],
+        [ a owl:Restriction ;
+            owl:onProperty emmo:EMMO_9e3ad976_b179_4315_b51e_7e874df583dc ;
+            owl:someValuesFrom emmo:EMMO_35d2e130_6e01_41ed_94f7_00b333d46cf9 ],
         emmo:EMMO_4d5621e8_af7f_4aef_abd5_f905a34f62af ;
     skos:altLabel "ConventionalSemiosis"@en ;
     skos:prefLabel "Declaration"@en ;
@@ -718,17 +718,17 @@ emmo:EMMO_f275e4e9_062b_4ca4_a679_4f26ec0a48ae a owl:ObjectProperty ;
 emmo:EMMO_054af807_85cd_4a13_8eba_119dfdaaf38b a owl:Class ;
     rdfs:label "Interpretant"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty emmo:EMMO_27e8e2dd_78a5_433a_b522_a1f61a08aab4 ;
-            owl:someValuesFrom emmo:EMMO_6f5af708_f825_4feb_a0d1_a8d813d3022b ],
-        [ a owl:Restriction ;
-            owl:onProperty [ owl:inverseOf emmo:EMMO_7fb7fe7e_bdf9_4eeb_adad_e384dd5285c6 ] ;
-            owl:someValuesFrom emmo:EMMO_008fd3b2_4013_451f_8827_52bceab11841 ],
+            owl:onProperty [ owl:inverseOf emmo:EMMO_da27d905_beb6_44ea_a330_a2dd9c17b263 ] ;
+            owl:someValuesFrom emmo:EMMO_0527413c_b286_4e9c_b2d0_03fb2a038dee ],
         [ a owl:Restriction ;
             owl:onProperty emmo:EMMO_c792cf6b_097b_4a9a_9fc8_cb693cd5fdf3 ;
             owl:someValuesFrom emmo:EMMO_b21a56ed_f969_4612_a6ec_cb7766f7f31d ],
         [ a owl:Restriction ;
-            owl:onProperty [ owl:inverseOf emmo:EMMO_da27d905_beb6_44ea_a330_a2dd9c17b263 ] ;
-            owl:someValuesFrom emmo:EMMO_0527413c_b286_4e9c_b2d0_03fb2a038dee ],
+            owl:onProperty [ owl:inverseOf emmo:EMMO_7fb7fe7e_bdf9_4eeb_adad_e384dd5285c6 ] ;
+            owl:someValuesFrom emmo:EMMO_008fd3b2_4013_451f_8827_52bceab11841 ],
+        [ a owl:Restriction ;
+            owl:onProperty emmo:EMMO_27e8e2dd_78a5_433a_b522_a1f61a08aab4 ;
+            owl:someValuesFrom emmo:EMMO_6f5af708_f825_4feb_a0d1_a8d813d3022b ],
         emmo:EMMO_b803f122_4acb_4064_9d71_c1e5fd091fc9 ;
     skos:example """A film is the interpretant for a camera, which is the interpreter. The object captured by the camera is the referent. The film is the internal representation of the object, i.e. how the camera understand the object according to its capacity. The film (interpretant) refers to the object (referent) according to the camera (interpreter).
 When the film is removed from the camera, developed and printed on photographic paper (or for digital camera the image is downloaded as jpeg and displayed on a laptop) then we create a sign other than the interpretant.
@@ -740,17 +740,17 @@ However, in case of analogic film we can always look at the negatve that will su
 emmo:EMMO_6f5af708_f825_4feb_a0d1_a8d813d3022b a owl:Class ;
     rdfs:label "Referent"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty emmo:EMMO_60577dea_9019_4537_ac41_80b0fb563d41 ;
-            owl:someValuesFrom emmo:EMMO_b21a56ed_f969_4612_a6ec_cb7766f7f31d ],
-        [ a owl:Restriction ;
-            owl:onProperty [ owl:inverseOf emmo:EMMO_8fb6d667_f2af_482d_97a9_ec97cd81274d ] ;
-            owl:someValuesFrom emmo:EMMO_008fd3b2_4013_451f_8827_52bceab11841 ],
-        [ a owl:Restriction ;
             owl:onProperty emmo:EMMO_0ed18c6b_8289_44fd_a7d7_c15a8786cdc0 ;
             owl:someValuesFrom emmo:EMMO_0527413c_b286_4e9c_b2d0_03fb2a038dee ],
         [ a owl:Restriction ;
+            owl:onProperty emmo:EMMO_60577dea_9019_4537_ac41_80b0fb563d41 ;
+            owl:someValuesFrom emmo:EMMO_b21a56ed_f969_4612_a6ec_cb7766f7f31d ],
+        [ a owl:Restriction ;
             owl:onProperty emmo:EMMO_c01bea11_1937_4cc0_b40d_4b192fdba311 ;
             owl:someValuesFrom emmo:EMMO_054af807_85cd_4a13_8eba_119dfdaaf38b ],
+        [ a owl:Restriction ;
+            owl:onProperty [ owl:inverseOf emmo:EMMO_8fb6d667_f2af_482d_97a9_ec97cd81274d ] ;
+            owl:someValuesFrom emmo:EMMO_008fd3b2_4013_451f_8827_52bceab11841 ],
         emmo:EMMO_b803f122_4acb_4064_9d71_c1e5fd091fc9 ;
     skos:altLabel "Object"@en,
         "SemioticObject"@en ;
@@ -772,17 +772,17 @@ emmo:EMMO_f2fc1ce9_cc3b_4eb5_a112_3c85d1b1374a a owl:ObjectProperty ;
 
 emmo:EMMO_0527413c_b286_4e9c_b2d0_03fb2a038dee a owl:Class ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty emmo:EMMO_f2fc1ce9_cc3b_4eb5_a112_3c85d1b1374a ;
-            owl:someValuesFrom emmo:EMMO_6f5af708_f825_4feb_a0d1_a8d813d3022b ],
-        [ a owl:Restriction ;
-            owl:onProperty [ owl:inverseOf emmo:EMMO_cb804456_9459_4be5_ac63_a291a872fbd0 ] ;
-            owl:someValuesFrom emmo:EMMO_008fd3b2_4013_451f_8827_52bceab11841 ],
+            owl:onProperty emmo:EMMO_da27d905_beb6_44ea_a330_a2dd9c17b263 ;
+            owl:someValuesFrom emmo:EMMO_054af807_85cd_4a13_8eba_119dfdaaf38b ],
         [ a owl:Restriction ;
             owl:onProperty emmo:EMMO_cd9a3a58_dabc_4c46_9ea4_03ca000b2022 ;
             owl:someValuesFrom emmo:EMMO_b21a56ed_f969_4612_a6ec_cb7766f7f31d ],
         [ a owl:Restriction ;
-            owl:onProperty emmo:EMMO_da27d905_beb6_44ea_a330_a2dd9c17b263 ;
-            owl:someValuesFrom emmo:EMMO_054af807_85cd_4a13_8eba_119dfdaaf38b ],
+            owl:onProperty [ owl:inverseOf emmo:EMMO_cb804456_9459_4be5_ac63_a291a872fbd0 ] ;
+            owl:someValuesFrom emmo:EMMO_008fd3b2_4013_451f_8827_52bceab11841 ],
+        [ a owl:Restriction ;
+            owl:onProperty emmo:EMMO_f2fc1ce9_cc3b_4eb5_a112_3c85d1b1374a ;
+            owl:someValuesFrom emmo:EMMO_6f5af708_f825_4feb_a0d1_a8d813d3022b ],
         emmo:EMMO_b803f122_4acb_4064_9d71_c1e5fd091fc9 ;
     skos:example """For example, the ontologist may be interest in cataloguing in the EMMO how the same object (e.g. a cat) is addressed using different signs (e.g. cat, gatto, chat) by different interpreters (e.g. english, italian or french people).
 
@@ -802,11 +802,11 @@ emmo:EMMO_b21a56ed_f969_4612_a6ec_cb7766f7f31d a owl:Class ;
             owl:onProperty emmo:EMMO_b8d05d29_9eea_47db_a20b_0b83ceb6de93 ;
             owl:someValuesFrom emmo:EMMO_054af807_85cd_4a13_8eba_119dfdaaf38b ],
         [ a owl:Restriction ;
-            owl:onProperty [ owl:inverseOf emmo:EMMO_9e3ad976_b179_4315_b51e_7e874df583dc ] ;
-            owl:someValuesFrom emmo:EMMO_008fd3b2_4013_451f_8827_52bceab11841 ],
-        [ a owl:Restriction ;
             owl:onProperty emmo:EMMO_82a96de2_41aa_4bf7_b7ac_de1373d50160 ;
             owl:someValuesFrom emmo:EMMO_6f5af708_f825_4feb_a0d1_a8d813d3022b ],
+        [ a owl:Restriction ;
+            owl:onProperty [ owl:inverseOf emmo:EMMO_9e3ad976_b179_4315_b51e_7e874df583dc ] ;
+            owl:someValuesFrom emmo:EMMO_008fd3b2_4013_451f_8827_52bceab11841 ],
         emmo:EMMO_b803f122_4acb_4064_9d71_c1e5fd091fc9 ;
     skos:example """A novel is made of chapters, paragraphs, sentences, words and characters (in a direct parthood mereological hierarchy).
 
@@ -832,14 +832,14 @@ Just like an 'Elementary' in the 'Physical' branch, each 'Sign' branch should ha
 
 emmo:EMMO_008fd3b2_4013_451f_8827_52bceab11841 a owl:Class ;
     rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty emmo:EMMO_7fb7fe7e_bdf9_4eeb_adad_e384dd5285c6 ;
+            owl:someValuesFrom emmo:EMMO_054af807_85cd_4a13_8eba_119dfdaaf38b ],
+        [ a owl:Restriction ;
             owl:onProperty emmo:EMMO_cb804456_9459_4be5_ac63_a291a872fbd0 ;
             owl:someValuesFrom emmo:EMMO_0527413c_b286_4e9c_b2d0_03fb2a038dee ],
         [ a owl:Restriction ;
             owl:onProperty emmo:EMMO_9e3ad976_b179_4315_b51e_7e874df583dc ;
             owl:someValuesFrom emmo:EMMO_b21a56ed_f969_4612_a6ec_cb7766f7f31d ],
-        [ a owl:Restriction ;
-            owl:onProperty emmo:EMMO_7fb7fe7e_bdf9_4eeb_adad_e384dd5285c6 ;
-            owl:someValuesFrom emmo:EMMO_054af807_85cd_4a13_8eba_119dfdaaf38b ],
         emmo:EMMO_8bb6b688_812a_4cb9_b76c_d5a058928719 ;
     skos:example """Me looking a cat and saying loud: "Cat!" -> the semiosis process
 
@@ -901,9 +901,9 @@ emmo:EMMO_cb804456_9459_4be5_ac63_a291a872fbd0 a owl:ObjectProperty ;
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource emmo:EMMO_19608340_178c_4bfd_bd4d_0d3b935c6fec ;
-    owl:annotatedTarget "Cogniser"@en ;
-    emmo:etymology "From Latin cognitio (“knowledge, perception, a judicial examination, trial”), from cognitus, past participle of cognoscere (“to know”), from co- (“together”) + *gnoscere, older form of noscere (“to know”"@en .
+    owl:annotatedSource emmo:EMMO_0cd58641_824c_4851_907f_f4c3be76630c ;
+    owl:annotatedTarget "Index"@en ;
+    emmo:etymology "From Latin index (“a discoverer, informer, spy; of things, an indicator, the forefinger, a title, superscription”), from indicō (“point out, show”)."@en .
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
@@ -911,33 +911,18 @@ emmo:EMMO_cb804456_9459_4be5_ac63_a291a872fbd0 a owl:ObjectProperty ;
     owl:annotatedTarget "Property"@en ;
     emmo:etymology "From Latin proprietas (“a peculiarity, one's peculiar nature or quality, right or fact of possession, property”), from proprius (“special, particular, one's own”)."@en .
 
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource emmo:EMMO_3b19eab4_79be_4b02_bdaf_ecf1f0067a68 ;
-    owl:annotatedTarget "Observation"@en ;
-    emmo:etymology "From Latin observare (“to watch, note, mark, heed, guard, keep, pay attention to, regard, comply with, etc.”), from ob (“before”) + servare (“to keep”),"@en .
-
-[] a swrl:Imp ;
-    swrl:body [ a swrl:AtomList ;
-            rdf:first [ a swrl:IndividualPropertyAtom ;
-                    swrl:argument1 <urn:swrl:var#y> ;
-                    swrl:argument2 <urn:swrl:var#z> ;
-                    swrl:propertyPredicate emmo:EMMO_60577dea_9019_4537_ac41_80b0fb563d41 ] ;
-            rdf:rest [ a swrl:AtomList ;
-                    rdf:first [ a swrl:IndividualPropertyAtom ;
-                            swrl:argument1 <urn:swrl:var#x> ;
-                            swrl:argument2 <urn:swrl:var#y> ;
-                            swrl:propertyPredicate emmo:EMMO_f2fc1ce9_cc3b_4eb5_a112_3c85d1b1374a ] ;
-                    rdf:rest () ] ] ;
-    swrl:head [ a swrl:AtomList ;
-            rdf:first [ a swrl:IndividualPropertyAtom ;
-                    swrl:argument1 <urn:swrl:var#z> ;
-                    swrl:argument2 <urn:swrl:var#x> ;
-                    swrl:propertyPredicate emmo:EMMO_4832e353_6a2d_4deb_9a5b_96989afaff2d ] ;
-            rdf:rest () ] .
-
 [] emmo:note """The rule for the subproperty chain:
  inverse (hasReferent) o inverse (hasInterpreter) ⇒ hasSign"""@en .
+
+[] a owl:Axiom ;
+    rdfs:seeAlso "https://en.wikipedia.org/wiki/Semiotic_theory_of_Charles_Sanders_Peirce#II._Icon,_index,_symbol"^^xsd:anyURI ;
+    owl:annotatedProperty emmo:note ;
+    owl:annotatedSource emmo:EMMO_d7788d1a_020d_4c78_85a1_13563fcec168 ;
+    owl:annotatedTarget """In Peirce semiotics three subtypes of icon are possible:
+(a) the image, which depends on a simple quality (e.g. picture)
+(b) the diagram, whose internal relations, mainly dyadic or so taken, represent by analogy the relations in something (e.g. math formula, geometric flowchart)
+(c) the metaphor, which represents the representative character of a sign by representing a parallelism in something else
+[Wikipedia]"""@en .
 
 [] a swrl:Imp ;
     swrl:body [ a swrl:AtomList ;
@@ -959,31 +944,10 @@ emmo:EMMO_cb804456_9459_4be5_ac63_a291a872fbd0 a owl:ObjectProperty ;
             rdf:rest () ] .
 
 [] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource emmo:EMMO_4f2d1fcc_e20c_4479_9ad7_7a0480dd3e44 ;
-    owl:annotatedTarget "AnalogicalIcon"@en ;
-    emmo:etymology "From Ancient Greek ἀναλογία (analogía), from ἀνά (aná) + λόγος (lógos, “speech, reckoning”)."@en .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource emmo:EMMO_8c537c06_8e1d_4a3b_a251_1c89bb2c4790 ;
-    owl:annotatedTarget "ResemblanceIcon"@en ;
-    emmo:etymology "From Old French sambler, sembler, from Late Latin similāre, present active infinitive of similō, from Latin similis, from Proto-Italic *semalis, from Proto-Indo-European *sem- (“together, one”)."@en .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource emmo:EMMO_1c0b22a2_be82_4fa8_9e2b_a569a625d442 ;
-    owl:annotatedTarget "Estimation"@en ;
-    emmo:etymology "From Latin aestimatus (“to value, rate, esteem”)."@en .
-
-[] emmo:note """The rule for the subproperty chain:
-inverse (hasSign) o inverse (hasReferent) ⇒ hasInterpreter"""@en .
-
-[] a owl:Axiom ;
     owl:annotatedProperty skos:altLabel ;
     owl:annotatedSource emmo:EMMO_d7788d1a_020d_4c78_85a1_13563fcec168 ;
-    owl:annotatedTarget "Model"@en ;
-    emmo:etymology "From Latin modus (“measure”)."@en .
+    owl:annotatedTarget "Simulacrum"@en ;
+    emmo:etymology "From Latin simulacrum (\"likeness, semblance\")"@en .
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
@@ -992,17 +956,25 @@ inverse (hasSign) o inverse (hasReferent) ⇒ hasInterpreter"""@en .
     emmo:etymology "From Latin functiō (“performance, execution”), from functus, perfect participle of fungor (“to perform, execute, discharge”)."@en .
 
 [] emmo:note """The rule for the subproperty chain:
- inverse (hasInterpreter) o inverse (hasSign) ⇒ hasReferent"""@en .
+inverse (hasSign) o inverse (hasReferent) ⇒ hasInterpreter"""@en .
 
 [] a owl:Axiom ;
-    rdfs:seeAlso "https://en.wikipedia.org/wiki/Semiotic_theory_of_Charles_Sanders_Peirce#II._Icon,_index,_symbol"^^xsd:anyURI ;
-    owl:annotatedProperty emmo:note ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource emmo:EMMO_1c0b22a2_be82_4fa8_9e2b_a569a625d442 ;
+    owl:annotatedTarget "Estimation"@en ;
+    emmo:etymology "From Latin aestimatus (“to value, rate, esteem”)."@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
     owl:annotatedSource emmo:EMMO_d7788d1a_020d_4c78_85a1_13563fcec168 ;
-    owl:annotatedTarget """In Peirce semiotics three subtypes of icon are possible:
-(a) the image, which depends on a simple quality (e.g. picture)
-(b) the diagram, whose internal relations, mainly dyadic or so taken, represent by analogy the relations in something (e.g. math formula, geometric flowchart)
-(c) the metaphor, which represents the representative character of a sign by representing a parallelism in something else
-[Wikipedia]"""@en .
+    owl:annotatedTarget "Icon"@en ;
+    emmo:etymology "From Ancient Greek εἰκών (eikṓn, “likeness, image, portrait”)."@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:altLabel ;
+    owl:annotatedSource emmo:EMMO_d7788d1a_020d_4c78_85a1_13563fcec168 ;
+    owl:annotatedTarget "Model"@en ;
+    emmo:etymology "From Latin modus (“measure”)."@en .
 
 [] a swrl:Imp ;
     swrl:body [ a swrl:AtomList ;
@@ -1025,19 +997,47 @@ inverse (hasSign) o inverse (hasReferent) ⇒ hasInterpreter"""@en .
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource emmo:EMMO_0cd58641_824c_4851_907f_f4c3be76630c ;
-    owl:annotatedTarget "Index"@en ;
-    emmo:etymology "From Latin index (“a discoverer, informer, spy; of things, an indicator, the forefinger, a title, superscription”), from indicō (“point out, show”)."@en .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:altLabel ;
-    owl:annotatedSource emmo:EMMO_d7788d1a_020d_4c78_85a1_13563fcec168 ;
-    owl:annotatedTarget "Simulacrum"@en ;
-    emmo:etymology "From Latin simulacrum (\"likeness, semblance\")"@en .
+    owl:annotatedSource emmo:EMMO_4f2d1fcc_e20c_4479_9ad7_7a0480dd3e44 ;
+    owl:annotatedTarget "AnalogicalIcon"@en ;
+    emmo:etymology "From Ancient Greek ἀναλογία (analogía), from ἀνά (aná) + λόγος (lógos, “speech, reckoning”)."@en .
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource emmo:EMMO_d7788d1a_020d_4c78_85a1_13563fcec168 ;
-    owl:annotatedTarget "Icon"@en ;
-    emmo:etymology "From Ancient Greek εἰκών (eikṓn, “likeness, image, portrait”)."@en .
+    owl:annotatedSource emmo:EMMO_19608340_178c_4bfd_bd4d_0d3b935c6fec ;
+    owl:annotatedTarget "Cogniser"@en ;
+    emmo:etymology "From Latin cognitio (“knowledge, perception, a judicial examination, trial”), from cognitus, past participle of cognoscere (“to know”), from co- (“together”) + *gnoscere, older form of noscere (“to know”"@en .
+
+[] emmo:note """The rule for the subproperty chain:
+ inverse (hasInterpreter) o inverse (hasSign) ⇒ hasReferent"""@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource emmo:EMMO_3b19eab4_79be_4b02_bdaf_ecf1f0067a68 ;
+    owl:annotatedTarget "Observation"@en ;
+    emmo:etymology "From Latin observare (“to watch, note, mark, heed, guard, keep, pay attention to, regard, comply with, etc.”), from ob (“before”) + servare (“to keep”),"@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource emmo:EMMO_8c537c06_8e1d_4a3b_a251_1c89bb2c4790 ;
+    owl:annotatedTarget "ResemblanceIcon"@en ;
+    emmo:etymology "From Old French sambler, sembler, from Late Latin similāre, present active infinitive of similō, from Latin similis, from Proto-Italic *semalis, from Proto-Indo-European *sem- (“together, one”)."@en .
+
+[] a swrl:Imp ;
+    swrl:body [ a swrl:AtomList ;
+            rdf:first [ a swrl:IndividualPropertyAtom ;
+                    swrl:argument1 <urn:swrl:var#y> ;
+                    swrl:argument2 <urn:swrl:var#z> ;
+                    swrl:propertyPredicate emmo:EMMO_60577dea_9019_4537_ac41_80b0fb563d41 ] ;
+            rdf:rest [ a swrl:AtomList ;
+                    rdf:first [ a swrl:IndividualPropertyAtom ;
+                            swrl:argument1 <urn:swrl:var#x> ;
+                            swrl:argument2 <urn:swrl:var#y> ;
+                            swrl:propertyPredicate emmo:EMMO_f2fc1ce9_cc3b_4eb5_a112_3c85d1b1374a ] ;
+                    rdf:rest () ] ] ;
+    swrl:head [ a swrl:AtomList ;
+            rdf:first [ a swrl:IndividualPropertyAtom ;
+                    swrl:argument1 <urn:swrl:var#z> ;
+                    swrl:argument2 <urn:swrl:var#x> ;
+                    swrl:propertyPredicate emmo:EMMO_4832e353_6a2d_4deb_9a5b_96989afaff2d ] ;
+            rdf:rest () ] .
 

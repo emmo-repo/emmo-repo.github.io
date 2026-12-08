@@ -10,8 +10,6 @@
 ns1:ElementaryParticle rdfs:subClassOf ns1:PhysicalParticleByBond ;
     owl:disjointWith ns1:BondedParticle .
 
-ns1:GenericPhysicalSystem rdfs:label "GenericPhysicalSystem"@en .
-
 ns1:Heteronuclear a owl:Class ;
     rdfs:label "Heteronuclear"@en ;
     rdfs:subClassOf ns1:Molecule ;
@@ -131,7 +129,6 @@ spin 2: O15 in ground state."""@en ;
     ns1:elucidation "A non-elementary particle (bonded) of a fundamental bosonic type (integer spin)."@en .
 
 ns1:CompositePhysicalObject a owl:Class ;
-    rdfs:label "CompositePhysicalObject"@en ;
     rdfs:subClassOf ns1:PhysicalObjectByBond ;
     owl:disjointWith ns1:BondedObject ;
     skos:prefLabel "CompositePhysicalObject"@en ;
@@ -174,7 +171,6 @@ ns1:PhysicalPhenomenon a owl:Class ;
     ns1:elucidation "The class of individuals standing for causally non-convex interacting systems."@en .
 
 ns1:Substance a owl:Class ;
-    rdfs:label "Substance"@en ;
     rdfs:subClassOf ns1:CompositePhysicalObject,
         ns1:MatterByStructure ;
     skos:example "A litre of water."@en,
@@ -239,11 +235,9 @@ ns1:HybridMatter a owl:Class ;
     skos:prefLabel "HybridMatter"@en ;
     ns1:elucidation "Matter composed of both matter and antimatter fundamental particles."@en .
 
-ns1:InteractingSystem rdfs:label "InteractingSystem"@en ;
-    ns1:OWLRL2DLAxioms "DisjointUnionOf: PhysicalObject, PhysicalPhenomenon"^^xsd:string .
+ns1:InteractingSystem ns1:OWLRL2DLAxioms "DisjointUnionOf: PhysicalObject, PhysicalPhenomenon"^^xsd:string .
 
 ns1:MatterByStructure a owl:Class ;
-    rdfs:label "MatterByStructure"@en ;
     rdfs:subClassOf ns1:Matter ;
     skos:prefLabel "MatterByStructure"@en ;
     ns1:conceptualisation "Matter can be categorized according to its structure in two types, by drawing a line between particulate matter (i.e., from elementary particles up to molecules) and aggregate of such particulates. When such aggregates show an homogeneity of property, according to some criteria, we call it a substance."@en ;
@@ -294,7 +288,6 @@ ns1:Nucleus a owl:Class ;
     ns1:elucidation "The small, dense region at the centre of an atom consisting of protons and neutrons."@en .
 
 ns1:PhysicalObjectByBond a owl:Class ;
-    rdfs:label "PhysicalObjectByBond"@en ;
     rdfs:subClassOf ns1:PhysicalObject ;
     skos:prefLabel "PhysicalObjectByBond"@en ;
     ns1:elucidation "Categorisation of physical objects by how they are bonded."@en .
@@ -354,7 +347,6 @@ ns1:Boson a owl:Class ;
     ns1:wikipediaReference "https://en.wikipedia.org/wiki/Boson"^^xsd:string .
 
 ns1:Matter a owl:Class ;
-    rdfs:label "Matter"@en ;
     rdfs:subClassOf ns1:PhysicalObject ;
     skos:altLabel "PhysicalSubstance"@en ;
     skos:prefLabel "Matter"@en ;
@@ -369,7 +361,6 @@ Matter is categorized by:
         "Matter includes ordinary- and anti-matter. It is possible to have entities that are made of particle and anti-particles (e.g. mesons made of a quark and an anti-quark pair) so that it is possible to have entities that are somewhat heterogeneous with regards to this distinction."@en .
 
 ns1:PhysicalObject a owl:Class ;
-    rdfs:label "PhysicalObject"@en ;
     rdfs:subClassOf ns1:InteractingSystem ;
     owl:disjointWith ns1:PhysicalPhenomenon ;
     skos:prefLabel "PhysicalObject"@en ;
@@ -403,6 +394,18 @@ ns1:Meson a owl:Class ;
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:Matter ;
+    owl:annotatedTarget "Matter"@en ;
+    ns1:etymology "From Latin materia (“matter, stuff, material”), from mater (“mother”)."@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:PhysicalObject ;
+    owl:annotatedTarget "PhysicalObject"@en ;
+    ns1:etymology "From Latin physica \"study of nature\" (and Ancient Greek φυσικός, “natural”), and Medieval Latin obiectum (“object”, literally “thrown against”)."@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
     owl:annotatedSource ns1:Atom ;
     owl:annotatedTarget "Atom"@en ;
     ns1:etymology "From Ancient Greek ἄτομος (átomos, “indivisible”), from ἀ- (a-, “not”) +‎ τέμνω (témnō, “to cut”, o-grade in τομ-) +‎ -ος (-os) [Wiktionary]"@en .
@@ -412,18 +415,6 @@ ns1:Meson a owl:Class ;
     owl:annotatedSource ns1:Boson ;
     owl:annotatedTarget "Boson"@en ;
     ns1:etymology "1940s: named after S.N. Bose."@en .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:altLabel ;
-    owl:annotatedSource ns1:PhysicalParticle ;
-    owl:annotatedTarget "Particle"@en ;
-    ns1:etymology "From Latin particula (“small part, particle”), diminutive of pars (“part, piece”)."@en .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:PhysicalObject ;
-    owl:annotatedTarget "PhysicalObject"@en ;
-    ns1:etymology "From Latin physica \"study of nature\" (and Ancient Greek φυσικός, “natural”), and Medieval Latin obiectum (“object”, literally “thrown against”)."@en .
 
 [] a owl:AllDisjointClasses ;
     owl:members ( ns1:HybridMatter ns1:OrdinaryMatter ns1:AntiMatter ) .
@@ -435,8 +426,8 @@ ns1:Meson a owl:Class ;
     ns1:etymology "From Latin substantia (“substance, essence”), from substāns, present active participle of substō (“exist”, literally “stand under”), from sub + stō (“stand”) [Wikictionary]"@en .
 
 [] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:Matter ;
-    owl:annotatedTarget "Matter"@en ;
-    ns1:etymology "From Latin materia (“matter, stuff, material”), from mater (“mother”)."@en .
+    owl:annotatedProperty skos:altLabel ;
+    owl:annotatedSource ns1:PhysicalParticle ;
+    owl:annotatedTarget "Particle"@en ;
+    ns1:etymology "From Latin particula (“small part, particle”), diminutive of pars (“part, piece”)."@en .
 

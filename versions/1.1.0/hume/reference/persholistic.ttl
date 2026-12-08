@@ -65,8 +65,6 @@ ns1:hasPortion a owl:ObjectProperty ;
     owl:versionInfo "1.1.0"^^xsd:string ;
     ns1:contact "emmo@emmc.eu"^^xsd:string .
 
-ns1:Constituent rdfs:label "Constituent"@en .
-
 ns1:Organisation a owl:Class ;
     rdfs:label "Organisation"@en ;
     rdfs:seeAlso """ISO 55000:2014

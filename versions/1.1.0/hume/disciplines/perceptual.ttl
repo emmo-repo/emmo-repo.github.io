@@ -126,6 +126,12 @@ A 'Perceptual' becomes a semiotic object, when it is part of a 'Semiotic' proces
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:Document ;
+    owl:annotatedTarget "Document"@en ;
+    ns1:etymology "From Latin documentum, from the verb doceō (“teach”) +‎ -mentum."@en .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
     owl:annotatedSource ns1:Graphical ;
     owl:annotatedTarget "Graphical"@en ;
     ns1:etymology "From the Ancient Greek γραφή (graphḗ) which means drawing, painting, writing, a writing, description, and from γράφω (gráphō) which means scratch, carve."@en ;
@@ -136,10 +142,4 @@ A 'Perceptual' becomes a semiotic object, when it is part of a 'Semiotic' proces
     owl:annotatedSource ns1:Perceptual ;
     owl:annotatedTarget "Perceptual"@en ;
     ns1:etymology "From Latin percipiō, past participle perceptus (“take hold of, obtain, receive, observe”), from per (“by, through”) + capiō (“to take”)."@en .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:Document ;
-    owl:annotatedTarget "Document"@en ;
-    ns1:etymology "From Latin documentum, from the verb doceō (“teach”) +‎ -mentum."@en .
 

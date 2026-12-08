@@ -10,14 +10,6 @@
 
 rdf:JSON a rdfs:Datatype .
 
-ns1:CausalStructure rdfs:label "CausalStructure"@en .
-
-ns1:Contrast rdfs:label "Contrast"@en .
-
-ns1:Data rdfs:label "Data"@en .
-
-ns1:DataByDiscretness rdfs:label "DataByDiscretness"@en .
-
 ns1:DateData a owl:Class ;
     rdfs:label "DateData"@en ;
     rdfs:seeAlso "https://www.w3.org/TR/2012/REC-xmlschema11-2-20120405/datatypes.html#date"^^xsd:anyURI ;
@@ -25,20 +17,12 @@ ns1:DateData a owl:Class ;
     skos:prefLabel "DateData"@en ;
     ns1:elucidation "A data representing a date."@en .
 
-ns1:EMMO rdfs:label "EMMO"@en .
-
-ns1:Fusion rdfs:label "Fusion"@en .
-
-ns1:Item rdfs:label "Item"@en .
-
 ns1:MatrixData a owl:Class ;
     rdfs:label "MatrixData"@en ;
     rdfs:subClassOf ns1:ArrayData ;
     skos:prefLabel "MatrixData"@en ;
     ns1:OWLRL2DLAxioms "SubClassOf: hasSpatialTile some VectorData"^^xsd:string ;
     ns1:elucidation "The datatype for bidimensional arrays."@en .
-
-ns1:Perspective rdfs:label "Perspective"@en .
 
 ns1:ScalarData a owl:Class ;
     rdfs:label "ScalarData"@en ;
@@ -48,7 +32,6 @@ ns1:ScalarData a owl:Class ;
     ns1:note "Scalar data are primitive symbolic data that are not built up of other types of symbolic data."@en .
 
 ns1:String a owl:Class ;
-    rdfs:label "String"@en ;
     rdfs:subClassOf ns1:SymbolicConstruct ;
     skos:example """The word "cat" considered as a collection of 'symbol'-s respecting the rules of english language.
 
@@ -140,8 +123,6 @@ ns1:DateTimeStampData a owl:Class ;
     ns1:OWLRL2DLAxioms "EquivalentTo: hasDataValue some xsd:dateTimeStamp"^^xsd:string ;
     ns1:elucidation "A data that represents instants of time, marked with a particular time zone offset."@en .
 
-ns1:DiscreteData rdfs:label "DiscreteData"@en .
-
 ns1:DoubleData a owl:Class ;
     rdfs:label "DoubleData"@en ;
     rdfs:seeAlso "https://www.w3.org/TR/2012/REC-xmlschema11-2-20120405/datatypes.html#double"^^xsd:anyURI ;
@@ -167,7 +148,6 @@ ns1:HexBinaryData a owl:Class ;
     ns1:elucidation "Hexadecimal encoding of binary data, using the alphabet [0-9a-f]."@en .
 
 ns1:Language a owl:Class ;
-    rdfs:label "Language"@en ;
     rdfs:subClassOf ns1:Symbolic ;
     skos:prefLabel "Language"@en ;
     ns1:elucidation "A language object is a discrete data entity respecting specific language syntactic rules (a well-formed formula)."@en .
@@ -207,7 +187,6 @@ Symbols of a formal language must be capable of being specified without any refe
         "The class is the idea of the symbol, while the individual of that class stands for a specific mark (or token) of that idea."@en .
 
 ns1:SymbolicConstruct a owl:Class ;
-    rdfs:label "SymbolicConstruct"@en ;
     rdfs:subClassOf ns1:SymbolicByStructure ;
     skos:prefLabel "SymbolicConstruct"@en ;
     ns1:OWLRL2DLAxioms "SubClassOf: hasProperPart some Symbolic"^^xsd:string ;
@@ -294,7 +273,6 @@ ns1:RealData a owl:Class ;
     ns1:elucidation "A data representing a real number."@en .
 
 ns1:StringData a owl:Class ;
-    rdfs:label "StringData"@en ;
     rdfs:seeAlso "https://www.w3.org/TR/xmlschema11-2/#string"^^xsd:anyURI ;
     rdfs:subClassOf ns1:SymbolicData ;
     skos:prefLabel "StringData"@en ;
@@ -303,7 +281,6 @@ ns1:StringData a owl:Class ;
     ns1:note "Since a string is a simple type that can contain only characters but not other child elements, is often not suitable for representing human text, that may need additional elements for control of aspects such as bidirectional formatting or ruby annotation."@en .
 
 ns1:SymbolicByStructure a owl:Class ;
-    rdfs:label "SymbolicByStructure"@en ;
     rdfs:subClassOf ns1:Symbolic ;
     skos:prefLabel "SymbolicByStructure"@en ;
     ns1:elucidation "Symbolic caterorised by its internal structure."@en .
@@ -375,7 +352,6 @@ ns1:IntegerData a owl:Class ;
     ns1:elucidation "A data representing an arbritrary sized integer number."@en .
 
 ns1:Symbolic a owl:Class ;
-    rdfs:label "Symbolic"@en ;
     rdfs:subClassOf ns1:DiscreteData ;
     skos:example """fe780
 emmo
@@ -391,7 +367,6 @@ In other words, a sequence of bit "1000010" in a RAM (a non-graphical entity) is
 For example, text is made of words, spaces and punctuations. Words are made of characters (i.e. atomic symbols)."""@en .
 
 ns1:SymbolicData a owl:Class ;
-    rdfs:label "SymbolicData"@en ;
     rdfs:seeAlso "https://www.w3.org/TR/2012/REC-xmlschema11-2-20120405/#built-in-datatypes"^^xsd:anyURI,
         "https://www.w3.org/TR/rdf11-concepts/"^^xsd:anyURI,
         "https://www.w3.org/TR/2012/REC-owl2-syntax-20121211/#Datatype_Maps"^^xsd:string,
@@ -414,125 +389,9 @@ ns1:dataValue a owl:DatatypeProperty ;
     ns1:note "This is the superproperty of all data properties used to serialise a fundamental data type in the EMMO Data perspective. An entity can have only one data value expressing its serialisation (e.g. a Real entity cannot have two different real values)."^^xsd:string .
 
 [] a owl:Restriction ;
-    rdfs:subClassOf ns1:DateTimeData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:dateTime .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:StringData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:string .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:Base64Binary ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:base64Binary .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:ShortData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:short .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:PositiveIntegerData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:positiveInteger .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:DoubleData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:double .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:IntData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:int .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:NegativeIntegerData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:negativeInteger .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:RealData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom owl:real .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:UnsignedByteData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:unsignedByte .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty skos:prefLabel ;
-    owl:annotatedSource ns1:Language ;
-    owl:annotatedTarget "Language"@en ;
-    ns1:etymology "From Latin lingua (“tongue, speech, language”), from Old Latin dingua (“tongue”)."@en .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:UnsignedShortData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:unsignedShort .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:UnsignedLongData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:unsignedLong .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:FloatData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:float .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:NonPositiveIntegerData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:nonPositiveInteger .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:NonNegativeIntegerData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:nonNegativeInteger .
-
-[] a owl:Restriction ;
     rdfs:subClassOf ns1:RationalData ;
     owl:onProperty ns1:dataValue ;
     owl:someValuesFrom owl:rational .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:IntegerData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:integer .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:DecimalData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:decimal .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:LongData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:long .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:ByteData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:byte .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:BooleanData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:boolean .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:DateTimeStampData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:dateTimeStamp .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf ns1:HexBinaryData ;
-    owl:onProperty ns1:dataValue ;
-    owl:someValuesFrom xsd:hexBinary .
 
 [] a owl:Axiom ;
     owl:annotatedProperty skos:prefLabel ;
@@ -541,7 +400,123 @@ ns1:dataValue a owl:DatatypeProperty ;
     ns1:etymology "From Ancient Greek σύμβολον (súmbolon, “a sign by which one infers something; a mark, token, badge, ticket, tally, check, a signal, watchword, outward sign”), from συμβάλλω (sumbállō, “I throw together, dash together, compare, correspond, tally, come to a conclusion”), from σύν (sún, “with, together”) + βάλλω (bállō, “I throw, put”)."^^xsd:string .
 
 [] a owl:Restriction ;
+    rdfs:subClassOf ns1:LongData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:long .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:NegativeIntegerData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:negativeInteger .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:DoubleData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:double .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:prefLabel ;
+    owl:annotatedSource ns1:Language ;
+    owl:annotatedTarget "Language"@en ;
+    ns1:etymology "From Latin lingua (“tongue, speech, language”), from Old Latin dingua (“tongue”)."@en .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:FloatData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:float .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:UnsignedLongData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:unsignedLong .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:DateTimeData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:dateTime .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:PositiveIntegerData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:positiveInteger .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:ByteData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:byte .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:IntData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:int .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:DateTimeStampData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:dateTimeStamp .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:UnsignedByteData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:unsignedByte .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:RealData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom owl:real .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:DecimalData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:decimal .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:HexBinaryData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:hexBinary .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:BooleanData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:boolean .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:StringData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:string .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:NonPositiveIntegerData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:nonPositiveInteger .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:UnsignedShortData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:unsignedShort .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:NonNegativeIntegerData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:nonNegativeInteger .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:IntegerData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
     rdfs:subClassOf ns1:UnsignedIntData ;
     owl:onProperty ns1:dataValue ;
     owl:someValuesFrom xsd:unsignedInt .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:ShortData ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:short .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf ns1:Base64Binary ;
+    owl:onProperty ns1:dataValue ;
+    owl:someValuesFrom xsd:base64Binary .
 

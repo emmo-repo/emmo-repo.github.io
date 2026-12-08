@@ -10,11 +10,11 @@
 ns1:ActiniumSymbol a owl:Class ;
     rdfs:label "ActiniumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:ActiniumAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Ac"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:ActiniumAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "ActiniumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the actinium atom."@en .
@@ -94,11 +94,11 @@ ns1:AstatineSymbol a owl:Class ;
 ns1:BariumSymbol a owl:Class ;
     rdfs:label "BariumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Ba"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:BariumAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "Ba"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "BariumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the barium atom."@en .
@@ -142,11 +142,11 @@ ns1:BismuthSymbol a owl:Class ;
 ns1:BohriumSymbol a owl:Class ;
     rdfs:label "BohriumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Bh"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:BohriumAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "Bh"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "BohriumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the bohrium atom."@en .
@@ -154,11 +154,11 @@ ns1:BohriumSymbol a owl:Class ;
 ns1:BoronSymbol a owl:Class ;
     rdfs:label "BoronSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "B"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:BoronAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "B"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "BoronSymbol"@en ;
     ns1:elucidation "The symbol that stands for the boron atom."@en .
@@ -166,11 +166,11 @@ ns1:BoronSymbol a owl:Class ;
 ns1:BromineSymbol a owl:Class ;
     rdfs:label "BromineSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Br"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:BromineAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "Br"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "BromineSymbol"@en ;
     ns1:elucidation "The symbol that stands for the bromine atom."@en .
@@ -190,11 +190,11 @@ ns1:CadmiumSymbol a owl:Class ;
 ns1:CaesiumSymbol a owl:Class ;
     rdfs:label "CaesiumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Cs"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:CaesiumAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "Cs"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "CaesiumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the caesium atom."@en .
@@ -214,11 +214,11 @@ ns1:CalciumSymbol a owl:Class ;
 ns1:CaliforniumSymbol a owl:Class ;
     rdfs:label "CaliforniumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:CaliforniumAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Cf"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:CaliforniumAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "CaliforniumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the californium atom."@en .
@@ -226,11 +226,11 @@ ns1:CaliforniumSymbol a owl:Class ;
 ns1:CarbonSymbol a owl:Class ;
     rdfs:label "CarbonSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:CarbonAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "C"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:CarbonAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "CarbonSymbol"@en ;
     ns1:elucidation "The symbol that stands for the carbon atom."@en .
@@ -276,11 +276,11 @@ ns1:ChromiumSymbol a owl:Class ;
 ns1:CobaltSymbol a owl:Class ;
     rdfs:label "CobaltSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:CobaltAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Co"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:CobaltAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "CobaltSymbol"@en ;
     ns1:elucidation "The symbol that stands for the cobalt atom."@en .
@@ -288,11 +288,11 @@ ns1:CobaltSymbol a owl:Class ;
 ns1:CoperniciumSymbol a owl:Class ;
     rdfs:label "CoperniciumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Cn"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:CoperniciumAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "Cn"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "CoperniciumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the copernicium atom."@en .
@@ -312,11 +312,11 @@ ns1:CopperSymbol a owl:Class ;
 ns1:CuriumSymbol a owl:Class ;
     rdfs:label "CuriumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Cm"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:CuriumAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "Cm"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "CuriumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the curium atom."@en .
@@ -324,11 +324,11 @@ ns1:CuriumSymbol a owl:Class ;
 ns1:DarmastadtiumSymbol a owl:Class ;
     rdfs:label "DarmastadtiumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:DarmastadtiumAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Ds"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:DarmastadtiumAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "DarmastadtiumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the darmastadtium atom."@en .
@@ -348,11 +348,11 @@ ns1:DubniumSymbol a owl:Class ;
 ns1:DysprosiumSymbol a owl:Class ;
     rdfs:label "DysprosiumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Dy"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:DysprosiumAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "Dy"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "DysprosiumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the dysprosium atom."@en .
@@ -372,11 +372,11 @@ ns1:EinsteiniumSymbol a owl:Class ;
 ns1:ErbiumSymbol a owl:Class ;
     rdfs:label "ErbiumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Er"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:ErbiumAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "Er"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "ErbiumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the erbium atom."@en .
@@ -396,11 +396,11 @@ ns1:EuropiumSymbol a owl:Class ;
 ns1:FermiumSymbol a owl:Class ;
     rdfs:label "FermiumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Fm"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:FermiumAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "Fm"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "FermiumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the fermium atom."@en .
@@ -516,11 +516,11 @@ ns1:HassiumSymbol a owl:Class ;
 ns1:HeliumSymbol a owl:Class ;
     rdfs:label "HeliumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "He"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:HeliumAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "He"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "HeliumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the helium atom."@en .
@@ -528,11 +528,11 @@ ns1:HeliumSymbol a owl:Class ;
 ns1:HolmiumSymbol a owl:Class ;
     rdfs:label "HolmiumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:HolmiumAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Ho"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:HolmiumAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "HolmiumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the holmium atom."@en .
@@ -540,11 +540,11 @@ ns1:HolmiumSymbol a owl:Class ;
 ns1:HydrogenSymbol a owl:Class ;
     rdfs:label "HydrogenSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "H"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:HydrogenAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "H"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "HydrogenSymbol"@en ;
     ns1:elucidation "The symbol that stands for the hydrogen atom."@en .
@@ -600,11 +600,11 @@ ns1:IronSymbol a owl:Class ;
 ns1:KryptonSymbol a owl:Class ;
     rdfs:label "KryptonSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:KryptonAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Kr"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:KryptonAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "KryptonSymbol"@en ;
     ns1:elucidation "The symbol that stands for the krypton atom."@en .
@@ -612,11 +612,11 @@ ns1:KryptonSymbol a owl:Class ;
 ns1:LanthanumSymbol a owl:Class ;
     rdfs:label "LanthanumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "La"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:LanthanumAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "La"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "LanthanumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the lanthanum atom."@en .
@@ -624,11 +624,11 @@ ns1:LanthanumSymbol a owl:Class ;
 ns1:LawrenciumSymbol a owl:Class ;
     rdfs:label "LawrenciumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:LawrenciumAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Lr"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:LawrenciumAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "LawrenciumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the lawrencium atom."@en .
@@ -648,11 +648,11 @@ ns1:LeadSymbol a owl:Class ;
 ns1:LithiumSymbol a owl:Class ;
     rdfs:label "LithiumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Li"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:LithiumAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "Li"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "LithiumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the lithium atom."@en .
@@ -660,11 +660,11 @@ ns1:LithiumSymbol a owl:Class ;
 ns1:LivermoriumSymbol a owl:Class ;
     rdfs:label "LivermoriumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:LivermoriumAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Lv"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:LivermoriumAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "LivermoriumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the livermorium atom."@en .
@@ -684,11 +684,11 @@ ns1:LutetiumSymbol a owl:Class ;
 ns1:MagnesiumSymbol a owl:Class ;
     rdfs:label "MagnesiumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:MagnesiumAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Mg"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:MagnesiumAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "MagnesiumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the magnesium atom."@en .
@@ -696,11 +696,11 @@ ns1:MagnesiumSymbol a owl:Class ;
 ns1:ManganeseSymbol a owl:Class ;
     rdfs:label "ManganeseSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:ManganeseAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Mn"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:ManganeseAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "ManganeseSymbol"@en ;
     ns1:elucidation "The symbol that stands for the manganese atom."@en .
@@ -708,11 +708,11 @@ ns1:ManganeseSymbol a owl:Class ;
 ns1:MeitneriumSymbol a owl:Class ;
     rdfs:label "MeitneriumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Mt"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:MeitneriumAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "Mt"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "MeitneriumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the meitnerium atom."@en .
@@ -720,11 +720,11 @@ ns1:MeitneriumSymbol a owl:Class ;
 ns1:MendeleviumSymbol a owl:Class ;
     rdfs:label "MendeleviumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Md"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:MendeleviumAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "Md"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "MendeleviumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the mendelevium atom."@en .
@@ -768,11 +768,11 @@ ns1:MoscoviumSymbol a owl:Class ;
 ns1:NeodymiumSymbol a owl:Class ;
     rdfs:label "NeodymiumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:NeodymiumAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Nd"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:NeodymiumAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "NeodymiumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the neodymium atom."@en .
@@ -780,11 +780,11 @@ ns1:NeodymiumSymbol a owl:Class ;
 ns1:NeonSymbol a owl:Class ;
     rdfs:label "NeonSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Ne"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:NeonAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "Ne"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "NeonSymbol"@en ;
     ns1:elucidation "The symbol that stands for the neon atom."@en .
@@ -816,11 +816,11 @@ ns1:NickelSymbol a owl:Class ;
 ns1:NihoniumSymbol a owl:Class ;
     rdfs:label "NihoniumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Nh"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:NihoniumAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "Nh"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "NihoniumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the nihonium atom."@en .
@@ -828,11 +828,11 @@ ns1:NihoniumSymbol a owl:Class ;
 ns1:NiobiumSymbol a owl:Class ;
     rdfs:label "NiobiumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:NiobiumAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Nb"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:NiobiumAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "NiobiumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the niobium atom."@en .
@@ -840,11 +840,11 @@ ns1:NiobiumSymbol a owl:Class ;
 ns1:NitrogenSymbol a owl:Class ;
     rdfs:label "NitrogenSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:NitrogenAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "N"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:NitrogenAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "NitrogenSymbol"@en ;
     ns1:elucidation "The symbol that stands for the nitrogen atom."@en .
@@ -852,11 +852,11 @@ ns1:NitrogenSymbol a owl:Class ;
 ns1:NobeliumSymbol a owl:Class ;
     rdfs:label "NobeliumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:NobeliumAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "No"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:NobeliumAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "NobeliumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the nobelium atom."@en .
@@ -864,11 +864,11 @@ ns1:NobeliumSymbol a owl:Class ;
 ns1:OganessonSymbol a owl:Class ;
     rdfs:label "OganessonSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:OganessonAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Og"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:OganessonAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "OganessonSymbol"@en ;
     ns1:elucidation "The symbol that stands for the oganesson atom."@en .
@@ -876,11 +876,11 @@ ns1:OganessonSymbol a owl:Class ;
 ns1:OsmiumSymbol a owl:Class ;
     rdfs:label "OsmiumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:OsmiumAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Os"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:OsmiumAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "OsmiumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the osmium atom."@en .
@@ -888,11 +888,11 @@ ns1:OsmiumSymbol a owl:Class ;
 ns1:OxygenSymbol a owl:Class ;
     rdfs:label "OxygenSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:OxygenAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "O"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:OxygenAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "OxygenSymbol"@en ;
     ns1:elucidation "The symbol that stands for the oxygen atom."@en .
@@ -900,11 +900,11 @@ ns1:OxygenSymbol a owl:Class ;
 ns1:PalladiumSymbol a owl:Class ;
     rdfs:label "PalladiumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:PalladiumAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Pd"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:PalladiumAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "PalladiumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the palladium atom."@en .
@@ -924,11 +924,11 @@ ns1:PhosphorusSymbol a owl:Class ;
 ns1:PlatinumSymbol a owl:Class ;
     rdfs:label "PlatinumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Pt"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:PlatinumAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "Pt"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "PlatinumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the platinum atom."@en .
@@ -948,11 +948,11 @@ ns1:PlutoniumSymbol a owl:Class ;
 ns1:PoloniumSymbol a owl:Class ;
     rdfs:label "PoloniumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:PoloniumAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Po"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:PoloniumAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "PoloniumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the polonium atom."@en .
@@ -972,11 +972,11 @@ ns1:PotassiumSymbol a owl:Class ;
 ns1:PraseodymiumSymbol a owl:Class ;
     rdfs:label "PraseodymiumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:PraseodymiumAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Pr"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:PraseodymiumAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "PraseodymiumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the praseodymium atom."@en .
@@ -984,11 +984,11 @@ ns1:PraseodymiumSymbol a owl:Class ;
 ns1:PromethiumSymbol a owl:Class ;
     rdfs:label "PromethiumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:PromethiumAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Pm"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:PromethiumAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "PromethiumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the promethium atom."@en .
@@ -1020,11 +1020,11 @@ ns1:RadiumSymbol a owl:Class ;
 ns1:RadonSymbol a owl:Class ;
     rdfs:label "RadonSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:RadonAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Rn"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:RadonAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "RadonSymbol"@en ;
     ns1:elucidation "The symbol that stands for the radon atom."@en .
@@ -1104,11 +1104,11 @@ ns1:RutherfordiumSymbol a owl:Class ;
 ns1:SamariumSymbol a owl:Class ;
     rdfs:label "SamariumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:SamariumAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Sm"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:SamariumAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "SamariumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the samarium atom."@en .
@@ -1116,11 +1116,11 @@ ns1:SamariumSymbol a owl:Class ;
 ns1:ScandiumSymbol a owl:Class ;
     rdfs:label "ScandiumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:ScandiumAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Sc"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:ScandiumAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "ScandiumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the scandium atom."@en .
@@ -1140,11 +1140,11 @@ ns1:SeaborgiumSymbol a owl:Class ;
 ns1:SeleniumSymbol a owl:Class ;
     rdfs:label "SeleniumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Se"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:SeleniumAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "Se"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "SeleniumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the selenium atom."@en .
@@ -1152,11 +1152,11 @@ ns1:SeleniumSymbol a owl:Class ;
 ns1:SiliconSymbol a owl:Class ;
     rdfs:label "SiliconSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Si"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:SiliconAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "Si"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "SiliconSymbol"@en ;
     ns1:elucidation "The symbol that stands for the silicon atom."@en .
@@ -1164,11 +1164,11 @@ ns1:SiliconSymbol a owl:Class ;
 ns1:SilverSymbol a owl:Class ;
     rdfs:label "SilverSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:SilverAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Ag"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:SilverAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "SilverSymbol"@en ;
     ns1:elucidation "The symbol that stands for the silver atom."@en .
@@ -1176,11 +1176,11 @@ ns1:SilverSymbol a owl:Class ;
 ns1:SodiumSymbol a owl:Class ;
     rdfs:label "SodiumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:SodiumAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Na"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:SodiumAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "SodiumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the sodium atom."@en .
@@ -1188,11 +1188,11 @@ ns1:SodiumSymbol a owl:Class ;
 ns1:StrontiumSymbol a owl:Class ;
     rdfs:label "StrontiumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Sr"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:StrontiumAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "Sr"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "StrontiumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the strontium atom."@en .
@@ -1212,11 +1212,11 @@ ns1:SulfurSymbol a owl:Class ;
 ns1:TantalumSymbol a owl:Class ;
     rdfs:label "TantalumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:TantalumAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Ta"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:TantalumAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "TantalumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the tantalum atom."@en .
@@ -1248,11 +1248,11 @@ ns1:TelluriumSymbol a owl:Class ;
 ns1:TennessineSymbol a owl:Class ;
     rdfs:label "TennessineSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:TennessineAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Ts"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:TennessineAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "TennessineSymbol"@en ;
     ns1:elucidation "The symbol that stands for the tennessine atom."@en .
@@ -1272,11 +1272,11 @@ ns1:TerbiumSymbol a owl:Class ;
 ns1:ThalliumSymbol a owl:Class ;
     rdfs:label "ThalliumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Tl"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:ThalliumAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "Tl"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "ThalliumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the thallium atom."@en .
@@ -1284,11 +1284,11 @@ ns1:ThalliumSymbol a owl:Class ;
 ns1:ThoriumSymbol a owl:Class ;
     rdfs:label "ThoriumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Th"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:ThoriumAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "Th"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "ThoriumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the thorium atom."@en .
@@ -1332,11 +1332,11 @@ ns1:TitaniumSymbol a owl:Class ;
 ns1:TungstenSymbol a owl:Class ;
     rdfs:label "TungstenSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:TungstenAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "W"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:TungstenAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "TungstenSymbol"@en ;
     ns1:elucidation "The symbol that stands for the tungsten atom."@en .
@@ -1344,11 +1344,11 @@ ns1:TungstenSymbol a owl:Class ;
 ns1:UraniumSymbol a owl:Class ;
     rdfs:label "UraniumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:UraniumAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "U"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:UraniumAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "UraniumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the uranium atom."@en .
@@ -1368,11 +1368,11 @@ ns1:VanadiumSymbol a owl:Class ;
 ns1:XenonSymbol a owl:Class ;
     rdfs:label "XenonSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Xe"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:XenonAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "Xe"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "XenonSymbol"@en ;
     ns1:elucidation "The symbol that stands for the xenon atom."@en .
@@ -1380,11 +1380,11 @@ ns1:XenonSymbol a owl:Class ;
 ns1:YtterbiumSymbol a owl:Class ;
     rdfs:label "YtterbiumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Yb"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:YtterbiumAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "Yb"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "YtterbiumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the ytterbium atom."@en .
@@ -1392,11 +1392,11 @@ ns1:YtterbiumSymbol a owl:Class ;
 ns1:YttriumSymbol a owl:Class ;
     rdfs:label "YttriumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:YttriumAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Y"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:YttriumAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "YttriumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the yttrium atom."@en .
@@ -1404,11 +1404,11 @@ ns1:YttriumSymbol a owl:Class ;
 ns1:ZincSymbol a owl:Class ;
     rdfs:label "ZincSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue "Zn"^^xsd:string ;
-            owl:onProperty ns1:symbolValue ],
-        [ a owl:Restriction ;
             owl:onProperty ns1:isChemicalSymbolFor ;
             owl:someValuesFrom ns1:ZincAtom ],
+        [ a owl:Restriction ;
+            owl:hasValue "Zn"^^xsd:string ;
+            owl:onProperty ns1:symbolValue ],
         ns1:ChemicalElement ;
     skos:prefLabel "ZincSymbol"@en ;
     ns1:elucidation "The symbol that stands for the zinc atom."@en .
@@ -1416,11 +1416,11 @@ ns1:ZincSymbol a owl:Class ;
 ns1:ZirconiumSymbol a owl:Class ;
     rdfs:label "ZirconiumSymbol"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty ns1:isChemicalSymbolFor ;
-            owl:someValuesFrom ns1:ZirconiumAtom ],
-        [ a owl:Restriction ;
             owl:hasValue "Zr"^^xsd:string ;
             owl:onProperty ns1:symbolValue ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:isChemicalSymbolFor ;
+            owl:someValuesFrom ns1:ZirconiumAtom ],
         ns1:ChemicalElement ;
     skos:prefLabel "ZirconiumSymbol"@en ;
     ns1:elucidation "The symbol that stands for the zirconium atom."@en .
@@ -1455,11 +1455,11 @@ ns1:ActiniumAtom a owl:Class ;
 ns1:AluminiumAtom a owl:Class ;
     rdfs:label "AluminiumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 26.9815385 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 13 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 26.9815385 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "AluminiumAtom"@en ;
     ns1:elucidation "Atom subclass for aluminium."@en .
@@ -1527,11 +1527,11 @@ ns1:AstatineAtom a owl:Class ;
 ns1:BariumAtom a owl:Class ;
     rdfs:label "BariumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 137.327 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 56 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 137.327 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "BariumAtom"@en ;
     ns1:elucidation "Atom subclass for barium."@en .
@@ -1611,11 +1611,11 @@ ns1:BromineAtom a owl:Class ;
 ns1:CadmiumAtom a owl:Class ;
     rdfs:label "CadmiumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 112.414 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 48 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 112.414 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "CadmiumAtom"@en ;
     ns1:elucidation "Atom subclass for cadmium."@en .
@@ -1635,11 +1635,11 @@ ns1:CaesiumAtom a owl:Class ;
 ns1:CalciumAtom a owl:Class ;
     rdfs:label "CalciumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 40.078 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 20 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 40.078 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "CalciumAtom"@en ;
     ns1:elucidation "Atom subclass for calcium."@en .
@@ -1647,11 +1647,11 @@ ns1:CalciumAtom a owl:Class ;
 ns1:CaliforniumAtom a owl:Class ;
     rdfs:label "CaliforniumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 98 ;
-            owl:onProperty ns1:hasAtomicNumber ],
-        [ a owl:Restriction ;
             owl:hasValue 251.07959 ;
             owl:onProperty ns1:hasIUPAC2016AtomicMass ],
+        [ a owl:Restriction ;
+            owl:hasValue 98 ;
+            owl:onProperty ns1:hasAtomicNumber ],
         ns1:Atom ;
     skos:prefLabel "CaliforniumAtom"@en ;
     ns1:elucidation "Atom subclass for californium."@en .
@@ -1659,11 +1659,11 @@ ns1:CaliforniumAtom a owl:Class ;
 ns1:CarbonAtom a owl:Class ;
     rdfs:label "CarbonAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 6 ;
-            owl:onProperty ns1:hasAtomicNumber ],
-        [ a owl:Restriction ;
             owl:hasValue 12.011 ;
             owl:onProperty ns1:hasIUPAC2016AtomicMass ],
+        [ a owl:Restriction ;
+            owl:hasValue 6 ;
+            owl:onProperty ns1:hasAtomicNumber ],
         ns1:Atom ;
     skos:prefLabel "CarbonAtom"@en ;
     ns1:elucidation "Atom subclass for carbon."@en .
@@ -1671,11 +1671,11 @@ ns1:CarbonAtom a owl:Class ;
 ns1:CeriumAtom a owl:Class ;
     rdfs:label "CeriumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 58 ;
-            owl:onProperty ns1:hasAtomicNumber ],
-        [ a owl:Restriction ;
             owl:hasValue 140.116 ;
             owl:onProperty ns1:hasIUPAC2016AtomicMass ],
+        [ a owl:Restriction ;
+            owl:hasValue 58 ;
+            owl:onProperty ns1:hasAtomicNumber ],
         ns1:Atom ;
     skos:prefLabel "CeriumAtom"@en ;
     ns1:elucidation "Atom subclass for cerium."@en .
@@ -1695,11 +1695,11 @@ ns1:ChlorineAtom a owl:Class ;
 ns1:ChromiumAtom a owl:Class ;
     rdfs:label "ChromiumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 51.9961 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 24 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 51.9961 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "ChromiumAtom"@en ;
     ns1:elucidation "Atom subclass for chromium."@en .
@@ -1719,11 +1719,11 @@ ns1:CobaltAtom a owl:Class ;
 ns1:CoperniciumAtom a owl:Class ;
     rdfs:label "CoperniciumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 285.177 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 112 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 285.177 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "CoperniciumAtom"@en ;
     ns1:elucidation "Atom subclass for copernicium."@en .
@@ -1767,11 +1767,11 @@ ns1:DarmastadtiumAtom a owl:Class ;
 ns1:DubniumAtom a owl:Class ;
     rdfs:label "DubniumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 268.126 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 105 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 268.126 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "DubniumAtom"@en ;
     ns1:elucidation "Atom subclass for dubnium."@en .
@@ -1815,11 +1815,11 @@ ns1:ErbiumAtom a owl:Class ;
 ns1:EuropiumAtom a owl:Class ;
     rdfs:label "EuropiumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 151.964 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 63 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 151.964 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "EuropiumAtom"@en ;
     ns1:elucidation "Atom subclass for europium."@en .
@@ -1827,11 +1827,11 @@ ns1:EuropiumAtom a owl:Class ;
 ns1:FermiumAtom a owl:Class ;
     rdfs:label "FermiumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 100 ;
-            owl:onProperty ns1:hasAtomicNumber ],
-        [ a owl:Restriction ;
             owl:hasValue 257.09511 ;
             owl:onProperty ns1:hasIUPAC2016AtomicMass ],
+        [ a owl:Restriction ;
+            owl:hasValue 100 ;
+            owl:onProperty ns1:hasAtomicNumber ],
         ns1:Atom ;
     skos:prefLabel "FermiumAtom"@en ;
     ns1:elucidation "Atom subclass for fermium."@en .
@@ -1875,11 +1875,11 @@ ns1:FranciumAtom a owl:Class ;
 ns1:GadoliniumAtom a owl:Class ;
     rdfs:label "GadoliniumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 64 ;
-            owl:onProperty ns1:hasAtomicNumber ],
-        [ a owl:Restriction ;
             owl:hasValue 157.25 ;
             owl:onProperty ns1:hasIUPAC2016AtomicMass ],
+        [ a owl:Restriction ;
+            owl:hasValue 64 ;
+            owl:onProperty ns1:hasAtomicNumber ],
         ns1:Atom ;
     skos:prefLabel "GadoliniumAtom"@en ;
     ns1:elucidation "Atom subclass for gadolinium."@en .
@@ -1887,11 +1887,11 @@ ns1:GadoliniumAtom a owl:Class ;
 ns1:GalliumAtom a owl:Class ;
     rdfs:label "GalliumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 31 ;
-            owl:onProperty ns1:hasAtomicNumber ],
-        [ a owl:Restriction ;
             owl:hasValue 69.723 ;
             owl:onProperty ns1:hasIUPAC2016AtomicMass ],
+        [ a owl:Restriction ;
+            owl:hasValue 31 ;
+            owl:onProperty ns1:hasAtomicNumber ],
         ns1:Atom ;
     skos:prefLabel "GalliumAtom"@en ;
     ns1:elucidation "Atom subclass for gallium."@en .
@@ -1899,11 +1899,11 @@ ns1:GalliumAtom a owl:Class ;
 ns1:GermaniumAtom a owl:Class ;
     rdfs:label "GermaniumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 32 ;
-            owl:onProperty ns1:hasAtomicNumber ],
-        [ a owl:Restriction ;
             owl:hasValue 72.63 ;
             owl:onProperty ns1:hasIUPAC2016AtomicMass ],
+        [ a owl:Restriction ;
+            owl:hasValue 32 ;
+            owl:onProperty ns1:hasAtomicNumber ],
         ns1:Atom ;
     skos:prefLabel "GermaniumAtom"@en ;
     ns1:elucidation "Atom subclass for germanium."@en .
@@ -1935,11 +1935,11 @@ ns1:HafniumAtom a owl:Class ;
 ns1:HassiumAtom a owl:Class ;
     rdfs:label "HassiumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 269.1338 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 108 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 269.1338 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "HassiumAtom"@en ;
     ns1:elucidation "Atom subclass for hassium."@en .
@@ -1959,11 +1959,11 @@ ns1:HeliumAtom a owl:Class ;
 ns1:HolmiumAtom a owl:Class ;
     rdfs:label "HolmiumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 67 ;
-            owl:onProperty ns1:hasAtomicNumber ],
-        [ a owl:Restriction ;
             owl:hasValue 164.93033 ;
             owl:onProperty ns1:hasIUPAC2016AtomicMass ],
+        [ a owl:Restriction ;
+            owl:hasValue 67 ;
+            owl:onProperty ns1:hasAtomicNumber ],
         ns1:Atom ;
     skos:prefLabel "HolmiumAtom"@en ;
     ns1:elucidation "Atom subclass for holmium."@en .
@@ -2007,11 +2007,11 @@ ns1:IodineAtom a owl:Class ;
 ns1:IridiumAtom a owl:Class ;
     rdfs:label "IridiumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 77 ;
-            owl:onProperty ns1:hasAtomicNumber ],
-        [ a owl:Restriction ;
             owl:hasValue 192.217 ;
             owl:onProperty ns1:hasIUPAC2016AtomicMass ],
+        [ a owl:Restriction ;
+            owl:hasValue 77 ;
+            owl:onProperty ns1:hasAtomicNumber ],
         ns1:Atom ;
     skos:prefLabel "IridiumAtom"@en ;
     ns1:elucidation "Atom subclass for iridium."@en .
@@ -2019,11 +2019,11 @@ ns1:IridiumAtom a owl:Class ;
 ns1:IronAtom a owl:Class ;
     rdfs:label "IronAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 26 ;
-            owl:onProperty ns1:hasAtomicNumber ],
-        [ a owl:Restriction ;
             owl:hasValue 55.845 ;
             owl:onProperty ns1:hasIUPAC2016AtomicMass ],
+        [ a owl:Restriction ;
+            owl:hasValue 26 ;
+            owl:onProperty ns1:hasAtomicNumber ],
         ns1:Atom ;
     skos:prefLabel "IronAtom"@en ;
     ns1:elucidation "Atom subclass for iron."@en .
@@ -2043,11 +2043,11 @@ ns1:KryptonAtom a owl:Class ;
 ns1:LanthanumAtom a owl:Class ;
     rdfs:label "LanthanumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 57 ;
-            owl:onProperty ns1:hasAtomicNumber ],
-        [ a owl:Restriction ;
             owl:hasValue 138.90547 ;
             owl:onProperty ns1:hasIUPAC2016AtomicMass ],
+        [ a owl:Restriction ;
+            owl:hasValue 57 ;
+            owl:onProperty ns1:hasAtomicNumber ],
         ns1:Atom ;
     skos:prefLabel "LanthanumAtom"@en ;
     ns1:elucidation "Atom subclass for lanthanum."@en .
@@ -2091,11 +2091,11 @@ ns1:LithiumAtom a owl:Class ;
 ns1:LivermoriumAtom a owl:Class ;
     rdfs:label "LivermoriumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 293.204 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 116 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 293.204 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "LivermoriumAtom"@en ;
     ns1:elucidation "Atom subclass for livermorium."@en .
@@ -2103,11 +2103,11 @@ ns1:LivermoriumAtom a owl:Class ;
 ns1:LutetiumAtom a owl:Class ;
     rdfs:label "LutetiumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 174.9668 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 71 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 174.9668 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "LutetiumAtom"@en ;
     ns1:elucidation "Atom subclass for lutetium."@en .
@@ -2115,11 +2115,11 @@ ns1:LutetiumAtom a owl:Class ;
 ns1:MagnesiumAtom a owl:Class ;
     rdfs:label "MagnesiumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 24.305 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 12 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 24.305 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "MagnesiumAtom"@en ;
     ns1:elucidation "Atom subclass for magnesium."@en .
@@ -2127,11 +2127,11 @@ ns1:MagnesiumAtom a owl:Class ;
 ns1:ManganeseAtom a owl:Class ;
     rdfs:label "ManganeseAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 54.938044 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 25 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 54.938044 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "ManganeseAtom"@en ;
     ns1:elucidation "Atom subclass for manganese."@en .
@@ -2139,11 +2139,11 @@ ns1:ManganeseAtom a owl:Class ;
 ns1:MeitneriumAtom a owl:Class ;
     rdfs:label "MeitneriumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 109 ;
-            owl:onProperty ns1:hasAtomicNumber ],
-        [ a owl:Restriction ;
             owl:hasValue 278.156 ;
             owl:onProperty ns1:hasIUPAC2016AtomicMass ],
+        [ a owl:Restriction ;
+            owl:hasValue 109 ;
+            owl:onProperty ns1:hasAtomicNumber ],
         ns1:Atom ;
     skos:prefLabel "MeitneriumAtom"@en ;
     ns1:elucidation "Atom subclass for meitnerium."@en .
@@ -2151,11 +2151,11 @@ ns1:MeitneriumAtom a owl:Class ;
 ns1:MendeleviumAtom a owl:Class ;
     rdfs:label "MendeleviumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 258.09843 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 101 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 258.09843 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "MendeleviumAtom"@en ;
     ns1:elucidation "Atom subclass for mendelevium."@en .
@@ -2175,11 +2175,11 @@ ns1:MercuryAtom a owl:Class ;
 ns1:MolybdenumAtom a owl:Class ;
     rdfs:label "MolybdenumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 95.95 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 42 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 95.95 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "MolybdenumAtom"@en ;
     ns1:elucidation "Atom subclass for molybdenum."@en .
@@ -2187,11 +2187,11 @@ ns1:MolybdenumAtom a owl:Class ;
 ns1:MoscoviumAtom a owl:Class ;
     rdfs:label "MoscoviumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 289.194 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 115 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 289.194 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "MoscoviumAtom"@en ;
     ns1:elucidation "Atom subclass for moscovium."@en .
@@ -2199,11 +2199,11 @@ ns1:MoscoviumAtom a owl:Class ;
 ns1:NeodymiumAtom a owl:Class ;
     rdfs:label "NeodymiumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 144.242 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 60 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 144.242 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "NeodymiumAtom"@en ;
     ns1:elucidation "Atom subclass for neodymium."@en .
@@ -2247,11 +2247,11 @@ ns1:NickelAtom a owl:Class ;
 ns1:NihoniumAtom a owl:Class ;
     rdfs:label "NihoniumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 113 ;
-            owl:onProperty ns1:hasAtomicNumber ],
-        [ a owl:Restriction ;
             owl:hasValue 286.182 ;
             owl:onProperty ns1:hasIUPAC2016AtomicMass ],
+        [ a owl:Restriction ;
+            owl:hasValue 113 ;
+            owl:onProperty ns1:hasAtomicNumber ],
         ns1:Atom ;
     skos:prefLabel "NihoniumAtom"@en ;
     ns1:elucidation "Atom subclass for nihonium."@en .
@@ -2259,11 +2259,11 @@ ns1:NihoniumAtom a owl:Class ;
 ns1:NiobiumAtom a owl:Class ;
     rdfs:label "NiobiumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 41 ;
-            owl:onProperty ns1:hasAtomicNumber ],
-        [ a owl:Restriction ;
             owl:hasValue 92.90637 ;
             owl:onProperty ns1:hasIUPAC2016AtomicMass ],
+        [ a owl:Restriction ;
+            owl:hasValue 41 ;
+            owl:onProperty ns1:hasAtomicNumber ],
         ns1:Atom ;
     skos:prefLabel "NiobiumAtom"@en ;
     ns1:elucidation "Atom subclass for niobium."@en .
@@ -2271,11 +2271,11 @@ ns1:NiobiumAtom a owl:Class ;
 ns1:NitrogenAtom a owl:Class ;
     rdfs:label "NitrogenAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 7 ;
-            owl:onProperty ns1:hasAtomicNumber ],
-        [ a owl:Restriction ;
             owl:hasValue 14.007 ;
             owl:onProperty ns1:hasIUPAC2016AtomicMass ],
+        [ a owl:Restriction ;
+            owl:hasValue 7 ;
+            owl:onProperty ns1:hasAtomicNumber ],
         ns1:Atom ;
     skos:prefLabel "NitrogenAtom"@en ;
     ns1:elucidation "Atom subclass for nitrogen."@en .
@@ -2283,11 +2283,11 @@ ns1:NitrogenAtom a owl:Class ;
 ns1:NobeliumAtom a owl:Class ;
     rdfs:label "NobeliumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 102 ;
-            owl:onProperty ns1:hasAtomicNumber ],
-        [ a owl:Restriction ;
             owl:hasValue 259.101 ;
             owl:onProperty ns1:hasIUPAC2016AtomicMass ],
+        [ a owl:Restriction ;
+            owl:hasValue 102 ;
+            owl:onProperty ns1:hasAtomicNumber ],
         ns1:Atom ;
     skos:prefLabel "NobeliumAtom"@en ;
     ns1:elucidation "Atom subclass for nobelium."@en .
@@ -2307,11 +2307,11 @@ ns1:OganessonAtom a owl:Class ;
 ns1:OsmiumAtom a owl:Class ;
     rdfs:label "OsmiumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 76 ;
-            owl:onProperty ns1:hasAtomicNumber ],
-        [ a owl:Restriction ;
             owl:hasValue 190.23 ;
             owl:onProperty ns1:hasIUPAC2016AtomicMass ],
+        [ a owl:Restriction ;
+            owl:hasValue 76 ;
+            owl:onProperty ns1:hasAtomicNumber ],
         ns1:Atom ;
     skos:prefLabel "OsmiumAtom"@en ;
     ns1:elucidation "Atom subclass for osmium."@en .
@@ -2319,11 +2319,11 @@ ns1:OsmiumAtom a owl:Class ;
 ns1:OxygenAtom a owl:Class ;
     rdfs:label "OxygenAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 15.999 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 8 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 15.999 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "OxygenAtom"@en ;
     ns1:elucidation "Atom subclass for oxygen."@en .
@@ -2331,11 +2331,11 @@ ns1:OxygenAtom a owl:Class ;
 ns1:PalladiumAtom a owl:Class ;
     rdfs:label "PalladiumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 46 ;
-            owl:onProperty ns1:hasAtomicNumber ],
-        [ a owl:Restriction ;
             owl:hasValue 106.42 ;
             owl:onProperty ns1:hasIUPAC2016AtomicMass ],
+        [ a owl:Restriction ;
+            owl:hasValue 46 ;
+            owl:onProperty ns1:hasAtomicNumber ],
         ns1:Atom ;
     skos:prefLabel "PalladiumAtom"@en ;
     ns1:elucidation "Atom subclass for palladium."@en .
@@ -2367,11 +2367,11 @@ ns1:PlatinumAtom a owl:Class ;
 ns1:PlutoniumAtom a owl:Class ;
     rdfs:label "PlutoniumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 244.06421 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 94 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 244.06421 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "PlutoniumAtom"@en ;
     ns1:elucidation "Atom subclass for plutonium."@en .
@@ -2391,11 +2391,11 @@ ns1:PoloniumAtom a owl:Class ;
 ns1:PotassiumAtom a owl:Class ;
     rdfs:label "PotassiumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 39.0983 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 19 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 39.0983 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "PotassiumAtom"@en ;
     ns1:elucidation "Atom subclass for potassium."@en .
@@ -2427,11 +2427,11 @@ ns1:PromethiumAtom a owl:Class ;
 ns1:ProtactiniumAtom a owl:Class ;
     rdfs:label "ProtactiniumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 231.03588 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 91 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 231.03588 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "ProtactiniumAtom"@en ;
     ns1:elucidation "Atom subclass for protactinium."@en .
@@ -2451,11 +2451,11 @@ ns1:RadiumAtom a owl:Class ;
 ns1:RadonAtom a owl:Class ;
     rdfs:label "RadonAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 222.01758 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 86 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 222.01758 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "RadonAtom"@en ;
     ns1:elucidation "Atom subclass for radon."@en .
@@ -2475,11 +2475,11 @@ ns1:RheniumAtom a owl:Class ;
 ns1:RhodiumAtom a owl:Class ;
     rdfs:label "RhodiumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 102.9055 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 45 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 102.9055 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "RhodiumAtom"@en ;
     ns1:elucidation "Atom subclass for rhodium."@en .
@@ -2559,11 +2559,11 @@ ns1:ScandiumAtom a owl:Class ;
 ns1:SeaborgiumAtom a owl:Class ;
     rdfs:label "SeaborgiumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 106 ;
-            owl:onProperty ns1:hasAtomicNumber ],
-        [ a owl:Restriction ;
             owl:hasValue 271.134 ;
             owl:onProperty ns1:hasIUPAC2016AtomicMass ],
+        [ a owl:Restriction ;
+            owl:hasValue 106 ;
+            owl:onProperty ns1:hasAtomicNumber ],
         ns1:Atom ;
     skos:prefLabel "SeaborgiumAtom"@en ;
     ns1:elucidation "Atom subclass for seaborgium."@en .
@@ -2583,11 +2583,11 @@ ns1:SeleniumAtom a owl:Class ;
 ns1:SiliconAtom a owl:Class ;
     rdfs:label "SiliconAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 28.085 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 14 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 28.085 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "SiliconAtom"@en ;
     ns1:elucidation "Atom subclass for silicon."@en .
@@ -2655,11 +2655,11 @@ ns1:TantalumAtom a owl:Class ;
 ns1:TechnetiumAtom a owl:Class ;
     rdfs:label "TechnetiumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 97.90721 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 43 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 97.90721 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "TechnetiumAtom"@en ;
     ns1:elucidation "Atom subclass for technetium."@en .
@@ -2667,11 +2667,11 @@ ns1:TechnetiumAtom a owl:Class ;
 ns1:TelluriumAtom a owl:Class ;
     rdfs:label "TelluriumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 127.6 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 52 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 127.6 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "TelluriumAtom"@en ;
     ns1:elucidation "Atom subclass for tellurium."@en .
@@ -2691,11 +2691,11 @@ ns1:TennessineAtom a owl:Class ;
 ns1:TerbiumAtom a owl:Class ;
     rdfs:label "TerbiumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 158.92535 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 65 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 158.92535 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "TerbiumAtom"@en ;
     ns1:elucidation "Atom subclass for terbium."@en .
@@ -2715,11 +2715,11 @@ ns1:ThalliumAtom a owl:Class ;
 ns1:ThoriumAtom a owl:Class ;
     rdfs:label "ThoriumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 232.0377 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 90 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 232.0377 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "ThoriumAtom"@en ;
     ns1:elucidation "Atom subclass for thorium."@en .
@@ -2739,11 +2739,11 @@ ns1:ThuliumAtom a owl:Class ;
 ns1:TinAtom a owl:Class ;
     rdfs:label "TinAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 118.71 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 50 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 118.71 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "TinAtom"@en ;
     ns1:elucidation "Atom subclass for tin."@en .
@@ -2775,11 +2775,11 @@ ns1:TungstenAtom a owl:Class ;
 ns1:UraniumAtom a owl:Class ;
     rdfs:label "UraniumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 238.02891 ;
-            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
-        [ a owl:Restriction ;
             owl:hasValue 92 ;
             owl:onProperty ns1:hasAtomicNumber ],
+        [ a owl:Restriction ;
+            owl:hasValue 238.02891 ;
+            owl:onProperty ns1:hasIUPAC2016AtomicMass ],
         ns1:Atom ;
     skos:prefLabel "UraniumAtom"@en ;
     ns1:elucidation "Atom subclass for uranium."@en .
@@ -2823,11 +2823,11 @@ ns1:YtterbiumAtom a owl:Class ;
 ns1:YttriumAtom a owl:Class ;
     rdfs:label "YttriumAtom"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue 39 ;
-            owl:onProperty ns1:hasAtomicNumber ],
-        [ a owl:Restriction ;
             owl:hasValue 88.90584 ;
             owl:onProperty ns1:hasIUPAC2016AtomicMass ],
+        [ a owl:Restriction ;
+            owl:hasValue 39 ;
+            owl:onProperty ns1:hasAtomicNumber ],
         ns1:Atom ;
     skos:prefLabel "YttriumAtom"@en ;
     ns1:elucidation "Atom subclass for yttrium."@en .
